@@ -23,7 +23,7 @@ rewards:
   - category: "dining"
     value: 6
     unit: "points_per_dollar"
-    note: "Restaurants. Ford purchases at participating dealerships and Ford websites also earn 6x"
+    note: "Restaurants"
   - category: "gas"
     value: 6
     unit: "points_per_dollar"
