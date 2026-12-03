@@ -1,0 +1,96 @@
+name: "Amazon Business World Elite Mastercard"
+bank: "U.S. Bank"
+slug: "amazon-business-world-elite-mastercard"
+image: "amazon-business-world-elite-mastercard.png"
+accepting_applications: true
+release_date: "2026-05-13"
+# The no-Prime version of the U.S. Bank Amazon business card; the Prime
+# version is prime-business-world-elite-mastercard. Rates follow the Prime
+# status of the Amazon account used to apply.
+also_known_as:
+  - "Amazon Business Card"
+category: "business"
+annual_fee: 0
+reward_type: "cashback"
+network: "mastercard"
+foreign_transaction_fee: false
+apply_link: https://www.usbank.com/business-banking/business-credit-cards/amazon-business-credit-cards.html
+tags:
+  - business
+  - cashback
+  - shopping
+rewards:
+  - category: "amazon"
+    value: 3
+    unit: "percent"
+    note: "Amazon.com, Amazon Business, AWS and Whole Foods Market; first $150,000 a year across all cards on the account, then 1%"
+    spend_cap: 150000
+    cap_period: annual
+    rate_after_cap: 1
+  - category: "travel_portal"
+    value: 3
+    unit: "percent"
+    note: "Prepaid travel booked through the U.S. Bank Travel Center"
+  - category: "top_category"
+    value: 2
+    unit: "percent"
+    mode: auto_top_spend
+    choices: 3
+    eligible_categories:
+      - dining
+      - drugstores
+      - entertainment
+      - gas
+      - ev_charging
+      - groceries
+      - shipping
+      - airlines
+      - hotels
+      - car_rentals
+      - utilities
+      - office_supplies
+      - phone
+    note: "Automatically on your top 3 eligible categories outside Amazon each billing cycle, from a list that also includes advertising, software and accounting services; first $150,000 a year, then 1%"
+    spend_cap: 150000
+    cap_period: annual
+    rate_after_cap: 1
+  - category: "everything_else"
+    value: 1
+    unit: "percent"
+signup_bonus:
+  value: 0
+  type: "cash"
+  spend_requirement: 0
+  timeframe_months: 3
+  note: "Welcome offers are targeted: U.S. Bank advertises an Amazon gift card or statement credit of $100 or more, with the spend set in your offer"
+apr:
+  regular:
+    min: 17.99
+    max: 29.99
+benefits:
+  - name: "0% Equal Monthly Payments"
+    value: 0
+    description: "Split Amazon.com and Amazon Business purchases into 3, 6 or 12 equal monthly payments at 0% APR with no setup fee (minimums of $100, $250 and $500); split purchases do not earn rewards"
+    frequency: "per_purchase"
+    category: "shopping"
+  - name: "Free Employee and Virtual Cards"
+    value: 0
+    description: "Free employee cards and unlimited virtual cards with spend controls and limits"
+    frequency: "ongoing"
+    category: "business"
+  - name: "Mastercard Easy Savings"
+    value: 0
+    description: "Automatic rebates at participating merchants through the Mastercard Easy Savings program"
+    frequency: "ongoing"
+    category: "business"
+our_take: >
+  The Amazon Business World Elite Mastercard is the U.S. Bank Amazon
+  business card for companies without Prime. It earns 3% back on Amazon,
+  Amazon Business, AWS and Whole Foods and on prepaid travel through the
+  U.S. Bank Travel Center, plus 2% on your top three business categories
+  each billing cycle, each on up to $150,000 a year. There is no annual fee
+  or foreign transaction fee, and Amazon purchases can be split into 0%
+  monthly payments, though split purchases earn nothing. If your business
+  already pays for Prime, the Prime Business version earns 5% instead of 3%
+  on the same Amazon spend, so this card is mainly for businesses that do
+  not want a Prime membership.

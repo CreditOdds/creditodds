@@ -1,0 +1,176 @@
+name: "IHG One Rewards Premier Select"
+bank: "Chase"
+slug: "ihg-one-rewards-premier-select"
+image: "ihg-one-rewards-premier-select.png"
+accepting_applications: true
+release_date: "2026-10-01"
+category: "travel"
+annual_fee: 350
+reward_type: "points"
+# Chase's card page does not name the network; the launch press release says
+# every IHG card carries World or World Elite Mastercard benefits, and TPG /
+# Upgraded Points / Frequent Miler all list World Elite Mastercard.
+network: "mastercard"
+foreign_transaction_fee: false
+apply_link: https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select
+tags:
+  - hotel
+  - travel
+  - premium
+  - rewards
+rewards:
+  # Card-only rates. Chase's "up to 28x" headline stacks 12x card + 10x IHG
+  # member base + 6x Platinum Elite bonus on direct-booked stays.
+  - category: hotels
+    value: 12
+    unit: points_per_dollar
+    note: "IHG Hotels & Resorts; up to 28x total with IHG One Rewards member and Platinum Elite earnings"
+    merchant_specific: true
+    merchant_gate: [ihg]
+  - category: dining
+    value: 6
+    unit: points_per_dollar
+    note: "Restaurants, including takeout and eligible delivery"
+  - category: travel
+    value: 6
+    unit: points_per_dollar
+    note: "Other travel, excluding hotels that participate in IHG One Rewards"
+  - category: everything_else
+    value: 3
+    unit: points_per_dollar
+signup_bonus:
+  value: 150000
+  type: "points"
+  spend_requirement: 4000
+  timeframe_months: 3
+  note: "Plus 10,000 bonus points for adding an authorized user in the first 3 months. The 200,000-point launch offer ended November 18, 2026"
+apr:
+  regular:
+    min: 19.49
+    max: 27.99
+benefits:
+  - name: "Anniversary Free Night"
+    value: 0
+    description: "One free night each account anniversary at properties costing up to 60,000 points, with the option to top off using points"
+    frequency: "annual"
+    category: "hotel"
+  - name: "Second Free Night"
+    value: 0
+    description: "A second free night valid up to 60,000 points after $40,000 in purchases in a calendar year"
+    frequency: "annual"
+    category: "hotel"
+  - name: "Platinum Elite Status"
+    value: 0
+    description: "Automatic IHG One Rewards Platinum Elite status for as long as you remain a cardmember"
+    frequency: "ongoing"
+    category: "hotel"
+  - name: "Diamond Elite Status Upgrade"
+    value: 0
+    description: "IHG One Rewards Diamond Elite status for the rest of the year and the following year after $25,000 in purchases in a calendar year"
+    frequency: "annual"
+    category: "hotel"
+    enrollment_required: false
+  - name: "Elite Night Credits"
+    value: 0
+    description: "20 Elite Night Credits at account opening and each calendar year, plus 2 for every $5,000 spent and 5 more after $15,000 in purchases each calendar year"
+    frequency: "annual"
+    category: "hotel"
+    enrollment_required: false
+  - name: "Annual Spend Bonus"
+    value: 0
+    description: "20,000 bonus points after $15,000 in purchases each calendar year"
+    frequency: "annual"
+    category: "hotel"
+  - name: "IHG Food and Beverage Reward"
+    value: 300
+    description: "A $75 Food and Beverage Reward each quarter to use at participating IHG hotels, up to $300 per year; unused value expires at the end of each quarter"
+    frequency: "quarterly"
+    category: "hotel"
+    enrollment_required: false
+  - name: "Airline Statement Credit"
+    value: 200
+    description: "$200 statement credit each calendar year after spending at least $250 on flights purchased directly with an airline, through 12/31/27"
+    frequency: "annual"
+    category: "travel"
+    enrollment_required: false
+  - name: "United TravelBank Cash"
+    value: 50
+    description: "A $25 United TravelBank Cash deposit for January to June and another for July to December, up to $50 each calendar year, after registering your card with your MileagePlus account"
+    frequency: "semi_annual"
+    category: "travel"
+    enrollment_required: true
+  - name: "Global Entry / TSA PreCheck Statement Credit"
+    value: 120
+    description: "Statement credit of up to $120 every four years for the Global Entry, TSA PreCheck, or NEXUS application fee"
+    frequency: "multi_year"
+    frequency_years: 4
+    category: "travel"
+    enrollment_required: false
+  - name: "4th Reward Night Free"
+    value: 0
+    description: "4th night free on IHG reward stays of four or more consecutive nights"
+    frequency: "ongoing"
+    category: "hotel"
+  - name: "Points Purchase Discount"
+    value: 30
+    value_unit: "percent"
+    description: "Save 30% when purchasing IHG One Rewards points with this card"
+    frequency: "per_purchase"
+    category: "rewards"
+    enrollment_required: false
+  - name: "DoorDash DashPass"
+    value: 0
+    description: "One-year complimentary DashPass membership with $0 delivery fees, when activated by Dec 31, 2027"
+    frequency: "annual"
+    category: "dining"
+    enrollment_required: true
+    merchants:
+      - doordash
+  - name: "DoorDash Non-Restaurant Promo"
+    value: 120
+    description: "$10 off one non-restaurant DoorDash order each month through Dec 31, 2027 while enrolled in the Chase DashPass membership"
+    frequency: "monthly"
+    category: "dining"
+    enrollment_required: true
+    merchants:
+      - doordash
+  - name: "Instacart Credit"
+    value: 120
+    description: "A $10 Instacart credit each month (up to $120 a year) plus a complimentary 3-month Instacart+ membership; an active Instacart+ membership is required, and benefits end 12/31/27"
+    frequency: "monthly"
+    category: "shopping"
+    enrollment_required: true
+    merchants:
+      - instacart
+  - name: "Trip Cancellation / Interruption Insurance"
+    value: 0
+    description: "Reimbursement of up to $5,000 per traveler and $10,000 per trip for prepaid, nonrefundable travel when a covered reason cancels or cuts short your trip"
+    frequency: "per_trip"
+    category: "insurance"
+  - name: "Baggage Delay Insurance"
+    value: 0
+    description: "Up to $100 a day for 3 days for essential purchases when your bags are delayed"
+    frequency: "per_trip"
+    category: "insurance"
+  - name: "Lost Luggage Reimbursement"
+    value: 0
+    description: "Up to $3,000 per passenger for checked or carry-on bags that are lost or damaged by the carrier"
+    frequency: "per_trip"
+    category: "insurance"
+  - name: "Purchase Protection"
+    value: 0
+    description: "Covers new purchases for 120 days against damage or theft, up to $500 per item"
+    frequency: "per_claim"
+    category: "insurance"
+our_take: >
+  The IHG One Rewards Premier Select is Chase's top IHG card, and its $350
+  fee buys a lot for a regular IHG guest: automatic Platinum Elite status, an
+  anniversary free night worth up to 60,000 points, up to $300 a year in food
+  and beverage credits at IHG hotels, and a $200 airline credit through 2027.
+  It earns 12 points per dollar at IHG, 6 on dining and other travel, and a
+  strong 3 on everything else. The catch is that most of the value comes in
+  pieces: the food and beverage credit is issued $75 a quarter and expires if
+  you do not stay that quarter, and the airline credit needs $250 of direct
+  airline spend each year. If you stay at IHG several times a year, the free
+  night and quarterly credits alone can cover the fee; if not, the $150
+  Premier is the safer pick.

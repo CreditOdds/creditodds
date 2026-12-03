@@ -1,0 +1,37 @@
+name: "Fifth Third Truly Simple"
+bank: "Fifth Third Bank"
+slug: "fifth-third-truly-simple"
+image: "fifth-third-truly-simple.png"
+accepting_applications: true
+# Fifth Third relaunched the Truly Simple name on 2026-09-01 with an 18-month
+# intro period (the older version had 15 months).
+release_date: "2026-09-01"
+category: "balance_transfer"
+annual_fee: 0
+network: "mastercard"
+# The 2026-09-01 press release said no international transaction fee, but the
+# live product page (APRs accurate as of 10/6/2026) lists a 3% fee.
+foreign_transaction_fee: true
+apply_link: https://www.53.com/content/fifth-third/en/personal-banking/bank/credit-cards/truly-simple.html
+tags:
+  - balance_transfer
+apr:
+  purchase_intro:
+    rate: 0
+    months: 18
+  balance_transfer_intro:
+    rate: 0
+    months: 18
+  regular:
+    min: 18.74
+    max: 29.74
+our_take: >
+  The Fifth Third Truly Simple is a no-annual-fee Mastercard built for
+  paying down debt rather than earning rewards. Its 0% intro APR lasts 18
+  billing cycles on both purchases and balance transfers, then a variable
+  18.74% to 29.74% applies. Transfers cost $5 or 4%, a point higher than the
+  3% several competing cards charge, which adds about $50 on a $5,000
+  balance. It earns no points or cash back and charges a 3% foreign
+  transaction fee. It is a reasonable pick for Fifth Third customers who
+  want to manage a transfer in the same app as their checking account, but
+  the longest 21-month balance transfer offers elsewhere give more runway.

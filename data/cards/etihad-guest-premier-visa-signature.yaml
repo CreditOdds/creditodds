@@ -1,0 +1,104 @@
+name: "Etihad Guest Premier Visa Signature"
+bank: "FNBO"
+slug: "etihad-guest-premier-visa-signature"
+image: "etihad-guest-premier-visa-signature.png"
+accepting_applications: true
+release_date: "2026-11-20"
+category: "travel"
+annual_fee: 499
+reward_type: "miles"
+network: "visa"
+foreign_transaction_fee: false
+apply_link: https://www.etihad.com/en-us/etihadguest/our-partners/financial/uscard
+tags:
+  - airline
+  - travel
+  - premium
+rewards:
+  # FNBO's Summary of Credit Terms defines each category. Rates do not stack:
+  # an Etihad or partner purchase made abroad earns only the airline rate.
+  - category: airlines
+    value: 5
+    unit: points_per_dollar
+    note: "Etihad Airways purchases made at etihad.com, the Etihad app, or Etihad locations"
+    merchant_specific: true
+    merchant_gate: [etihad-airways]
+  - category: airlines
+    value: 3
+    unit: points_per_dollar
+    note: "Purchases made directly with Etihad Guest participating partner airlines; online travel agencies do not count"
+    merchant_specific: true
+  - category: foreign_transactions
+    value: 2
+    unit: points_per_dollar
+    note: "Purchases from merchants located outside the U.S."
+  - category: everything_else
+    value: 1
+    unit: points_per_dollar
+signup_bonus:
+  value: 60000
+  type: "miles"
+  spend_requirement: 7000
+  timeframe_months: 3
+  note: "20,000 miles after your first purchase plus 40,000 miles after $7,000 in net purchases within the first 3 billing cycles. Launch offer, apply by February 3, 2027"
+apr:
+  # FNBO prices this card at a single variable rate (Prime + 16.74%).
+  regular:
+    min: 23.74
+    max: 23.74
+benefits:
+  - name: "Etihad Guest Gold Status"
+    value: 0
+    description: "Etihad Guest Silver tier at account opening, upgraded to Gold after your first Etihad purchase within 90 days. Keep Gold each year by spending $40,000 on the card or $8,000 on Etihad purchases"
+    frequency: "annual"
+    category: "travel"
+  - name: "Tier Miles on Card Spend"
+    value: 0
+    description: "Earn 1 Tier Mile per dollar on card purchases with no annual cap, toward Etihad Guest status"
+    frequency: "ongoing"
+    category: "travel"
+  - name: "Priority Pass Membership"
+    value: 0
+    description: "Complimentary Priority Pass digital membership with access to more than 1,900 airport lounges; activation required"
+    frequency: "annual"
+    category: "lounge"
+    enrollment_required: true
+  - name: "In-Flight Wi-Fi Miles"
+    value: 3000
+    value_unit: "miles"
+    description: "3,000 Etihad Guest Miles for in-flight Wi-Fi after your first Etihad purchase and again each card anniversary"
+    frequency: "annual"
+    category: "travel"
+  - name: "Global Entry / TSA PreCheck Statement Credit"
+    value: 120
+    description: "Statement credit of up to $120 every 48 months for the Global Entry or TSA PreCheck application fee"
+    frequency: "multi_year"
+    frequency_years: 4
+    category: "travel"
+    enrollment_required: false
+  - name: "Lost Luggage Reimbursement"
+    value: 0
+    description: "Up to $3,000 for checked or carry-on bags that are lost or stolen"
+    frequency: "per_trip"
+    category: "insurance"
+  - name: "Travel Accident Insurance"
+    value: 0
+    description: "Up to $500,000 in travel accident coverage when you pay for your fare with the card"
+    frequency: "per_trip"
+    category: "insurance"
+  - name: "Visa Signature Benefits"
+    value: 0
+    description: "Visa Signature protections and services, including access to the Visa Signature Luxury Hotel Collection"
+    frequency: "ongoing"
+    category: "travel"
+our_take: >
+  The Etihad Guest Premier Visa Signature is the $499 version of Etihad's
+  U.S. card, and its pitch is Gold status: Silver on approval, Gold after
+  your first Etihad purchase within 90 days, kept by spending $40,000 a year
+  on the card or $8,000 with Etihad. It earns 5 miles per dollar on Etihad, 3
+  on partner airlines, 2 on purchases made outside the U.S., and 1 everywhere
+  else, and adds a Priority Pass membership, a Global Entry or TSA PreCheck
+  credit, and 3,000 Wi-Fi miles a year. The launch offer of up to 60,000
+  miles runs through February 3, 2027, but needs $7,000 of spend. With no
+  hotel or travel credits to offset the fee, this only makes sense if you fly
+  Etihad enough for Gold to matter.

@@ -1,0 +1,74 @@
+name: "Royal ONE Visa Signature"
+bank: "Bank of America"
+slug: "royal-one-visa-signature"
+image: "royal-one-visa-signature.png"
+accepting_applications: true
+# Announced 2026-03-31 with Royal Caribbean Group; applications were open by
+# late April 2026. Replaced the Royal Caribbean Visa Signature. Earns across
+# Royal Caribbean, Celebrity Cruises and Silversea.
+category: "travel"
+annual_fee: 0
+reward_type: "points"
+network: "visa"
+foreign_transaction_fee: false
+apply_link: https://www.bankofamerica.com/credit-cards/products/royal-one-credit-card/
+tags:
+  - travel
+  - rewards
+rewards:
+  - category: "travel"
+    value: 3
+    unit: "points_per_dollar"
+    note: "Royal Caribbean, Celebrity Cruises and Silversea purchases"
+    merchant_specific: true
+    merchant_gate: [royal-caribbean, celebrity-cruises]
+  - category: "groceries"
+    value: 2
+    unit: "points_per_dollar"
+    note: "Grocery stores and supermarkets, excluding superstores"
+  - category: "gas"
+    value: 2
+    unit: "points_per_dollar"
+  - category: "ev_charging"
+    value: 2
+    unit: "points_per_dollar"
+  - category: "everything_else"
+    value: 1
+    unit: "points_per_dollar"
+signup_bonus:
+  value: 30000
+  type: "points"
+  spend_requirement: 1500
+  timeframe_months: 3
+  note: "Bank of America values 30,000 points at $300 toward cruise discounts or onboard credit"
+apr:
+  regular:
+    min: 17.74
+    max: 27.74
+benefits:
+  - name: "Anniversary Cruise Discount"
+    value: 100
+    description: "A $100 cruise discount each card anniversary after $10,000 in net purchases in the prior year; expires at the next anniversary"
+    frequency: "annual"
+    category: "travel"
+  - name: "Priority Boarding"
+    value: 0
+    description: "Royal ONE priority boarding lane on participating Royal Caribbean Group sailings"
+    frequency: "per_trip"
+    category: "travel"
+  - name: "Visa Signature Benefits"
+    value: 0
+    description: "Visa Signature travel and purchase protections"
+    frequency: "ongoing"
+    category: "travel"
+our_take: >
+  The Royal ONE Visa Signature is Bank of America's no-annual-fee cruise
+  card for Royal Caribbean Group, earning 3 points per dollar on Royal
+  Caribbean, Celebrity and Silversea, 2 on groceries, gas and EV charging,
+  and 1 elsewhere. Points are worth about a cent each but only toward cruise
+  discounts or onboard credit, so they suit someone who books with these
+  lines anyway. The welcome offer is 30,000 points, about $300, after $1,500
+  in 90 days, and a $100 anniversary cruise discount needs $10,000 in yearly
+  spend. Priority boarding and no foreign transaction fee round it out. For
+  regular Royal Caribbean Group cruisers it is an easy keeper; anyone else
+  gets more from a flexible cash back card.
