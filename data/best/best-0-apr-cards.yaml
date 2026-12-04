@@ -28,11 +28,6 @@
 #   longer interest-free period for that purpose, although its shorter
 #   purchase intro period may not appeal to everyone.
 #
-# #6 chase-slate-edge  [GPT #6, Gemini #6, Claude #6]
-#   While it lacks an introductory offer, its no annual fee structure may
-#   still appeal to those who want a straightforward credit card without
-#   ongoing costs.
-#
 # ============================================================
 
 id: best-0-apr-cards
@@ -93,8 +88,3 @@ cards:
       score: 7
       ranks: { openai: 5, gemini: 5, claude: 4 }
 
-  - slug: chase-slate-edge
-    highlight: The Chase Slate Edge has no annual fee but does not offer a 0% intro APR on purchases or balance transfers, with a regular APR of 28.99%.
-    consensus:
-      score: 3
-      ranks: { openai: 6, gemini: 6, claude: 6 }
