@@ -169,7 +169,7 @@ cards:
   - slug: american-express-gold-card
     badge: Best for Foodies
     previous_rank: 5
-    highlight: Receive 100,000 points after spending $8,000 in the first 6 months with an annual fee of $325. Earn 4 points per dollar on dining and groceries, up to $50,000 per year.
+    highlight: Receive 100,000 points after spending $8,000 in the first 6 months with an annual fee of $325. Earn 4 points per dollar at restaurants (up to $50,000 per year) and U.S. supermarkets (up to $25,000 per year).
     consensus:
       score: 31
       ranks: { openai: 7, gemini: 6, claude: 7 }

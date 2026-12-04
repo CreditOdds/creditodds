@@ -182,7 +182,7 @@ cards:
 
   - slug: citi-aadvantage-platinum-select-world-elite-m
     previous_rank: 3
-    highlight: Receive 50,000 miles after spending $2,500 in the first 3 months with a $99 annual fee. Earn 2 miles per dollar on eligible American Airlines purchases.
+    highlight: Receive 80,000 miles after spending $3,500 in the first 4 months with a $99 annual fee. Earn 2 miles per dollar on eligible American Airlines purchases.
     consensus:
       score: 32
       ranks: { openai: 9, gemini: 3, claude: 13 }

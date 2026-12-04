@@ -112,7 +112,7 @@ cards:
 
   - slug: american-express-gold-card
     badge: Best Premium
-    highlight: Earn 4 points per dollar at restaurants and U.S. supermarkets on up to $25,000 per year, then 1 point. The card offers a 100,000-point signup bonus after spending $8,000 in the first 6 months, with a $325 annual fee.
+    highlight: Earn 4 points per dollar at restaurants (up to $50,000 per year) and U.S. supermarkets (up to $25,000 per year), then 1 point. The card offers a 100,000-point signup bonus after spending $8,000 in the first 6 months, with a $325 annual fee.
     consensus:
       score: 32
       ranks: { openai: 2, gemini: 1, claude: 4 }

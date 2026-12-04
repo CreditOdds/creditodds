@@ -104,7 +104,7 @@ cards:
       ranks: { openai: 1, gemini: 3, claude: 1 }
 
   - slug: citi-double-cash
-    highlight: Receive a $200 cash bonus after spending $1,500 in the first 6 months. Earn 2% cash back on all purchases, 1% when you buy and 1% when you pay.
+    highlight: Receive a $200 cash bonus after spending $750 in the first 3 months. Earn 2% cash back on all purchases, 1% when you buy and 1% when you pay.
     consensus:
       score: 30
       ranks: { openai: 2, gemini: 1, claude: 3 }
