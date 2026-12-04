@@ -8,17 +8,19 @@ tags:
   - "benefit-change"
 bank: "Chase"
 card_slugs:
+  - "ihg-one-rewards-premier-select"
   - "ihg-rewards-club-premier-credit-card"
   - "ihg-rewards-premier-business"
   - "ihg-rewards-club-traveler-credit-card"
 card_names:
+  - "IHG One Rewards Premier Select"
   - "IHG One Rewards Premier"
   - "IHG One Rewards Premier Business"
   - "IHG Rewards Club Traveler"
 source: "Chase Media Center"
 source_url: "https://media.chase.com/news/ihg-premier-select-card-portfolio-updates"
 body: |
-  Chase and IHG announced on **October 1, 2026** a new top-tier hotel card, the **IHG One Rewards Premier Select**, along with updates to all three existing IHG cards.
+  Chase and IHG announced on **October 1, 2026** a new top-tier hotel card, the [IHG One Rewards Premier Select](/card/ihg-one-rewards-premier-select), along with updates to all three existing IHG cards.
 
   ## IHG One Rewards Premier Select
 

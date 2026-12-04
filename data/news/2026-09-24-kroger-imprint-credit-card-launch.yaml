@@ -4,10 +4,14 @@ title: "Kroger Relaunches Its Card With Imprint"
 summary: "Kroger launched a new no annual fee Mastercard on September 23, 2026, run by Imprint and issued by First Bank & Trust. It earns up to 5x points on Kroger pickup and delivery, 4x on Kroger fuel, 3x in Kroger stores and 2x on dining, utilities and travel, and includes a free Boost Essential membership. It replaces the U.S. Bank Kroger cards that closed to applicants in May."
 tags:
   - "new-card"
+card_slugs:
+  - "kroger-rewards-mastercard"
+card_names:
+  - "Kroger Rewards Mastercard"
 source: "Doctor of Credit"
 source_url: "https://www.doctorofcredit.com/new-kroger-credit-card-launches-100-bonus-free-boost-membership-no-annual-fee/"
 body: |
-  Kroger has a co-brand credit card again. The new Kroger Rewards Mastercard
+  Kroger has a co-brand credit card again. The new [Kroger Rewards Mastercard](/card/kroger-rewards-mastercard)
   went live on **September 23, 2026**, with fintech **Imprint** running the
   program and **First Bank & Trust** as the issuing bank. It has **no annual
   fee**.

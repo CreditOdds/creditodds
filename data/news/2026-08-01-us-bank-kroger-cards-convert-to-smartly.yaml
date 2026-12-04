@@ -9,6 +9,8 @@ bank: "U.S. Bank"
 card_slug: "us-bank-smartly-visa-signature"
 card_name: "Smartly Visa Signature"
 replacement_cards:
+  - slug: "kroger-rewards-mastercard"
+    reason: "Kroger's new co-brand card from Imprint: up to 5x on Kroger pickup and delivery and 4x on Kroger fuel, with no annual fee."
   - slug: "blue-cash-preferred-card"
     reason: "6% back at U.S. supermarkets on the first $6,000 a year, plus 3% on gas."
   - slug: "blue-cash-everyday-card"

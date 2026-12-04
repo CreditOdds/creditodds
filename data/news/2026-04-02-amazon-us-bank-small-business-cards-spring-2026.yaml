@@ -5,9 +5,17 @@ summary: "Amazon is ending its 8-year partnership with American Express and laun
 tags:
   - "new-card"
 bank: "U.S. Bank"
+card_slugs:
+  - "prime-business-world-elite-mastercard"
+  - "amazon-business-world-elite-mastercard"
+card_names:
+  - "Prime Business World Elite Mastercard"
+  - "Amazon Business World Elite Mastercard"
 source: "Bloomberg"
 source_url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdzF4X2lsQzJMcEtYOGFwQjBudkt1bW9qekVIbmhQUm1fWGwzN1RXc1BQaHpFMS1zUkl6UGpBb3hma2ZHUVJRS3FaN19qdW5BdWFILVlIcms0XzNZUVp6WGFGQjNYeWZKb2U4eFRrMkJWM1RQWXhxX3lyeVFkWWNWQ1hCVGFONTA4RlRqVTRNa0hqNC14TTRVVlpKUXhFWTI2SEVBSEw2UEx3aEZZaWxCQ0JsVW0"
 body: |
+  **Update:** The two cards launched on **May 13, 2026**: the [Prime Business World Elite Mastercard](/card/prime-business-world-elite-mastercard), which requires an eligible Prime membership and earns 5% back at Amazon, and the [Amazon Business World Elite Mastercard](/card/amazon-business-world-elite-mastercard), which earns 3% back at Amazon without Prime. Neither has an annual fee.
+
   Amazon is ending its **8-year partnership with American Express** and pivoting to U.S. Bank and Mastercard for its small business credit card offerings. The company will launch **two new small business cards in spring 2026**, marking a significant strategic shift in its payment partnerships.
   
   The move away from American Express represents a major change in Amazon's credit card strategy, though specific details about the new cards' rewards structures, annual fees, and eligibility requirements have not yet been disclosed. The partnership with U.S. Bank and Mastercard will replace the existing American Express business card offerings that Amazon currently maintains.

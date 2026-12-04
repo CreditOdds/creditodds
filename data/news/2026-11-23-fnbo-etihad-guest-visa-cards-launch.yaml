@@ -5,10 +5,16 @@ summary: "Etihad Airways and FNBO launched Etihad's first U.S. credit cards on N
 tags:
   - "new-card"
 bank: "FNBO"
+card_slugs:
+  - "etihad-guest-visa-signature"
+  - "etihad-guest-premier-visa-signature"
+card_names:
+  - "Etihad Guest Visa Signature"
+  - "Etihad Guest Premier Visa Signature"
 source: "Doctor of Credit"
 source_url: "https://www.doctorofcredit.com/fnbo-etihad-launches-two-new-credit-cards/"
 body: |
-  Etihad Airways has its first U.S. credit cards. Issued by **FNBO** on Visa Signature, the two cards launched on **November 20, 2026**, according to Doctor of Credit, Upgraded Points and Parade. Neither card charges foreign transaction fees.
+  Etihad Airways has its first U.S. credit cards, the [Etihad Guest Visa Signature](/card/etihad-guest-visa-signature) and the [Etihad Guest Premier Visa Signature](/card/etihad-guest-premier-visa-signature). Issued by **FNBO** on Visa Signature, the two cards launched on **November 20, 2026**, according to Doctor of Credit, Upgraded Points and Parade. Neither card charges foreign transaction fees.
 
   ## Etihad Guest Visa Signature ($99)
 

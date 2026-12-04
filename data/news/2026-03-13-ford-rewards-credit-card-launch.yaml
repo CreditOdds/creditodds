@@ -5,10 +5,14 @@ summary: "Ford Motor Company and Bread Financial have launched the new Ford Rewa
 tags:
   - "new-card"
 bank: "Bread Financial"
+card_slugs:
+  - "ford-rewards-visa-signature"
+card_names:
+  - "Ford Rewards Visa Signature"
 source: "Ford Authority"
 source_url: "https://fordauthority.com/2026/03/new-ford-rewards-credit-card-launches-with-installment-loan-program/"
 body: |
-  Ford Motor Company and Bread Financial have introduced the **Ford Rewards Visa Signature credit card**, marking a new entry in the automotive-branded rewards space.
+  Ford Motor Company and Bread Financial have introduced the [Ford Rewards Visa Signature](/card/ford-rewards-visa-signature) credit card, marking a new entry in the automotive-branded rewards space.
   
   The card features a **0% installment loan program** designed specifically for vehicle-related purchases, allowing Ford customers to finance automotive expenses alongside traditional credit card transactions. The card also offers points-earning opportunities across multiple purchase categories, though specific earning rates and category details were not disclosed.
   

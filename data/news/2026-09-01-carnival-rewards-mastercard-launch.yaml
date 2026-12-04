@@ -5,10 +5,14 @@ summary: "Carnival Cruise Line and Barclays launched the no annual fee Carnival 
 tags:
   - "new-card"
 bank: "Barclays"
+card_slugs:
+  - "carnival-rewards-mastercard"
+card_names:
+  - "Carnival Rewards Mastercard"
 source: "Carnival Cruise Line"
 source_url: "https://www.prnewswire.com/news-releases/carnival-cruise-line-and-barclays-launch-new-carnival-rewards-mastercard-to-accelerate-travel-experience-through-everyday-purchase-power-302863071.html"
 body: |
-  Carnival Cruise Line and Barclays announced the **Carnival Rewards Mastercard** on **September 1, 2026**, replacing the Carnival World Mastercard as the cruise line's co-brand card and tying it to the new Carnival Rewards loyalty program.
+  Carnival Cruise Line and Barclays announced the [Carnival Rewards Mastercard](/card/carnival-rewards-mastercard) on **September 1, 2026**, replacing the Carnival World Mastercard as the cruise line's co-brand card and tying it to the new Carnival Rewards loyalty program.
 
   ## Earning and benefits
 
