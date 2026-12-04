@@ -1,6 +1,7 @@
 // Create clients and set shared const values outside of the handler.
 const mysql = require("../db");
 const { getClientIp } = require("../click-identity");
+const { assessSubmission, holdRecentRecords } = require("../lib/record-risk");
 
 // Yup Schema Validation for Record Submit
 const yup = require("yup");
@@ -178,6 +179,26 @@ exports.UserRecordsHandler = async (event) => {
             } else {
               value.starting_credit_limit = null;
             }
+
+            // Silent risk check (src/lib/record-risk.js). A flagged record is
+            // stored and acknowledged exactly like any other, but with
+            // admin_review = 0 so it stays out of public stats until an admin
+            // releases it. Never surface the verdict to the submitter: a
+            // visible rejection teaches them which numbers to fake.
+            const risk = await assessSubmission(mysql, submitterId, {
+              ...value,
+              submit_datetime: new Date(),
+            });
+            if (risk.hold) {
+              console.info("record-risk: holding submission", {
+                submitterId,
+                card_id: value.card_id,
+                score: risk.score,
+                flags: risk.flags.map((f) => f.code),
+              });
+              await holdRecentRecords(mysql, submitterId);
+            }
+
             const results = await mysql.query("INSERT INTO records SET ?", {
               card_id: value.card_id,
               result: value.result,
@@ -197,7 +218,7 @@ exports.UserRecordsHandler = async (event) => {
               inquiries_3: value.inquiries_3,
               inquiries_12: value.inquiries_12,
               inquiries_24: value.inquiries_24,
-              admin_review: 1,
+              admin_review: risk.hold ? 0 : 1,
             });
             await mysql.end();
             return results;
@@ -239,8 +260,43 @@ exports.UserRecordsHandler = async (event) => {
           value.starting_credit_limit = null;
         }
 
-        // Owner-scoped update. Re-set admin_review = 1 so edits remain visible
-        // (admin can re-vet via the existing admin tools if needed).
+        // Owner-scoped. A held record stays held through edits (otherwise an
+        // edit would be a way out of review); a published one is re-checked
+        // with the edited values, the same silent way as a new submission.
+        const existing = await mysql.query(
+          `SELECT card_id, admin_review FROM records
+           WHERE record_id = ? AND submitter_id = ? AND active = 1`,
+          [recordId, submitterId]
+        );
+        if (existing.length === 0) {
+          await mysql.end();
+          response = {
+            statusCode: 404,
+            headers: responseHeaders,
+            body: JSON.stringify({ error: "Record not found or not owned by user" }),
+          };
+          break;
+        }
+        let adminReview = Number(existing[0].admin_review) === 0 ? 0 : 1;
+        if (adminReview === 1) {
+          const risk = await assessSubmission(
+            mysql,
+            submitterId,
+            { ...value, card_id: existing[0].card_id },
+            { excludeRecordId: Number(recordId) }
+          );
+          if (risk.hold) {
+            console.info("record-risk: holding edited record", {
+              submitterId,
+              record_id: recordId,
+              score: risk.score,
+              flags: risk.flags.map((f) => f.code),
+            });
+            await holdRecentRecords(mysql, submitterId);
+            adminReview = 0;
+          }
+        }
+
         const result = await mysql.query(
           `UPDATE records SET ? WHERE record_id = ? AND submitter_id = ? AND active = 1`,
           [
@@ -259,7 +315,7 @@ exports.UserRecordsHandler = async (event) => {
               inquiries_3: value.inquiries_3,
               inquiries_12: value.inquiries_12,
               inquiries_24: value.inquiries_24,
-              admin_review: 1,
+              admin_review: adminReview,
             },
             recordId,
             submitterId,

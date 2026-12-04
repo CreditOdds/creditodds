@@ -3,6 +3,12 @@ const yup = require("yup");
 const mysql = require("../db");
 const { logAuditAction } = require("../lib/audit-log");
 const { validateReferralLink } = require("../lib/validate-referral-link");
+const {
+  loadSubmitterContexts,
+  loadCardStatsMap,
+  flagsForRecord,
+  summarizeSubmitter,
+} = require("../lib/record-risk");
 
 // Fallback admin user IDs (Firebase UIDs) - used if custom claims not set
 const FALLBACK_ADMIN_IDS = ['zXOyHmGl7HStyAqEdLsgXLA5inS2'];
@@ -82,6 +88,7 @@ exports.AdminStatsHandler = async (event) => {
       referralsCount,
       uniqueSubmitters,
       pendingReferrals,
+      heldRecords,
       recordsToday,
       recordsThisWeek,
       topCards
@@ -90,6 +97,7 @@ exports.AdminStatsHandler = async (event) => {
       mysql.query("SELECT COUNT(*) as count FROM referrals"),
       mysql.query("SELECT COUNT(DISTINCT submitter_id) as count FROM records"),
       mysql.query("SELECT COUNT(*) as count FROM referrals WHERE admin_approved = 0"),
+      mysql.query("SELECT COUNT(*) as count FROM records WHERE admin_review = 0 AND active = 1"),
       mysql.query("SELECT COUNT(*) as count FROM records WHERE DATE(submit_datetime) = CURDATE()"),
       mysql.query("SELECT COUNT(*) as count FROM records WHERE submit_datetime >= DATE_SUB(CURDATE(), INTERVAL 7 DAY)"),
       mysql.query(`
@@ -112,6 +120,7 @@ exports.AdminStatsHandler = async (event) => {
         total_referrals: referralsCount[0].count,
         total_users: uniqueSubmitters[0].count,
         pending_referrals: pendingReferrals[0].count,
+        held_records: heldRecords[0].count,
         records_today: recordsToday[0].count,
         records_this_week: recordsThisWeek[0].count,
         top_cards: topCards
@@ -152,14 +161,21 @@ exports.AdminRecordsHandler = async (event) => {
         const limit = parseInt(event.queryStringParameters?.limit) || 100;
         const offset = parseInt(event.queryStringParameters?.offset) || 0;
         const cardIdFilter = event.queryStringParameters?.card_id;
+        const heldOnly = event.queryStringParameters?.held === 'true';
 
-        let whereClause = '';
+        const conditions = [];
         const queryParams = [];
 
         if (cardIdFilter) {
-          whereClause = 'WHERE r.card_id = ?';
+          conditions.push('r.card_id = ?');
           queryParams.push(parseInt(cardIdFilter));
         }
+        // Held = stored but kept out of public stats by the silent risk
+        // check in user-records (see src/lib/record-risk.js).
+        if (heldOnly) {
+          conditions.push('r.admin_review = 0 AND r.active = 1');
+        }
+        const whereClause = conditions.length ? `WHERE ${conditions.join(' AND ')}` : '';
 
         // Every stored field, always. This used to be conditional on a card
         // filter, which meant the admin Data Points tab could not show a
@@ -193,11 +209,26 @@ exports.AdminRecordsHandler = async (event) => {
           LIMIT ? OFFSET ?
         `, [...queryParams, limit, offset]);
 
-        const countQuery = cardIdFilter
-          ? "SELECT COUNT(*) as total FROM records WHERE card_id = ?"
-          : "SELECT COUNT(*) as total FROM records";
-        const countParams = cardIdFilter ? [parseInt(cardIdFilter)] : [];
-        const countResult = await mysql.query(countQuery, countParams);
+        const countResult = await mysql.query(
+          `SELECT COUNT(*) as total FROM records r ${whereClause}`,
+          queryParams
+        );
+
+        // Risk flags per row, judged against each submitter's full history.
+        // Best effort: a failure here must not blank the Data Points tab.
+        try {
+          const [contexts, cardStats] = await Promise.all([
+            loadSubmitterContexts(mysql, results.map((r) => r.submitter_id)),
+            loadCardStatsMap(mysql, results.map((r) => r.card_id)),
+          ]);
+          for (const row of results) {
+            const ctx = contexts.get(row.submitter_id);
+            if (!ctx) continue;
+            row.risk_flags = flagsForRecord(row, ctx, cardStats.get(row.card_id) || null).flags;
+          }
+        } catch (riskError) {
+          console.error("Error scoring records for admin view:", riskError);
+        }
         await mysql.end();
 
         return {
@@ -263,6 +294,9 @@ exports.AdminRecordsHandler = async (event) => {
           inquiries_3: yup.number().integer().min(0).max(50).nullable(),
           inquiries_12: yup.number().integer().min(0).max(50).nullable(),
           inquiries_24: yup.number().integer().min(0).max(50).nullable(),
+          // 1 = published, 0 = held out of public stats. Lets the admin
+          // release a record the silent risk check held, or hold one by hand.
+          admin_review: yup.number().integer().oneOf([0, 1]),
         });
 
         const validated = await updateSchema.validate(updateData, { stripUnknown: true });
@@ -516,6 +550,22 @@ exports.AdminReferralsHandler = async (event) => {
           ? "SELECT COUNT(*) as total FROM referrals WHERE admin_approved = 0"
           : "SELECT COUNT(*) as total FROM referrals";
         const countResult = await mysql.query(countQuery);
+
+        // Context for the approve/reject decision: how long the submitter has
+        // been around, their records, how many are held, and any risk flags.
+        // Best effort, like the records list.
+        try {
+          const contexts = await loadSubmitterContexts(mysql, results.map((r) => r.submitter_id));
+          const allRecords = [...contexts.values()].flatMap((c) => c.records);
+          const cardStats = await loadCardStatsMap(mysql, allRecords.map((r) => r.card_id));
+          const summaries = new Map();
+          for (const [id, ctx] of contexts) summaries.set(id, summarizeSubmitter(ctx, cardStats));
+          for (const row of results) {
+            row.submitter_risk = summaries.get(row.submitter_id) || null;
+          }
+        } catch (riskError) {
+          console.error("Error scoring referral submitters:", riskError);
+        }
         await mysql.end();
 
         return {

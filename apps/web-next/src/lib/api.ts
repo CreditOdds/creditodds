@@ -1668,6 +1668,8 @@ export interface AdminStats {
   total_referrals: number;
   total_users: number;
   pending_referrals: number;
+  // Records the silent risk check is keeping out of public stats.
+  held_records?: number;
   records_today: number;
   records_this_week: number;
   top_cards: { card_name: string; count: number }[];
@@ -1713,7 +1715,25 @@ export interface AdminRecord {
   inquiries_3?: number | null;
   inquiries_12?: number | null;
   inquiries_24?: number | null;
+  // 1 = published, 0 = held out of public stats (see apps/api/src/lib/record-risk.js).
   admin_review?: number;
+  risk_flags?: RiskFlag[];
+}
+
+// One signal from the silent record-risk check. `weight` adds toward the
+// hold threshold (3).
+export interface RiskFlag {
+  code: string;
+  label: string;
+  weight: number;
+}
+
+// Account-level context shown next to a pending referral.
+export interface SubmitterRisk {
+  first_seen_at: string | null;
+  record_count: number;
+  held_count: number;
+  flags: RiskFlag[];
 }
 
 // Retained as an alias: the endpoint no longer distinguishes summary from
@@ -1731,10 +1751,12 @@ export async function getAdminRecords(
   token: string,
   limit = 100,
   offset = 0,
-  cardId?: number
+  cardId?: number,
+  heldOnly = false
 ): Promise<AdminRecordsResponse> {
   let url = `${API_BASE}/admin/records?limit=${limit}&offset=${offset}`;
   if (cardId) url += `&card_id=${cardId}`;
+  if (heldOnly) url += `&held=true`;
   const res = await fetch(url, {
     headers: { Authorization: `Bearer ${token}` },
     cache: 'no-store',
@@ -1820,6 +1842,7 @@ export interface AdminReferral {
   impressions: number;
   clicks: number;
   unique_clicks?: number;
+  submitter_risk?: SubmitterRisk | null;
 }
 
 export interface AdminReferralsResponse {
