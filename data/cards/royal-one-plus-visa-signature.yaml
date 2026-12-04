@@ -1,0 +1,98 @@
+name: "Royal ONE Plus Visa Signature"
+bank: "Bank of America"
+slug: "royal-one-plus-visa-signature"
+image: "royal-one-plus-visa-signature.png"
+accepting_applications: true
+# Launched months before it was added here; skip the new-card post.
+social_post: false
+# Announced 2026-03-31 with Royal Caribbean Group; applications were open by
+# late April 2026. Earns across Royal Caribbean, Celebrity Cruises and
+# Silversea.
+category: "travel"
+annual_fee: 99
+reward_type: "points"
+network: "visa"
+foreign_transaction_fee: false
+apply_link: https://www.bankofamerica.com/credit-cards/products/royal-one-plus-credit-card/
+tags:
+  - travel
+  - rewards
+  - dining
+rewards:
+  - category: "travel"
+    value: 4
+    unit: "points_per_dollar"
+    note: "Royal Caribbean, Celebrity Cruises and Silversea purchases"
+    merchant_specific: true
+    merchant_gate: [royal-caribbean, celebrity-cruises]
+  - category: "airlines"
+    value: 2
+    unit: "points_per_dollar"
+  - category: "hotels"
+    value: 2
+    unit: "points_per_dollar"
+  - category: "dining"
+    value: 2
+    unit: "points_per_dollar"
+  - category: "groceries"
+    value: 2
+    unit: "points_per_dollar"
+    note: "Grocery stores and supermarkets, excluding superstores"
+  - category: "gas"
+    value: 2
+    unit: "points_per_dollar"
+  - category: "ev_charging"
+    value: 2
+    unit: "points_per_dollar"
+  - category: "everything_else"
+    value: 1
+    unit: "points_per_dollar"
+signup_bonus:
+  value: 60000
+  type: "points"
+  spend_requirement: 2500
+  timeframe_months: 3
+  note: "Bank of America values 60,000 points at $600 toward cruise discounts or onboard credit"
+apr:
+  regular:
+    min: 17.74
+    max: 27.74
+benefits:
+  - name: "Anniversary Cruise Discount"
+    value: 200
+    description: "A $200 cruise discount each card anniversary after $20,000 in net purchases in the prior year; expires at the next anniversary"
+    frequency: "annual"
+    category: "travel"
+  - name: "Priority Suite Boarding"
+    value: 0
+    description: "Suites boarding lane on participating Royal Caribbean Group sailings"
+    frequency: "per_trip"
+    category: "travel"
+  - name: "Priority Luggage Drop-Off"
+    value: 0
+    description: "Suites luggage drop-off at embarkation and debarkation on participating sailings"
+    frequency: "per_trip"
+    category: "travel"
+  - name: "Global Entry / TSA PreCheck Statement Credit"
+    value: 120
+    description: "Statement credit of up to $120 every four years for the Global Entry or TSA PreCheck application fee"
+    frequency: "multi_year"
+    frequency_years: 4
+    category: "travel"
+    enrollment_required: false
+  - name: "Visa Signature Benefits"
+    value: 0
+    description: "Visa Signature travel and purchase protections"
+    frequency: "ongoing"
+    category: "travel"
+our_take: >
+  The Royal ONE Plus Visa Signature is the $99 version of Bank of America's
+  Royal Caribbean Group card, earning 4 points per dollar on Royal
+  Caribbean, Celebrity and Silversea and 2 on airlines, hotels, dining,
+  groceries, gas and EV charging. Points are worth about a cent toward
+  cruise discounts or onboard credit, and the welcome offer is 60,000
+  points, about $600, after $2,500 in 90 days. Suite-lane boarding, priority
+  luggage drop-off and a Global Entry or TSA PreCheck credit make sailing
+  day easier, and a $200 anniversary cruise discount kicks in at $20,000 a
+  year. If you cruise with these lines at least once a year, the broader 2x
+  categories and boarding perks justify the fee over the no-fee Royal ONE.

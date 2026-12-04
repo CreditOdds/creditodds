@@ -1,0 +1,59 @@
+name: "myAcademy Rewards Mastercard"
+bank: "Comenity Capital Bank"
+slug: "myacademy-rewards-mastercard"
+image: "myacademy-rewards-mastercard.png"
+accepting_applications: true
+# Launched months before it was added here; skip the new-card post.
+social_post: false
+release_date: "2026-03-20"
+# Applicants are considered for the Mastercard first and may fall back to the
+# store-only myAcademy Rewards Credit Card (5% at Academy only, 32.74% APR),
+# which replaced the old Academy Sports + Outdoors Credit Card. Not available
+# to California residents.
+category: "cashback"
+annual_fee: 0
+reward_type: "cashback"
+network: "mastercard"
+foreign_transaction_fee: true
+apply_link: https://www.academy.com/myacademy-rewards-credit-card
+tags:
+  - shopping
+  - cashback
+rewards:
+  - category: "sporting_goods"
+    value: 5
+    unit: "percent"
+    note: "Instant 5% discount at Academy Sports + Outdoors stores and Academy.com; excludes gift cards, licenses and in-store services. Academy purchases do not also earn points"
+    merchant_specific: true
+    merchant_gate: [academy-sports-plus-outdoors]
+  - category: "everything_else"
+    value: 2
+    unit: "percent"
+    note: "2 points per $1 on purchases outside Academy, paid as $5 Academy reward certificates for every 500 points; certificates are only usable at Academy"
+signup_bonus:
+  value: 50
+  type: "cash"
+  spend_requirement: 500
+  timeframe_months: 3
+  note: "$50 Academy reward certificate after $500 in purchases outside Academy within 90 days. Separately, $30 off a first Academy purchase of $30.01 or more made the same day you are approved"
+apr:
+  regular:
+    min: 19.74
+    max: 32.74
+benefits:
+  - name: "Free Shipping"
+    value: 0
+    description: "Free standard shipping at Academy.com with no minimum purchase"
+    frequency: "ongoing"
+    category: "shopping"
+our_take: >
+  The myAcademy Rewards Mastercard gives 5% off every purchase at Academy
+  Sports + Outdoors, in store and online, plus free shipping with no
+  minimum and no annual fee. Purchases elsewhere earn 2 points per dollar,
+  but those points arrive as $5 certificates that can only be spent at
+  Academy, so the 2% is store credit rather than cash. The welcome offer is
+  a $50 Academy certificate after $500 in outside spending within 90 days,
+  plus $30 off a same-day first purchase. A 3% foreign transaction fee and
+  APRs up to 32.74% make it a poor card to travel with or carry a balance
+  on. It makes sense for regular Academy shoppers; for everyday spending, a
+  true 2% cash back card is more flexible.

@@ -1,0 +1,96 @@
+name: "Carnival Rewards Mastercard"
+bank: "Barclays"
+slug: "carnival-rewards-mastercard"
+image: "carnival-rewards-mastercard.png"
+accepting_applications: true
+release_date: "2026-09-01"
+# Replaced the Carnival World Mastercard; existing accounts converted at their
+# next billing cycle in September 2026 with FunPoints moving 1:1.
+category: "travel"
+annual_fee: 0
+reward_type: "points"
+network: "mastercard"
+foreign_transaction_fee: false
+# carnival.com carries the 50,000-point offer; the Barclays storefront
+# (cards.barclaycardus.com/banking/cards/carnival-rewards-mastercard/) shows
+# only 20,000 points for the same spend.
+apply_link: https://www.carnival.com/carnival-mastercard
+tags:
+  - travel
+  - rewards
+  - dining
+rewards:
+  - category: "travel"
+    value: 3
+    unit: "points_per_dollar"
+    note: "Carnival Cruise Line purchases; Carnival markets up to 6x by adding up to 3x more from Carnival Rewards loyalty tiers"
+    merchant_specific: true
+    merchant_gate: [carnival-cruise]
+  - category: "dining"
+    value: 2
+    unit: "points_per_dollar"
+    note: "Restaurants and fast food"
+  - category: "groceries"
+    value: 2
+    unit: "points_per_dollar"
+    note: "Grocery stores, excluding Target and Walmart"
+  - category: "everything_else"
+    value: 1
+    unit: "points_per_dollar"
+signup_bonus:
+  value: 50000
+  type: "points"
+  spend_requirement: 1000
+  timeframe_months: 3
+  note: "Limited-time offer through carnival.com; applying through the Barclays site shows 20,000 points for the same spend"
+apr:
+  balance_transfer_intro:
+    rate: 0
+    months: 15
+  regular:
+    min: 18.74
+    max: 29.74
+benefits:
+  - name: "Anniversary Bonus"
+    value: 2500
+    value_unit: "points"
+    description: "2,500 bonus points each card anniversary after spending $2,000 or more in the card membership year"
+    frequency: "annual"
+    category: "rewards"
+  - name: "0% APR on Carnival Cruise Bookings"
+    value: 0
+    description: "0% promotional APR for 6 billing cycles on qualifying Carnival cruise fare purchases"
+    frequency: "per_purchase"
+    category: "travel"
+  - name: "Status Qualifying Stars"
+    value: 0
+    description: "Earn 1 Carnival Rewards Status Qualifying Star per $1 on card purchases toward loyalty tiers"
+    frequency: "ongoing"
+    category: "travel"
+  - name: "Trip Cancellation / Interruption Insurance"
+    value: 0
+    description: "Coverage for prepaid, nonrefundable trip costs when a covered reason cancels or cuts short your trip"
+    frequency: "per_trip"
+    category: "insurance"
+  - name: "Baggage Delay Insurance"
+    value: 0
+    description: "Reimbursement for essential purchases when your checked bags are delayed"
+    frequency: "per_trip"
+    category: "insurance"
+  - name: "Auto Rental Collision Damage Waiver"
+    value: 0
+    description: "Collision damage coverage on eligible rental cars paid for with the card"
+    frequency: "per_rental"
+    category: "insurance"
+our_take: >
+  The Carnival Rewards Mastercard is a no-annual-fee card for Carnival
+  cruisers, earning 3 points per dollar on Carnival purchases, 2 at
+  restaurants and grocery stores, and 1 elsewhere, with no foreign
+  transaction fee. Carnival's "up to 6x" headline counts extra loyalty-tier
+  points you would earn anyway, so 3x is the card's real rate. The best
+  welcome offer, 50,000 points after $1,000 in 90 days, is only on
+  carnival.com; the Barclays site shows 20,000. Points go toward cruises,
+  onboard activities and excursions rather than cash, and 0% financing on
+  Carnival fares for six billing cycles helps spread out a booking. It
+  makes sense if you sail Carnival regularly; otherwise a general travel
+  card offers more flexible rewards.

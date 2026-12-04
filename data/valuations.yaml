@@ -55,4 +55,10 @@ valuations:
     slug: "southwest-rapid-rewards"
     cpp: 1.4
     match: ["southwest"]
+  # Ford values 15,000 points at "up to $75"; redeemable only through Ford
+  # Rewards for service, parts and accessories.
+  - program: "Ford Rewards"
+    slug: "ford-rewards"
+    cpp: 0.5
+    match: ["ford rewards"]
 default_cpp: 1.0

@@ -342,6 +342,10 @@
       "additionalProperties": false,
       "description": "APR details including intro offers and regular rate (optional)"
     },
+    "social_post": {
+      "type": "boolean",
+      "description": "Set to false to skip the automatic new-card social post when this YAML is first merged (read by scripts/post-new-card.js), e.g. for a card that launched months before it was added. Build-time only, stripped from cards.json."
+    },
     "check_ignore": {
       "type": "array",
       "items": { "type": "string" },

@@ -1,0 +1,93 @@
+name: "Ford Rewards Visa Signature"
+bank: "Comenity Capital Bank"
+slug: "ford-rewards-visa-signature"
+image: "ford-rewards-visa-signature.png"
+accepting_applications: true
+# Launched months before it was added here; skip the new-card post.
+social_post: false
+release_date: "2026-03-10"
+# Not the discontinued FNBO FordPass Rewards Visa. Points are worth about half
+# a cent (Ford: 15,000 points = up to $75) and redeem only through Ford
+# Rewards. Ford's "up to 16x" adds 10x from Ford Rewards membership, which
+# members earn without the card.
+category: "rewards"
+annual_fee: 0
+reward_type: "points"
+network: "visa"
+foreign_transaction_fee: true
+apply_link: https://www.ford.com/ford-rewards/visa
+tags:
+  - rewards
+  - dining
+rewards:
+  # There is no store page for Ford dealerships, so the 6x on Ford purchases
+  # (participating dealers and Ford websites) lives in the notes and our_take.
+  - category: "dining"
+    value: 6
+    unit: "points_per_dollar"
+    note: "Restaurants"
+  - category: "gas"
+    value: 6
+    unit: "points_per_dollar"
+  - category: "ev_charging"
+    value: 6
+    unit: "points_per_dollar"
+  - category: "groceries"
+    value: 6
+    unit: "points_per_dollar"
+    note: "Grocery stores, excluding wholesale clubs"
+  - category: "transit"
+    value: 6
+    unit: "points_per_dollar"
+    note: "Parking lots and toll stations only"
+    merchant_specific: true
+  - category: "everything_else"
+    value: 2
+    unit: "points_per_dollar"
+signup_bonus:
+  value: 100
+  type: "cash"
+  spend_requirement: 1500
+  timeframe_months: 3
+  note: "$100 statement credit after $1,500 in purchases within 90 days, plus 15,000 points (up to $75 in Ford Rewards) after your first purchase in that window"
+apr:
+  regular:
+    min: 21.49
+    max: 34.49
+benefits:
+  - name: "Ford Purchases Bonus"
+    value: 0
+    description: "6 points per $1 at participating Ford dealerships and on Ford websites, on top of Ford Rewards membership points"
+    frequency: "ongoing"
+    category: "rewards"
+  - name: "Insurance Bonus"
+    value: 0
+    description: "6 points per $1 on insurance services, including auto insurance"
+    frequency: "ongoing"
+    category: "rewards"
+  - name: "Ford Rewards Silver Status"
+    value: 0
+    description: "One card purchase each calendar year earns Ford Rewards Silver status, with a 5% points bonus on eligible Ford Service and 5 cents per gallon off at Shell"
+    frequency: "annual"
+    category: "rewards"
+  - name: "Ford Rewards Blue Status"
+    value: 0
+    description: "$25,000 in card spend in a calendar year earns Ford Rewards Blue status, with a 10% points bonus on eligible Ford Service"
+    frequency: "annual"
+    category: "rewards"
+  - name: "Visa Signature Benefits"
+    value: 0
+    description: "Visa Signature concierge, hotel and rental car perks, and travel and emergency assistance"
+    frequency: "ongoing"
+    category: "travel"
+our_take: >
+  The Ford Rewards Visa Signature earns 6 points per dollar at Ford
+  dealerships and on dining, gas, EV charging, groceries, insurance, parking
+  and tolls, and 2 points everywhere else, with no annual fee. Those
+  numbers look big, but Ford values its points at about half a cent and
+  they only redeem for Ford service, parts and accessories, so 6x is closer
+  to 3% back in Ford credit. The welcome offer pairs a $100 statement credit
+  after $1,500 in 90 days with 15,000 points after a first purchase. A 3%
+  foreign transaction fee and APRs up to 34.49% are other drawbacks. It
+  fits Ford owners who service their vehicles at the dealer; everyone else
+  will do better with a flexible cash back card.

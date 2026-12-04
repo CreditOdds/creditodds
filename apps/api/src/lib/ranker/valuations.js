@@ -24,7 +24,9 @@ const valuations = [
   { program: "Citi ThankYou", slug: "citi-thankyou", cpp: 1.0, match: ["citi"], toolSlug: "citi-thankyou-points" },
   { program: "Choice Privileges", slug: "choice-privileges", cpp: 0.7, match: ["choice"], toolSlug: "choice-privileges-points" },
   { program: "Wells Fargo Rewards", slug: "wells-fargo-rewards", cpp: 1.0, match: ["wells fargo"] },
-  { program: "Southwest Rapid Rewards", slug: "southwest-rapid-rewards", cpp: 1.30, match: ["southwest"], toolSlug: "southwest-rapid-rewards" },
+  { program: "Southwest Rapid Rewards", slug: "southwest-rapid-rewards", cpp: 1.30, match: ["southwest"], toolSlug: "southwest-rapid-rewards" },  // Ford values 15,000 points at "up to $75" (0.5cpp), redeemable only
+  // through Ford Rewards for service, parts and accessories.
+  { program: "Ford Rewards", slug: "ford-rewards", cpp: 0.5, match: ["ford rewards"] },
 ];
 
 const DEFAULT_CPP = 1.0;

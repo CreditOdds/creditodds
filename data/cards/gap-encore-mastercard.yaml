@@ -1,0 +1,91 @@
+name: "Gap Encore Mastercard"
+bank: "Barclays"
+slug: "gap-encore-mastercard"
+image: "gap-encore-mastercard.png"
+accepting_applications: true
+# Launched months before it was added here; skip the new-card post.
+social_post: false
+release_date: "2026-02-24"
+# One Barclays product sold under four Gap Inc. brand designs. Applicants are
+# considered for the Mastercard first and fall back to the store-only Encore
+# Credit Card (5% at Gap Inc. brands only, same 33.49% APR) if not approved.
+# Replaces the Gap Good Rewards cards; existing holders keep their accounts.
+also_known_as:
+  - "Old Navy Encore Mastercard"
+  - "Banana Republic Encore Mastercard"
+  - "Athleta Encore Mastercard"
+category: "cashback"
+annual_fee: 0
+reward_type: "cashback"
+network: "mastercard"
+foreign_transaction_fee: true
+apply_link: https://cards.barclaycardus.com/banking/cards/gap-encore-mastercard/
+tags:
+  - shopping
+  - cashback
+  - rewards
+rewards:
+  # Gap earns in points: 25 / 15 / 5 points per $1, redeemed at 500 points
+  # = $1 reward, so the effective rates are 5% / 3% / 1%.
+  - category: "select_clothing"
+    value: 5
+    unit: "percent"
+    note: "25 points per $1 at Gap, Old Navy, Banana Republic and Athleta in the U.S. and Puerto Rico; purchases through Afterpay, Klarna, PayPal or TikTok earn the base rate"
+    merchant_specific: true
+    merchant_gate: [gap, old-navy, banana-republic, athleta]
+  - category: "select_clothing"
+    value: 3
+    unit: "percent"
+    note: "15 points per $1 at other U.S. apparel and clothing stores, excluding wholesale clubs, Amazon, Target and Walmart"
+  - category: "everything_else"
+    value: 1
+    unit: "percent"
+    note: "5 points per $1; accounts at the World and World Elite Mastercard level earn 10 points per $1 (2%)"
+apr:
+  regular:
+    min: 33.49
+    max: 33.49
+benefits:
+  - name: "New Account Discount"
+    value: 20
+    value_unit: "percent"
+    description: "A one-time discount on your first purchase at the brand you applied through, usable within 14 days of account opening: 30% at Old Navy and 20% at Gap, Banana Republic and Athleta"
+    frequency: "one_time"
+    category: "shopping"
+  - name: "Free Shipping"
+    value: 0
+    description: "Free standard shipping on orders of $35 or more at Gap Inc. brands"
+    frequency: "ongoing"
+    category: "shopping"
+  - name: "Create Your Own Sale Day"
+    value: 20
+    value_unit: "percent"
+    description: "Pick one day a year to take 20% off at Gap Inc. brands"
+    frequency: "annual"
+    category: "shopping"
+  - name: "Birthday Gift"
+    value: 0
+    description: "A birthday gift for you and up to three family members"
+    frequency: "annual"
+    category: "shopping"
+  - name: "Extended Returns"
+    value: 0
+    description: "Returns accepted up to 60 days after purchase"
+    frequency: "ongoing"
+    category: "shopping"
+  - name: "Free Alterations at Banana Republic"
+    value: 0
+    description: "Free basic alterations on Banana Republic purchases"
+    frequency: "ongoing"
+    category: "shopping"
+our_take: >
+  The Gap Encore Mastercard replaces the old Gap Good Rewards cards and
+  works across Gap, Old Navy, Banana Republic and Athleta, earning 5% back
+  at those brands and 3% at other clothing stores, a rare bonus for a store
+  card. Everything else earns just 1%, and the card charges a 3% foreign
+  transaction fee and a steep 33.49% APR, so it is not a card to carry a
+  balance on or use abroad. Rewards come as points worth $1 per 500 and can
+  only be spent at Gap Inc. brands. Free shipping on $35 orders, a yearly
+  20% sale day and a first-purchase discount add value for regular
+  shoppers. If you buy most of your family's clothes at these four brands,
+  it earns its spot; otherwise a flat 2% card will do better.
