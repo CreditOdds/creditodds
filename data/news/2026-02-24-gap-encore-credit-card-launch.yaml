@@ -6,10 +6,14 @@ tags:
   - "new-card"
   - "limited-time"
 bank: "Barclays"
+card_slugs:
+  - "gap-encore-mastercard"
+card_names:
+  - "Gap Encore Mastercard"
 source: "PR Newswire"
 source_url: "https://www.prnewswire.com/news-releases/gap-inc-launches-encore-a-new-and-more-rewarding-loyalty-experience-for-lovers-of-fashion--entertainment-302695406.html"
 body: |
-  Gap Inc. has officially launched the **Encore credit card** on **February 24, 2026**, marking a significant departure from traditional retail credit card offerings. Issued by **Barclays**, the new card breaks conventional barriers by rewarding customers not only for purchases at Gap Inc. brands but also for spending outside the company's portfolio—a feature that sets it apart in the increasingly competitive retail credit card market.
+  Gap Inc. has officially launched the [Encore credit card](/card/gap-encore-mastercard) on **February 24, 2026**, marking a significant departure from traditional retail credit card offerings. Issued by **Barclays**, the new card breaks conventional barriers by rewarding customers not only for purchases at Gap Inc. brands but also for spending outside the company's portfolio—a feature that sets it apart in the increasingly competitive retail credit card market.
   
   ## A New Approach to Retail Rewards
   

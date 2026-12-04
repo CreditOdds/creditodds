@@ -1,14 +1,20 @@
 id: "fifth-third-truly-simple-card-launch"
 date: "2026-09-07"
 title: "Fifth Third Launches 18-Month 0% APR Card"
-summary: "Fifth Third announced the Truly Simple Credit Card on September 1, 2026. The Mastercard has no annual fee, no international transaction fee, and a 0% intro APR for 18 months on both purchases and balance transfers, then a variable 18.49% to 29.49%. Balance transfers cost $5 or 4% of the amount, whichever is greater. The card earns no rewards."
+summary: "Fifth Third announced the Truly Simple Credit Card on September 1, 2026. The Mastercard has no annual fee and a 0% intro APR for 18 months on both purchases and balance transfers, then a variable 18.49% to 29.49% at launch. It launched with no international transaction fee, but Fifth Third now charges 3%. Balance transfers cost $5 or 4% of the amount, whichever is greater. The card earns no rewards."
 tags:
   - "new-card"
 bank: "Fifth Third Bank"
+card_slugs:
+  - "fifth-third-truly-simple"
+card_names:
+  - "Fifth Third Truly Simple"
 source: "Fifth Third Bank"
 source_url: "https://ir.53.com/news/news-details/2026/Fifth-Third-Launches-Truly-Simple-Credit-Card-Helping-Customers-Save-on-Interest-and-Simplify-Their-Finances/default.aspx"
 body: |
-  Fifth Third Bank announced a new no annual fee credit card on **September 1, 2026**. The Truly Simple Credit Card runs on the **Mastercard** network and is built around debt payoff rather than rewards.
+  **Update (December 4, 2026):** Fifth Third's current terms list a **3% international transaction fee**, so the no-fee feature described below no longer applies. The regular APR range is now 18.74% to 29.74%.
+
+  Fifth Third Bank announced a new no annual fee credit card on **September 1, 2026**. The [Truly Simple Credit Card](/card/fifth-third-truly-simple) runs on the **Mastercard** network and is built around debt payoff rather than rewards.
 
   ## The terms
 
