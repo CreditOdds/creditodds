@@ -30,6 +30,7 @@ const {
   staleCardsFrom,
   isTransientNetworkError,
   botInterstitialReason,
+  needsRealChrome,
   SKIP_ALERT_THRESHOLD,
 } = require('./check-card-pages');
 
@@ -1206,6 +1207,24 @@ test('a long page that quotes the phrase is not thrown away', () => {
 test('an empty page is not an interstitial', () => {
   assert.equal(botInterstitialReason(''), null);
   assert.equal(botInterstitialReason(null), null);
+});
+
+// ─── needsRealChrome ────────────────────────────────────────────────────────
+//
+// PNC and PenFed reject the bundled headless Chromium (#2434). Only those
+// hosts may be routed to real Chrome; every other card keeps the old browser.
+
+console.log('\nneedsRealChrome:');
+
+test('PNC and PenFed pages are routed to real Chrome, with or without www', () => {
+  assert.equal(needsRealChrome('https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-cash-rewards-visa-credit-card.html'), true);
+  assert.equal(needsRealChrome('https://penfed.org/credit-cards/pathfinder-rewards-visa'), true);
+});
+
+test('other hosts, lookalike hosts and junk stay on the bundled browser', () => {
+  assert.equal(needsRealChrome('https://www.chase.com/personal/credit-cards/freedom/unlimited'), false);
+  assert.equal(needsRealChrome('https://notpnc.com/card'), false);
+  assert.equal(needsRealChrome('not a url'), false);
 });
 
 test('an interstitial skip is not retried as a network blip', () => {

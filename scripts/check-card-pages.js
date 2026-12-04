@@ -514,6 +514,43 @@ function browserBlockedReason(url) {
   }
 }
 
+// Hosts whose Akamai edge rejects Playwright's bundled headless Chromium but
+// serves a real Google Chrome install in headless mode. Pages here skip the
+// plain fetch and are rendered by realChromeBrowser() instead of getBrowser().
+//
+// Added 2026-12-04 (issue #2434): all four PNC cards and both PenFed cards had
+// gone unverified since 2026-11-23. Measured on the machine that runs
+// `card-page-check-local`, against PNC Cash Rewards and PenFed Pathfinder:
+//   curl / node fetch, HTTP/1.1               -> PNC hangs; PenFed HTTP 403
+//   curl, HTTP/2                              -> stream reset (INTERNAL_ERROR)
+//   bundled Chromium 156 headless, this
+//     script's old config (--disable-http2)  -> page.goto timeout after 30s
+//   bundled Chromium 156 headless, HTTP/2,
+//     with or without a version-matched UA   -> net::ERR_HTTP2_PROTOCOL_ERROR
+//   Chrome 158 (channel 'chrome') headless,
+//     UA left as "HeadlessChrome"            -> net::ERR_HTTP2_PROTOCOL_ERROR
+//   Chrome 158 headless, UA with "Headless"
+//     removed                                -> HTTP 200, 8,701 / 7,450 chars
+//   same, with --disable-http2               -> HTTP 200 (4,142 / 7,450 chars
+//                                                before the networkidle settle)
+//   Chrome 158 headed                         -> HTTP 200, same content
+// So the gate is the bundled browser's fingerprint plus the "HeadlessChrome"
+// UA token, not the IP, the HTTP version, or headlessness itself. Both
+// conditions matter: fixing only the UA on the bundled build still fails.
+//
+// This needs Google Chrome installed. Where it isn't (CI), the launch fails and
+// these cards skip with a reason that says so, which is the same outcome they
+// had before this list existed.
+const REAL_CHROME_HOSTS = new Set(['pnc.com', 'penfed.org']);
+
+function needsRealChrome(url) {
+  try {
+    return REAL_CHROME_HOSTS.has(new URL(url).hostname.replace(/^www\./, ''));
+  } catch {
+    return false;
+  }
+}
+
 function knownBlockedReason(url) {
   try {
     const u = new URL(url);
@@ -523,7 +560,8 @@ function knownBlockedReason(url) {
     // IP, not about pnc.com in general. Now that the check runs locally (see the
     // `card-page-check-local` scheduled task) all four PNC cards fetch fine:
     // 10.5k-12.7k chars of real product page, verified per card before removal.
-    // Re-add it if the check ever moves back into CI.
+    // Re-add it if the check ever moves back into CI. Since 2026-12-04 PNC
+    // also needs a real Chrome install even locally: see REAL_CHROME_HOSTS.
 
     // amazon.com was listed here until 2026-07-26, on the theory that the host
     // serves an automation interstitial ("Click the button below to continue
@@ -656,6 +694,14 @@ async function fetchPageContent(url) {
   // downstream symptom ("Timeout 30000ms exceeded").
   let simpleStatus = null;
 
+  // A plain fetch to these hosts 403s or hangs until FETCH_TIMEOUT_MS, so it
+  // only costs time. Go straight to the browser that works.
+  if (needsRealChrome(url)) {
+    console.log('  Host needs real Chrome — skipping simple fetch');
+    const content = await fetchWithBrowser(url);
+    return content ? { content, usedBrowser: true } : null;
+  }
+
   // Try simple fetch first
   try {
     const controller = new AbortController();
@@ -746,6 +792,32 @@ async function getBrowser() {
   return _browser;
 }
 
+// Real Google Chrome, headless, for REAL_CHROME_HOSTS. Kept separate from
+// _browser so every other card keeps the bundled build and its
+// --disable-http2 flag exactly as before. This browser does not need that
+// flag: measured 2026-12-04, real Chrome got both pages over HTTP/1.1 and
+// HTTP/2 alike, so it is left at Chrome's defaults.
+let _realChrome = null; // { browser, userAgent } once launched, false if launch failed
+
+async function realChromeBrowser() {
+  if (_realChrome === null) {
+    try {
+      const { chromium } = require('playwright');
+      const browser = await chromium.launch({ headless: true, channel: 'chrome' });
+      // Read the browser's own UA and drop the "Headless" token, so the UA
+      // matches the real version and platform instead of a hard-coded guess.
+      const probe = await browser.newPage();
+      const ua = await probe.evaluate(() => navigator.userAgent);
+      await probe.close();
+      _realChrome = { browser, userAgent: ua.replace('HeadlessChrome', 'Chrome') };
+    } catch (err) {
+      console.warn(`  Google Chrome not available: ${err.message.split('\n')[0]}`);
+      _realChrome = false;
+    }
+  }
+  return _realChrome || null;
+}
+
 async function fetchWithBrowser(url) {
   // Refuse before launching: this host hands headless Chromium an interstitial
   // that is long enough to pass for content. Returning null keeps the caller on
@@ -758,13 +830,25 @@ async function fetchWithBrowser(url) {
     return null;
   }
 
-  const browser = await getBrowser();
-  if (!browser) { lastFetchError = 'Playwright unavailable'; return null; }
+  let browser;
+  let userAgent = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
+  if (needsRealChrome(url)) {
+    const real = await realChromeBrowser();
+    if (!real) {
+      lastFetchError = 'this host needs a real Google Chrome install (see REAL_CHROME_HOSTS), and none could be launched';
+      return null;
+    }
+    browser = real.browser;
+    userAgent = real.userAgent;
+  } else {
+    browser = await getBrowser();
+    if (!browser) { lastFetchError = 'Playwright unavailable'; return null; }
+  }
 
   let context;
   try {
     context = await browser.newContext({
-      userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+      userAgent,
       viewport: { width: 1280, height: 800 },
       locale: 'en-US',
     });
@@ -888,6 +972,10 @@ async function closeBrowser() {
     await _browser.close();
     _browser = null;
   }
+  if (_realChrome) {
+    await _realChrome.browser.close();
+  }
+  _realChrome = null;
 }
 
 // ─── Extraction ───────────────────────────────────────────────────────────────
@@ -2580,6 +2668,9 @@ module.exports = {
   staleCardsFrom,
   isTransientNetworkError,
   botInterstitialReason,
+  needsRealChrome,
+  fetchPageContent,
+  closeBrowser,
   redirectedToAncestor,
   PULLED_TO_HUB_MARKER,
   SKIP_ALERT_THRESHOLD,
