@@ -14,6 +14,44 @@ for (const kind of ['cards', 'news', 'articles', 'best', 'stores']) {
   if (result.status !== 0) throw new Error(`Content build failed (${kind}): ${result.stderr || result.stdout}`);
 }
 await fs.writeFile(path.join(cache, 'content-build.log'), buildLog);
+// Hero images are generated in CI (scripts/sync-news-images.js, sync-article-images.js),
+// which stamps their filenames into the PUBLISHED catalogs only; the YAML never carries
+// them, so the rebuild above drops them. Copy them back from the published catalogs.
+// Those values were checked against S3 when stamped, so they win over a YAML override.
+const contentCdn = 'https://d2hxvzw7msbtvt.cloudfront.net';
+const stamped = {
+  news: { key: 'items', id: 'id', fields: ['news_image'] },
+  articles: { key: 'articles', id: 'slug', fields: ['image', 'social_image'] },
+};
+for (const [kind, { key, id, fields }] of Object.entries(stamped)) {
+  const file = path.join(root, 'data', `${kind}.json`);
+  const local = JSON.parse(await fs.readFile(file, 'utf8'));
+  let published;
+  try {
+    const response = await fetch(`${contentCdn}/${kind}.json?_=${Date.now()}`, { signal: AbortSignal.timeout(30000) });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    published = (await response.json())[key];
+    if (!Array.isArray(published)) throw new Error('unexpected shape');
+  } catch (error) {
+    // Pages fall back to card art, so a missing catalog should not fail the deploy.
+    console.warn(`Hero images: could not read published ${kind}.json (${error.message}); building without ${fields.join('/')}`);
+    continue;
+  }
+  const byId = new Map(published.map(item => [item[id], item]));
+  let carried = 0;
+  for (const item of local[key]) {
+    const source = byId.get(item[id]);
+    if (!source) continue;
+    for (const field of fields) {
+      if (typeof source[field] === 'string' && source[field]) {
+        item[field] = source[field];
+        carried++;
+      }
+    }
+  }
+  await fs.writeFile(file, JSON.stringify(local, null, 2) + '\n');
+  console.log(`Carried ${carried} hero image field(s) into ${kind}.json`);
+}
 // Native Next data caching deduplicates public reads inside this build only.
 await fs.rm('.next/cache/fetch-cache', { recursive: true, force: true });
 const api = process.env.NEXT_PUBLIC_API_BASE_URL || 'https://d2ojrhbh2dincr.cloudfront.net';
