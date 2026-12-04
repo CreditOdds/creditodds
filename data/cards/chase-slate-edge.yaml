@@ -15,15 +15,15 @@ apply_link: https://creditcards.chase.com/credit-building-credit-cards/edge
 foreign_transaction_fee: true
 network: "visa"
 our_take: >
-  The Slate Edge is a no-annual-fee Chase card built around balance transfers
-  rather than rewards, which is why it lands on our Best 0% APR list. If your
-  goal is to move existing debt somewhere cheaper and pay it down, it can do
-  that job without costing you a yearly fee. The catch is everything outside
-  that use case: there is no earn rate at all, and the regular APR is a flat
-  28.99%, so any balance left once the promotional terms end gets expensive
-  fast. It also charges foreign transaction fees, which rules it out for
-  travel. Six months of complimentary DashPass is a small welcome extra, not a
-  reason to keep the card long term.
+  The Chase Slate Edge is a no-annual-fee card positioned for balance
+  transfers, and it ranks #6 on our list of the best 0% APR cards. Its appeal
+  is purely as a tool for managing debt, since it earns no rewards at all.
+  That makes the regular APR the number to watch: at 28.99%, any balance left
+  after a promotional period becomes expensive quickly. A foreign transaction
+  fee also makes it a poor choice for travel abroad. Six months of
+  complimentary DashPass is the only extra worth noting, so treat this as a
+  debt-payoff card and check the current intro terms on the application page
+  before applying.
 benefits:
   - name: "Complimentary DashPass"
     value: 0

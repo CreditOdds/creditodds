@@ -9,18 +9,20 @@ foreign_transaction_fee: false
 network: "mastercard"
 reward_type: "points"
 our_take: >
-  The Choice Privileges Select is built for loyal Choice Hotels guests: its
-  30,000 anniversary points each year, worth about 3 reward nights at
-  participating Choice hotels, can easily outweigh the $95 annual fee on their
-  own. It earns 10x points at participating Choice properties and 5x on gas,
-  groceries, home improvement, and phone plans, which is strong everyday
-  earning for a hotel card. Automatic Platinum Elite status, a Global Entry or
-  TSA PreCheck credit of up to $120, and no foreign transaction fee add to the
-  value. The tradeoff is concentration: points only pay off if you stay with
-  Choice, and the 10x rate applies only at Choice properties, not hotels in
-  general. The welcome offer of 60,000 points after $3,000 in spending in the
-  first 3 months matches the no-fee version, so the case for upgrading rests
-  on the anniversary points and elite status.
+  The Choice Privileges Select is built to pay for itself through its 30,000
+  bonus points each anniversary year, which the card describes as about 3
+  reward nights at participating Choice hotels, against a $95 annual fee.
+  Earning is strong for a hotel card, with 10 points per dollar at
+  participating Choice Hotels properties and 5 points per dollar on gas,
+  groceries, home improvement, and phone. New cardholders get 60,000 bonus
+  points after $3,000 in spending in the first 3 months, plus automatic
+  Platinum Elite status with 25% bonus points on Choice stays. A
+  once-per-4-years credit of up to $120 for Global Entry or TSA PreCheck and
+  cell phone protection up to $800 per claim add some extra value. The catch
+  is that every point is locked into Choice Privileges, so the math only works
+  if you actually book Choice hotels, and non-bonus spending earns just 1
+  point per dollar. For regular Choice guests, the anniversary bonus alone
+  makes the fee easy to justify.
 tags:
   - travel
   - hotel

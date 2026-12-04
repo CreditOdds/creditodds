@@ -8,18 +8,15 @@ annual_fee: 400
 reward_type: "points"
 network: "visa"
 our_take: >
-  U.S. Bank is no longer accepting new applications for the Altitude Reserve,
-  so this take is for existing cardholders deciding whether to keep it. The
-  card's $400 annual fee is largely offset by a $325 annual travel credit,
-  though that credit applies only to travel purchases paid with a mobile
-  wallet, so it pays to route bookings through Apple Pay or a similar wallet.
-  Unlimited Priority Pass lounge access and up to a $100 Global Entry or TSA
-  PreCheck credit every five years add real value for frequent travelers. The
-  math is simple: if you use the full travel credit each year, your net cost
-  is about $75 for the lounge access and other perks. If your travel has
-  slowed and you would not otherwise spend that credit, the fee is harder to
-  justify, and since you cannot reapply once it is gone, weigh that before
-  closing it.
+  The Altitude Reserve is no longer accepting applications, so this verdict
+  matters only if you already hold it. For existing cardholders the math
+  centers on the $400 annual fee against a $325 annual travel credit, which
+  leaves a net cost of $75 if you use the credit in full. Note that the credit
+  applies to travel purchases made with a mobile wallet, so it pays to set the
+  card up in your phone's wallet. On top of that you get unlimited Priority
+  Pass Select lounge access and a $100 Global Entry or TSA PreCheck credit
+  every 5 years. If you travel enough to use the lounges and the travel
+  credit, keeping it is easy to justify; if not, the fee is hard to defend.
 benefits:
   - name: "Annual Travel Credit"
     value: 325

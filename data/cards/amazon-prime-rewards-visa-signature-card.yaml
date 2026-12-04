@@ -51,17 +51,16 @@ page_check_url: https://creditcards.chase.com/cash-back-credit-cards/amazon-prim
 foreign_transaction_fee: false
 network: "visa"
 our_take: >
-  For Prime members, this card pays 5% back at Amazon, Whole Foods Market, and
-  Shopbop, plus 5% on Chase Travel purchases, with no annual fee, which is why
-  it ranks #8 on our Best Cash Back Credit Cards list. Without an eligible
-  Prime membership those rates fall to 3%, so the card is really a Prime perk
-  rather than a standalone value. The welcome offer is a $150 Amazon gift card
-  loaded on approval, recently trimmed from $200, with no spending
-  requirement. Beyond Amazon it earns 2% on dining, gas, and local transit
-  including rideshare, and 1% on everything else. No foreign transaction fee,
-  purchase protection, and travel coverage like baggage delay and lost luggage
-  reimbursement round it out, making it an easy keeper for anyone who already
-  shops heavily on Amazon.
+  For Prime members, this card turns Amazon and Whole Foods Market spending
+  into 5% cash back with no annual fee, and the same 5% applies to Chase
+  Travel purchases. Chase recently raised the welcome offer from $150 to $200,
+  delivered as an Amazon gift card on approval with no spending requirement.
+  It also earns 2% on dining, gas, and local transit including rideshare, plus
+  1% everywhere else, and it lands at #8 on our Best Cash Back Credit Cards
+  list. The catch is that the top rates depend on Prime: without an eligible
+  membership, Amazon and Chase Travel drop to 3%. Purchase protection, baggage
+  delay coverage, and no foreign transaction fee make it a reasonable card to
+  carry outside Amazon too, though 1% is a weak base rate.
 benefits:
   - name: "Purchase Protection"
     value: 0

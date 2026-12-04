@@ -7,17 +7,20 @@ apply_link: https://www.biltrewards.com/card/apply
 foreign_transaction_fee: false
 network: "mastercard"
 our_take: >
-  The Bilt Palladium is the only Bilt card with a 2x base rate on everyday
-  spending, which, alongside up to 1.25x on rent and mortgage payments with no
-  transaction fee, makes it the strongest option for renters who put
-  everything on one card. The $495 annual fee is steep, but the card returns a
-  $400 Bilt Travel hotel credit in two $200 halves, $200 in annual Bilt Cash,
-  and Priority Pass lounge access. Portal bookings earn 4x on hotels and 3x on
-  flights, and Lyft earns 4x once linked. The tradeoff is that much of that
-  value lives inside Bilt's own ecosystem: the hotel credit requires portal
-  bookings, and Bilt Cash is a separate currency used mainly for point
-  accelerators rather than cash back. The welcome offer of 50,000 points plus
-  $300 in Bilt Cash after $4,000 in spend over three months softens year one.
+  The Palladium is Bilt's premium play, earning 2x on everyday spend plus
+  points on rent and mortgage payments with no transaction fee, alongside
+  Priority Pass lounge access. The $495 annual fee is steep, but the $400
+  hotel credit, paid as two $200 statement credits for Bilt Travel hotel
+  bookings, and the $200 annual Bilt Cash award go a long way toward covering
+  it if you will use both. Bilt Travel bookings earn 4x on hotels and 3x on
+  flights, and new cardholders can get 50,000 points plus $300 in Bilt Cash
+  after $4,000 in purchases within 3 months. The tradeoff is complexity: rent
+  earns up to 1.25x only on the housing-only track, the multiplier is set each
+  cycle based on your everyday spend, and the 4% Bilt Cash option replaces
+  rent points rather than adding to them. The 10% intro APR for 12 billing
+  cycles is a modest discount, not a 0% offer, so this card fits big spenders
+  who pay rent and want lounge access more than anyone looking to finance
+  purchases.
 annual_fee: 495
 reward_type: "points"
 release_date: "2025-01-15"

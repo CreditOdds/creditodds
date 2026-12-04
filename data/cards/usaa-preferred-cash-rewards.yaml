@@ -15,15 +15,15 @@ rewards:
     value: 1.5
     unit: percent
 our_take: >
-  The Preferred Cash Rewards is a straightforward no-annual-fee card from USAA
-  that pays a flat 1.5% cash back on every purchase. New cardholders can earn
-  a $250 bonus after spending $1,000 in the first 3 months, a low bar that
-  makes the card worth opening on its own. No foreign transaction fee also
-  makes it a practical choice for overseas travel or deployment. The tradeoff
-  is that 1.5% is a modest flat rate, and there are no bonus categories to
-  push your return higher on gas, groceries, or dining. Think of it as a
-  simple catchall card, best paired with a category card if you want to
-  maximize what you earn.
+  The Preferred Cash Rewards keeps things simple: a flat 1.5% cash back on
+  every purchase with no annual fee and no categories to track. A $250 bonus
+  after spending $1,000 in 3 months is a generous welcome for a low spend
+  requirement. The tradeoff is that 1.5% is a modest flat rate, so anyone who
+  wants more from everyday spending will find stronger earners elsewhere, and
+  there are no bonus categories to make up the gap. It also carries no intro
+  APR offer, so it is not the card for carrying a balance at a regular APR of
+  up to 27.4%. Think of it as a low-maintenance, no-fee backup card that also
+  skips foreign transaction fees.
 signup_bonus:
   value: 250
   type: cash

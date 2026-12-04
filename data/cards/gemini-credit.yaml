@@ -41,12 +41,13 @@ apply_link: https://www.gemini.com/credit-card
 foreign_transaction_fee: false
 network: "mastercard"
 our_take: >
-  The Gemini Credit is built around one hook: 4% back on gas, EV charging, and
-  transit, with no annual fee and no foreign transaction fee. The catch is
-  that those three categories share a single $300 monthly cap, so the 4% rate
-  tops out at $12 a month before dropping to 1%. Beyond that, it pays 3% on
-  dining, 2% on groceries, and 1% on everything else, which is respectable but
-  not unusual. The 1% base rate is the real weakness, since most of your
-  unbonused spending will earn less here than on a flat 2% card. It fits best
-  as a commuting and dining card for someone who wants a no-fee option, not as
-  the only card in the wallet.
+  The Gemini Credit is a no-annual-fee cash back card whose headline rate is
+  4% on gas, EV charging, and transit, but that rate only covers the first
+  $300 of combined spending in those categories each month before dropping to
+  1%. In practice that caps the bonus at a modest amount, so heavy commuters
+  will hit the limit quickly. Below that, it earns a solid 3% on dining and 2%
+  on groceries, with 1% on everything else. No foreign transaction fees are a
+  plus, though there is no signup bonus listed and no other benefits in the
+  card data. It works best as a dining and light commuting card alongside a
+  stronger flat-rate card for everything else, and the APR range tops out at
+  34.49%, so carrying a balance is costly.

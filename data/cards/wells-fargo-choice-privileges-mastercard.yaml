@@ -44,17 +44,18 @@ apply_link: https://creditcards.wellsfargo.com/choice-hotel-privileges-mastercar
 foreign_transaction_fee: false
 network: "mastercard"
 our_take: >
-  The Choice Privileges Mastercard is a no-annual-fee hotel card that only
-  makes sense if you stay at Choice Hotels. It earns 5x points at
-  participating Choice properties and 3x on gas, groceries, home improvement,
-  and phone plans, with 1x elsewhere and no foreign transaction fees.
-  Automatic Gold Elite status plus 10 elite qualifying nights each year add
-  some value for regular Choice guests. The welcome offer was recently cut
-  from 60,000 to 40,000 points after $1,000 in spending in the first 3 months,
-  which makes the case for applying now weaker. Cell phone protection of up to
-  $800 per claim when you pay your phone bill with the card is a useful extra.
-  If you are not loyal to Choice, the points are hard to use, and a general
-  cash back card will serve you better.
+  The Choice Privileges Mastercard is a no-fee way to earn Choice Hotels
+  points, with 5 points per dollar at participating Choice Hotels properties
+  and 3 points per dollar on gas, groceries, home improvement, and phone. It
+  also comes with automatic Gold Elite status and 10 elite qualifying nights
+  each calendar year, which is a decent perk for a card that costs nothing to
+  hold. Be aware the signup bonus was recently cut from 60,000 to 40,000
+  points, now earned after $1,000 in spending in the first 3 months. The
+  bigger limitation is that the points are only as valuable as your Choice
+  Hotels stays, and everything outside the bonus categories earns just 1 point
+  per dollar. Cell phone protection up to $800 per claim with a $25 deductible
+  and no foreign transaction fee round it out. It makes sense if you already
+  stay at Choice properties and want a no-fee card to feed that account.
 benefits:
   - name: "Automatic Gold Elite Status"
     value: 0

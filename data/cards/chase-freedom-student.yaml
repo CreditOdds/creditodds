@@ -26,15 +26,16 @@ apply_link: https://creditcards.chase.com/cash-back-credit-cards/freedom/rise
 foreign_transaction_fee: true
 network: "visa"
 our_take: >
-  The Chase Freedom Rise, formerly the Chase Freedom Student, is a simple no
-  annual fee card that earns a flat 1.5% cash back on everything, with no
-  categories to track. Enrolling in automatic payments within the first three
-  months and staying enrolled for 90 days earns a $25 statement credit, and
-  qualifying Lyft rides earn 2% through September 30, 2027. There is no
-  traditional signup bonus, and six months of complimentary DashPass is the
-  only other perk. The main drawback is the foreign transaction fee, which
-  makes it a poor fit for spending abroad. For domestic spending, it is an
-  easy, low-maintenance card that earns a respectable flat rate.
+  The Chase Freedom Rise, formerly the Chase Freedom Student, keeps things
+  simple with 1.5% cash back on every purchase and no annual fee. There is a
+  small sweetener of a $25 statement credit if you enroll in automatic
+  payments within the first three months and stay enrolled for at least 90
+  days, plus 6 months of complimentary DashPass. Qualifying Lyft rides earn 2%
+  through September 30, 2027 as a limited-time promotion. The tradeoffs are
+  that there is no signup bonus or intro APR, and the card charges foreign
+  transaction fees, so it is a poor companion for travel abroad. It is a
+  straightforward, low-maintenance everyday card rather than one to optimize
+  around.
 benefits:
   - name: "DashPass Complimentary Membership"
     value: 0
