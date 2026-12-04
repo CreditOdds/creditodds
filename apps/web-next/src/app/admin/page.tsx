@@ -370,7 +370,7 @@ export default function AdminPage() {
 
   const tabs = [
     { id: 'stats' as TabType, name: 'Overview', icon: ChartBarIcon },
-    { id: 'records' as TabType, name: 'Data Points', icon: DocumentTextIcon, count: recordsTotal },
+    { id: 'records' as TabType, name: 'Data Points', icon: DocumentTextIcon, count: recordsTotal, badge: stats?.held_records || undefined },
     { id: 'referrals' as TabType, name: 'Referrals', icon: LinkIcon, count: referralsTotal, badge: stats?.pending_referrals },
     { id: 'activity' as TabType, name: 'Activity', icon: ClipboardDocumentListIcon },
     { id: 'user' as TabType, name: 'User Lookup', icon: UserIcon },
@@ -425,7 +425,7 @@ export default function AdminPage() {
                   <span className="av-tab-count">· {tab.count.toLocaleString()}</span>
                 )}
                 {tab.badge !== undefined && tab.badge > 0 && (
-                  <span className="av-tab-badge">{tab.badge} pending</span>
+                  <span className="av-tab-badge">{tab.badge} {tab.id === 'records' ? 'held' : 'pending'}</span>
                 )}
               </button>
             ))}

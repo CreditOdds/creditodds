@@ -169,7 +169,10 @@ async function loadSubmitterContexts(db, submitterIds) {
   const out = new Map(ids.map((id) => [id, { records: [], firstSeenAt: null }]));
   if (ids.length === 0) return out;
 
-  const [records, firstSeen] = await Promise.all([
+  // Three plain queries merged here rather than one UNION: the id columns
+  // live in different tables and a collation mismatch between them would
+  // make a UNION fail, which assessSubmission would swallow (fail open).
+  const [records, referralFirst, walletFirst] = await Promise.all([
     db.query(
       `SELECT r.submitter_id, ${RECORD_COLUMNS}
        FROM records r JOIN cards c ON c.card_id = r.card_id
@@ -177,25 +180,29 @@ async function loadSubmitterContexts(db, submitterIds) {
       [ids]
     ),
     db.query(
-      `SELECT id, MIN(t) AS first_seen FROM (
-         SELECT submitter_id AS id, MIN(submit_datetime) AS t FROM records
-           WHERE submitter_id IN (?) GROUP BY submitter_id
-         UNION ALL
-         SELECT submitter_id, MIN(submit_datetime) FROM referrals
-           WHERE submitter_id IN (?) GROUP BY submitter_id
-         UNION ALL
-         SELECT user_id, MIN(created_at) FROM user_cards
-           WHERE user_id IN (?) GROUP BY user_id
-       ) x GROUP BY id`,
-      [ids, ids, ids]
+      `SELECT submitter_id AS id, MIN(submit_datetime) AS t FROM referrals
+       WHERE submitter_id IN (?) GROUP BY submitter_id`,
+      [ids]
+    ),
+    db.query(
+      `SELECT user_id AS id, MIN(created_at) AS t FROM user_cards
+       WHERE user_id IN (?) GROUP BY user_id`,
+      [ids]
     ),
   ]);
 
-  for (const r of records) out.get(r.submitter_id)?.records.push(r);
-  for (const row of firstSeen) {
-    const ctx = out.get(row.id);
-    if (ctx) ctx.firstSeenAt = row.first_seen;
+  const noteSeen = (id, t) => {
+    const ctx = out.get(id);
+    const ms = toMs(t);
+    if (!ctx || ms === null) return;
+    if (ctx.firstSeenAt === null || ms < toMs(ctx.firstSeenAt)) ctx.firstSeenAt = new Date(ms);
+  };
+  for (const r of records) {
+    out.get(r.submitter_id)?.records.push(r);
+    noteSeen(r.submitter_id, r.submit_datetime);
   }
+  for (const row of referralFirst) noteSeen(row.id, row.t);
+  for (const row of walletFirst) noteSeen(row.id, row.t);
   return out;
 }
 
