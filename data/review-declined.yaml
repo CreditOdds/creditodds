@@ -110,6 +110,20 @@ rewards_removed:
   - { slug: aaa-daily-advantage-visa-signature, category: ev_charging }
   - { slug: robinhood-platinum, category: hotels_portal }
   - { slug: robinhood-platinum, category: car_rentals_portal }
+  - { slug: the-business-platinum-card-from-american-express, category: home_improvement,
+      why: "page still advertises 2X on key business purchases; the extracted text names the program but not every category, so absence is not removal (issue #2437)" }
+  - { slug: the-business-platinum-card-from-american-express, category: electronics_stores,
+      why: "page still advertises 2X on key business purchases; the extracted text names the program but not every category, so absence is not removal (issue #2437)" }
+  - { slug: the-business-platinum-card-from-american-express, category: shipping,
+      why: "page still advertises 2X on key business purchases; the extracted text names the program but not every category, so absence is not removal (issue #2437)" }
+  - { slug: world-of-hyatt-business-credit-card, category: gyms_fitness,
+      why: "page states 'Earn 2 Bonus Points per $1 spent on fitness club and gym memberships' (issue #2437)" }
+  - { slug: world-of-hyatt-credit-card, category: gyms_fitness,
+      why: "page lists 2 Bonus Points on fitness club and gym memberships (issue #2437)" }
+  - { slug: wyndham-rewards-earner-business-card, category: office_supplies,
+      why: "page states 5 points per $1 on office supply store purchases (issue #2437)" }
+  - { slug: wyndham-rewards-earner-business-card, category: shipping,
+      why: "page states 5 points per $1 on shipping purchases (issue #2437)" }
   - { slug: southwest-rapid-rewards-performance-business-credit-card, category: hotels }
   - { slug: united-explorer, category: hotels }
   - { slug: aaa-travel-advantage-visa-signature, category: ev_charging }
