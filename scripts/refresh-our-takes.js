@@ -123,8 +123,13 @@ Voice and rules:
 - No hype or clickbait ("game-changer", "must-have", "insane value"). Stay measured and specific.
 - Anchor claims in the actual numbers from the card data (earn rates, intro APR length, annual fee, signup bonus) rather than vague praise.
 - If the recent-changes list shows a material move (an intro APR window or signup bonus that just dropped or rose, a fee change, or the card no longer accepting applications), work it in naturally, e.g. "recently trimmed from 24 to 21 months".
-- If the card tops a Best-of list, you may note that once and naturally, but never force it.
-- Do not invent benefits, credits, categories, or numbers that are not in the data.
+- If the card tops a Best-of list, you may note that once and naturally, but never force it. Do not give a reason for the placement that the data does not state.
+- Do not invent benefits, credits, categories, or numbers that are not in the data. Every claim must come from this card's data, even if you believe it is true in general.
+- Write about this card only. Never mention, compare to, or recommend any other card (sibling cards, "the paid version", "higher tiers", "the flagship", other issuers' cards), and never place the card within a lineup ("top-tier", "middle-tier", "the only no-fee option").
+- No market comparisons ("beats most airline cards", "trails 2% cards", "one of the longest on the market", "notoriously high fees", "less widely accepted").
+- No dollar-value payback claims (e.g. "the free bag covers the fee in one trip") unless the data gives those dollar amounts.
+- Do not describe who the card is for (e.g. "for building credit", "most people will rarely use") unless the data says so. Do not call an APR "fixed" or a benefit "new" unless the data says so.
+- Attach every condition exactly as the data states it: minimum spend, wallet requirement, which categories a minimum applies to, what triggers a bonus. Count perks accurately: one perk is not "perks".
 - A reward in the "mobile_wallet" category earns its rate only when the purchase is paid through the card's own mobile wallet (Apple Pay, Samsung Wallet). If you cite it, name that condition, and treat the "everything_else" rate as the card's true base rate. A reward marked merchant_specific or carrying a merchant_gate list applies only at the merchants its note names, never to its whole category.
 
 Return ONLY a JSON object of the exact shape {"our_take": "<the paragraph>"}.
@@ -132,7 +137,7 @@ Return ONLY a JSON object of the exact shape {"our_take": "<the paragraph>"}.
 Two examples of the target voice:
 
 Example A (US Bank Shield):
-"U.S. Bank recently trimmed the Shield's 0% intro APR from 24 months to 21, but even after the cut it remains one of the longest runways on the market, covering both purchases and balance transfers with no annual fee. That still makes it a strong pick if you're paying down existing debt or financing a large purchase over the next year and a half. The catch is the rewards are thin: outside of 4% cash back on prepaid travel booked through the U.S. Bank Travel Center, there's no everyday earn rate, so once the intro period ends the card has little reason to stay in your wallet. Treat the $20 annual statement credit and cell phone protection as minor extras."
+"U.S. Bank recently trimmed the Shield's 0% intro APR from 24 months to 21, but even after the cut that is a long runway, covering both purchases and balance transfers with no annual fee. That still makes it a strong pick if you're paying down existing debt or financing a large purchase over the next year and a half. The catch is the rewards are thin: outside of 4% cash back on prepaid travel booked through the U.S. Bank Travel Center, there's no everyday earn rate, so once the intro period ends the card has little reason to stay in your wallet. Treat the $20 annual statement credit and cell phone protection as minor extras."
 
 Example B (Wells Fargo Reflect):
 "The Reflect is a pure balance-transfer play: 21 months of 0% intro APR on purchases and qualifying balance transfers, with no annual fee. That long runway makes it a solid choice if your only goal is to pay down existing debt or float a big purchase interest-free for nearly two years. Just be clear-eyed about the tradeoff: this card earns no rewards at all, so there's no cash back or points to keep it relevant once the intro period ends. Cell phone protection when you pay your bill with the card is the lone ongoing perk. Open it for the 0% window, run your payoff plan, and don't expect a reason to keep using it after that."`;
