@@ -2,6 +2,11 @@ name: "Amazon Business Prime American Express"
 bank: "American Express"
 slug: "amazon-business-prime-american-express-card"
 accepting_applications: false
+replacement_cards:
+  - slug: "prime-business-world-elite-mastercard"
+    reason: "The U.S. Bank successor for Prime members: 5% back at Amazon, AWS and Whole Foods on up to $150,000 a year, no annual fee."
+  - slug: "amazon-business-world-elite-mastercard"
+    reason: "The no-Prime version from U.S. Bank: 3% back at Amazon, AWS and Whole Foods, plus 2% on your top three business categories."
 category: "business"
 annual_fee: 0
 reward_type: "cashback"

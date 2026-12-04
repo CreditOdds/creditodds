@@ -8,6 +8,8 @@ accepting_applications: false
 # Note that article's `card_slug` is the LIVE Smartly card, not this dead one —
 # the replacements belong to this page, which is the one readers land on.
 replacement_cards:
+  - slug: "kroger-rewards-mastercard"
+    reason: "Kroger's new co-brand card from Imprint: up to 5x on Kroger pickup and delivery and 4x on Kroger fuel, with no annual fee."
   - slug: "blue-cash-preferred-card"
     reason: "6% back at U.S. supermarkets on the first $6,000 a year, plus 3% on gas."
   - slug: "blue-cash-everyday-card"
