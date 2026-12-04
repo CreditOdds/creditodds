@@ -40,18 +40,18 @@ apply_link: https://creditcards.chase.com/travel-credit-cards/united/united-gate
 foreign_transaction_fee: false
 network: "visa"
 our_take: >
-  The Gateway is the no-annual-fee entry point to United's card lineup,
-  earning 2 miles per dollar on eligible United purchases, gas, and transit
-  and 1 on everything else, with a 30,000-mile bonus after $1,000 in spend in
-  the first 3 months plus 10,000 for adding an authorized user. It also offers
-  a 12-month 0% intro APR on purchases and no foreign transaction fee, and it
-  earns the Best No-Fee badge on our Best Airline Credit Cards list. The catch
-  is that its most useful travel perks are locked behind heavy spending: two
-  free checked bags and 10% off award flights only kick in after $10,000 in
-  purchases in a calendar year. Without that spend, the only ongoing perk is
-  25% back on United inflight food, drinks, and Wi-Fi. It suits occasional
-  United flyers who want to collect miles without a fee, but regular travelers
-  will get more from a card that includes a free checked bag from day one.
+  The Gateway charges no annual fee and earns 2 miles per dollar on eligible
+  United purchases, gas, and transit, and 1x on everything else. New
+  cardholders get 30,000 bonus miles after $1,000 in spend in the first 3
+  months, plus 10,000 more for adding an authorized user, along with a 0%
+  intro APR on purchases for 12 months. The real catch is that the card's best
+  travel perks are locked behind spending: you only unlock 2 free checked bags
+  each year and 10% off flights booked with miles after putting $10,000 on the
+  card in a calendar year. Without hitting that threshold, the ongoing perk is
+  25% back as a statement credit on food, beverages, and Wi-Fi on United
+  flights and Club premium drinks. With no foreign transaction fees, it is a
+  low-cost way to earn United miles, but don't expect much travel value unless
+  your spending is high enough to clear $10,000.
 benefits:
   - name: "Checked Bags"
     value: 0
