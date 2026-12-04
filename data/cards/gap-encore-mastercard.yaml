@@ -3,6 +3,8 @@ bank: "Barclays"
 slug: "gap-encore-mastercard"
 image: "gap-encore-mastercard.png"
 accepting_applications: true
+# Launched months before it was added here; skip the new-card post.
+social_post: false
 release_date: "2026-02-24"
 # One Barclays product sold under four Gap Inc. brand designs. Applicants are
 # considered for the Mastercard first and fall back to the store-only Encore

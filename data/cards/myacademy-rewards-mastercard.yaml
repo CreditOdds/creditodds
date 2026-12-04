@@ -3,6 +3,8 @@ bank: "Comenity Capital Bank"
 slug: "myacademy-rewards-mastercard"
 image: "myacademy-rewards-mastercard.png"
 accepting_applications: true
+# Launched months before it was added here; skip the new-card post.
+social_post: false
 release_date: "2026-03-20"
 # Applicants are considered for the Mastercard first and may fall back to the
 # store-only myAcademy Rewards Credit Card (5% at Academy only, 32.74% APR),

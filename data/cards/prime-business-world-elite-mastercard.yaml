@@ -3,6 +3,8 @@ bank: "U.S. Bank"
 slug: "prime-business-world-elite-mastercard"
 image: "prime-business-world-elite-mastercard.png"
 accepting_applications: true
+# Launched months before it was added here; skip the new-card post.
+social_post: false
 release_date: "2026-05-13"
 # Replaced the Amex-issued Amazon Business Prime card (Amex accounts moved to
 # U.S. Bank on 2026-08-14). Requires an eligible Prime membership; the

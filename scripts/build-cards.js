@@ -438,6 +438,7 @@ function buildCards() {
       card.card_name = card.name; // Alias for compatibility
       delete card.check_ignore;
       delete card.also_known_as;
+      delete card.social_post;
 
       // Only the publishing workflow uploads these artifacts. Local dev keeps
       // existing CDN filenames instead of requesting not-yet-published hashes.

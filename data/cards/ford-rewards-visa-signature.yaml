@@ -3,6 +3,8 @@ bank: "Comenity Capital Bank"
 slug: "ford-rewards-visa-signature"
 image: "ford-rewards-visa-signature.png"
 accepting_applications: true
+# Launched months before it was added here; skip the new-card post.
+social_post: false
 release_date: "2026-03-10"
 # Not the discontinued FNBO FordPass Rewards Visa. Points are worth about half
 # a cent (Ford: 15,000 points = up to $75) and redeem only through Ford

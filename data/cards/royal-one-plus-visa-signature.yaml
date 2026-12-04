@@ -3,6 +3,8 @@ bank: "Bank of America"
 slug: "royal-one-plus-visa-signature"
 image: "royal-one-plus-visa-signature.png"
 accepting_applications: true
+# Launched months before it was added here; skip the new-card post.
+social_post: false
 # Announced 2026-03-31 with Royal Caribbean Group; applications were open by
 # late April 2026. Earns across Royal Caribbean, Celebrity Cruises and
 # Silversea.
