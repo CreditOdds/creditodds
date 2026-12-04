@@ -5098,6 +5098,32 @@
   font-size: 11.5px;
 }
 .landing-v2.profile-v2 .cj-rail-row-link:hover { color: var(--accent); }
+/* Card art + name in the rail lists (reminders, renewals, news). Same art
+   treatment as the news feed's .ni-card, scaled down. */
+.landing-v2.profile-v2 .cj-rail-row-meta--card { align-items: center; }
+.landing-v2.profile-v2 .cj-rail-card {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+.landing-v2.profile-v2 .cj-rail-card-thumb {
+  position: relative;
+  display: block;
+  flex: 0 0 auto;
+  width: 28px;
+  aspect-ratio: 1000 / 634;
+  border-radius: 2px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--paper-2);
+}
+.landing-v2.profile-v2 .cj-rail-card-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
 .landing-v2.profile-v2 .cj-news-tag {
   color: var(--accent);
   font-weight: 600;
