@@ -27,11 +27,11 @@
 #   strong signup bonus make it appealing for both casual and frequent
 #   travelers.
 #
-# #5 capital-one-savorone (Best No-Fee)  [GPT #5, Gemini #3, Claude #5]
-#   The Capital One SavorOne Cash Rewards Card provides a great combination of
-#   rewards and no annual fee, making it accessible for those who want to earn
-#   cash back without upfront costs. Its straightforward rewards structure is
-#   ideal for everyday spending.
+# #5 capital-one-savorone  [GPT #5, Gemini #3, Claude #5]
+#   The Capital One SavorOne Cash Rewards Card earns 3% on dining,
+#   entertainment, streaming, and groceries for a $39 annual fee.
+#   (Reviewer note: panel badged this Best No-Fee, but the card carries a $39
+#   fee, so the badge moved to blue-cash-everyday-card.)
 #
 # #6 us-bank-altitude-go-visa-signature  [GPT #6, Gemini #7, Claude #6]
 #   The US Bank Altitude Go Visa Signature Card is appealing for its high
@@ -39,7 +39,7 @@
 #   encourages strategic spending, making it a good choice for those who dine
 #   out regularly.
 #
-# #7 blue-cash-everyday-card  [GPT #8, Gemini #6, Claude #8]
+# #7 blue-cash-everyday-card (Best No-Fee)  [GPT #8, Gemini #6, Claude #8]
 #   The Blue Cash Everyday Card offers solid rewards on groceries without an
 #   annual fee, making it a practical choice for budget-conscious consumers.
 #   Its signup bonus and cash back structure provide good value for everyday
@@ -130,8 +130,7 @@ cards:
       ranks: { openai: 4, gemini: 5, claude: 3 }
 
   - slug: capital-one-savorone
-    badge: Best No-Fee
-    highlight: Earn 3% cash back on dining, entertainment, streaming, and groceries, with no annual fee.
+    highlight: Earn 3% cash back on dining, entertainment, streaming, and groceries, with a $39 annual fee.
     consensus:
       score: 26
       ranks: { openai: 5, gemini: 3, claude: 5 }
@@ -144,6 +143,7 @@ cards:
 
   - slug: blue-cash-everyday-card
     previous_rank: 8
+    badge: Best No-Fee
     highlight: Earn 3% cash back at U.S. supermarkets on up to $6,000 per year, then 1%, with a $200 cash signup bonus after spending $2,000 in the first 6 months and no annual fee.
     consensus:
       score: 17
