@@ -8,19 +8,19 @@ foreign_transaction_fee: false
 network: "amex"
 card_referral_link: "https://www.americanexpress.com/en-us/referral/personal/gold-card?ref="
 our_take: >
-  The Amex Gold is built for people who spend heavily on food: 4 points per
-  dollar at restaurants on up to $50,000 a year and 4 points at grocery stores
-  on up to $25,000 a year, plus 3 points on flights and 5 points on hotels
-  prepaid through Amex Travel. Those rates are why it ranks #2 on our list of
-  the best cards for dining and groceries, and the 100,000-point welcome offer
-  after $8,000 in spending over six months is one of the larger bonuses
-  around. The catch is the $325 annual fee, which the card tries to offset
-  with a stack of monthly credits: $10 in Uber Cash, $10 at Grubhub and a few
-  other dining partners, up to $7 at Dunkin', and up to $50 twice a year at
-  Resy restaurants. Each one requires enrollment and only pays off if you
-  already use those merchants, so count only the ones you would spend at
-  anyway. Everything outside the bonus categories earns just 1 point per
-  dollar, so pair it with a stronger everyday card.
+  The Gold earns 4 points per dollar at restaurants on up to $50,000 a year
+  and 4 points per dollar on groceries on up to $25,000 a year, which makes it
+  one of the strongest food cards you can carry and explains its #2 spot on
+  our dining and groceries list. It adds 3 points per dollar on flights and 5
+  points per dollar on hotels prepaid through Amex Travel, while everything
+  else earns just 1 point per dollar. The real catch is the $325 annual fee,
+  which leans heavily on monthly credits to justify itself: $120 in Uber Cash,
+  $120 in dining credits at merchants like Grubhub and Five Guys, up to $84 at
+  Dunkin', and up to $100 at Resy. Each of those requires enrollment and only
+  pays out if you actually use those specific merchants, so be honest about
+  which ones fit your habits. The current offer of 100,000 points after $8,000
+  in spend within 6 months is generous, but that spend bar is high for a card
+  built around food.
 annual_fee: 325
 benefits:
   - name: "Uber Cash"

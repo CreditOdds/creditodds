@@ -36,21 +36,19 @@ rewards:
     unit: points_per_dollar
     note: "Also earns 4x on Wyndham Vacation Club purchases"
 our_take: >
-  The Wyndham Rewards Earner Premier is the heavy-hitter of the lineup: 30,000
-  bonus points every anniversary, enough for up to four free award nights,
-  plus another free night worth up to 30,000 points after five nights in a
-  calendar year. It earns 8x at Hotels by Wyndham and 4x on travel, dining,
-  and groceries (excluding Target and Walmart), and you get Diamond status
-  plus 25% off the points cost of free nights. The current 120,000-point
-  signup bonus is a limited-time offer: 90,000 points after $6,000 in spend
-  and paying the annual fee within 120 days, plus 30,000 more after $750 at
-  Hotels by Wyndham within 180 days. The real catch is the $395 annual fee,
-  and getting your money back depends on using a long list of credits: up to
-  $100 a year at Wyndham hotels, $120 for meal delivery at $10 a month, $100
-  for streaming, $65 for a wholesale club membership, and a Global Entry or
-  TSA PreCheck credit every four years. If you will not use most of those and
-  stay with Wyndham regularly, the Earner Plus at $95 is the easier card to
-  justify.
+  The Wyndham Rewards Earner Premier is a high-fee card that can more than pay
+  for itself if you use Wyndham regularly: the $395 annual fee comes with
+  30,000 bonus points each anniversary year, Diamond status, and 25% fewer
+  points needed on free nights. It earns 8x at Hotels by Wyndham and 4x on
+  travel, dining, and groceries, and a limited-time welcome offer of 120,000
+  points requires spending $6,000 and paying the annual fee within 120 days
+  plus $750 at Hotels by Wyndham within 180 days. The statement credits add up
+  on paper, including $100 at Wyndham hotels, $120 for meal delivery, $100 for
+  streaming, and $65 toward a wholesale club membership, but several are paid
+  out in small monthly or category-specific pieces. Everything outside the
+  bonus categories earns just 1x, and the value depends entirely on redeeming
+  points for Wyndham stays. It is a strong fit for loyal Wyndham guests who
+  will actually use the credits, and overkill for anyone else.
 signup_bonus:
   value: 120000
   type: "points"

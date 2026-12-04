@@ -8,18 +8,17 @@ foreign_transaction_fee: true
 network: "amex"
 card_referral_link: "https://americanexpress.com/en-us/referral/blue-cash-everyday-credit-card?ref="
 our_take: >
-  The Blue Cash Everyday earns 3% cash back on three common categories, U.S.
-  supermarkets, U.S. gas stations, and U.S. online retail purchases, with no
-  annual fee. That makes it a solid everyday card for households that want
-  category rewards without paying for them, and it ranks #4 on our Best Cash
-  Back Credit Cards list. The catch is the caps: each 3% category is limited
-  to $6,000 in spending per year before dropping to 1%, which is also the rate
-  on everything else. The 0% intro APR on purchases and balance transfers runs
-  up to 18 months, but Amex sets the actual length at approval and it can be
-  as short as 6 months, so do not count on the full window. The $200 welcome
-  bonus after $2,000 in six months and up to $7 a month toward Disney+, Hulu,
-  or ESPN+ (enrollment required) are nice extras, though the foreign
-  transaction fee rules it out for travel abroad.
+  The Blue Cash Everyday is one of the more useful no-annual-fee cash back
+  cards, earning 3% at U.S. supermarkets, U.S. gas stations, and on U.S.
+  online retail purchases, and it carries the Best No-Fee badge on our dining
+  and groceries list. The catch is that each 3% category is capped at $6,000 a
+  year before dropping to 1%, and everything else earns just 1%, so it rewards
+  moderate spenders more than big households. The welcome offer is $200 after
+  $2,000 in purchases within 6 months, and the 0% intro APR on purchases and
+  balance transfers runs up to 18 months, though Amex may set it as short as 6
+  months at approval. The up to $84 a year in Disney+, Hulu, or ESPN+ credits,
+  at $7 a month with enrollment, is a nice extra if you already subscribe. A
+  foreign transaction fee means it should stay home when you travel.
 # Amex targets the intro APR length per visitor, so card-page-check sees 15 or
 # 18 months depending on the fetch and has flip-flopped on seven runs since
 # 2026-10-03 (#2253/#2265/#2274/#2279/#2296/#2301/#2350). The "up to 18, set at

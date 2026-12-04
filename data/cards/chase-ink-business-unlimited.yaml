@@ -33,15 +33,15 @@ apr:
     max: 24.74
 our_take: >
   The Ink Business Unlimited keeps things simple: 1.5% cash back on every
-  purchase with no annual fee and no categories to track, which suits
-  businesses whose spending doesn't cluster in any particular area. Chase
-  recently trimmed the signup bonus from $1,000 to $750, still earned after
-  $6,000 in spend over three months. Twelve months of 0% intro APR on
-  purchases gives you room to finance equipment or startup costs without
-  interest. The tradeoff is that a flat 1.5% is a modest rate, and the card
-  charges a foreign transaction fee, so it's a poor choice for international
-  spending. Treat the 5% on Lyft rides through September 2027 and the
-  three-month Instacart+ membership as minor extras.
+  purchase with no annual fee and no categories to track. That makes it an
+  easy fit for a business owner who wants steady rewards on all spending
+  without any fuss. Chase recently trimmed the signup bonus from $1,000 to
+  $750 cash, which now requires $6,000 in spending within 3 months, and a 0%
+  intro APR on purchases for 12 months gives a new business some breathing
+  room. The tradeoff is a ceiling on value: 1.5% is a modest flat rate, and
+  the card charges a foreign transaction fee, so it's a poor choice for
+  spending abroad. It works best as a no-fee everyday card or as a companion
+  to a business card with stronger bonus categories.
 apply_link: https://creditcards.chase.com/business-credit-cards/ink/unlimited
 foreign_transaction_fee: true
 network: "visa"

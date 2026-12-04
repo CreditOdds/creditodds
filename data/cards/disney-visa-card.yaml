@@ -24,17 +24,17 @@ apply_link: https://creditcards.chase.com/rewards-credit-cards/disney/rewards
 foreign_transaction_fee: true
 network: "visa"
 our_take: >
-  The Disney Visa is a no-annual-fee way to earn Disney Rewards Dollars, but
-  at a flat 1% on all purchases it is a weak everyday earner. Its real appeal
-  is access to the cardmember perks at Disneyland and Walt Disney World,
-  including 10% off select merchandise and dining and 15% off select guided
-  tours, plus 10% savings on select DisneyStore.com purchases. The welcome
-  offer is a $100 Disney eGift Card on approval and a $50 statement credit
-  after spending $500 in 3 months. Beyond that, a complimentary one-year
-  DashPass membership, purchase protection, and baggage delay insurance round
-  out a light benefits list, and the foreign transaction fee rules it out for
-  international trips. Consider it if you want the park discounts without
-  paying a fee, and put your regular spending on a card that earns more.
+  The no-fee Disney Visa is mostly a way to get Disney park perks without
+  paying for them: 10% off select dining and merchandise at Disneyland and
+  Walt Disney World, 15% off select guided tours, and 10% savings on select
+  DisneyStore.com purchases. The welcome offer is a $100 Disney eGift Card on
+  approval plus a $50 statement credit after spending $500 in the first 3
+  months. Beyond that, the earning is thin, just 1% in Disney Rewards Dollars
+  on every purchase with no bonus categories. It also charges foreign
+  transaction fees, so leave it home on trips abroad. A complimentary one-year
+  DashPass membership, purchase protection, and baggage delay insurance are
+  small extras; serious Disney spenders will get more from the Premier or
+  Inspire versions.
 benefits:
   - name: "DoorDash DashPass"
     value: 0
