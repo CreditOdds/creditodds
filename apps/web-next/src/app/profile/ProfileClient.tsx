@@ -324,7 +324,7 @@ export default function ProfileClient() {
 
   // Upcoming renewals — top 3 by date
   const upcomingRenewals = useMemo(() => {
-    const list: { name: string; renewal: string; fee: number; sortKey: number; daysOut: number }[] = [];
+    const list: { name: string; image?: string; renewal: string; fee: number; sortKey: number; daysOut: number }[] = [];
     for (const wc of walletCards) {
       if (isInactiveCard(wc.card_name)) continue;
       const card = cardLookups.byName.get(wc.card_name);
@@ -336,6 +336,7 @@ export default function ProfileClient() {
       if (days < 0) continue;
       list.push({
         name: walletDisplayNames.get(wc.id) ?? wc.card_name,
+        image: wc.card_image_link,
         renewal: renewal.display,
         fee,
         sortKey: renewal.sortKey,
@@ -354,6 +355,7 @@ export default function ProfileClient() {
     type Reminder = {
       key: string;
       cardName: string;
+      image?: string;
       rate: number;
       unit: string;
       period: string;
@@ -378,6 +380,7 @@ export default function ProfileClient() {
         list.push({
           key: `${wc.id}-${r.category}`,
           cardName: walletDisplayNames.get(wc.id) ?? wc.card_name,
+          image: wc.card_image_link,
           rate: r.value,
           unit: r.unit,
           period: r.current_period ?? '',
@@ -902,9 +905,9 @@ export default function ProfileClient() {
               <ul className="cj-rail-list">
                 {reminders.map((r) => (
                   <li key={r.key} className="cj-rail-row">
-                    <div className="cj-rail-row-meta">
+                    <div className="cj-rail-row-meta cj-rail-row-meta--card">
                       {r.period && <span className="cj-rail-row-date">{r.period}</span>}
-                      <span className="cj-rail-row-field">{r.cardName.replace(/ Card$/, '')}</span>
+                      <RailCard name={r.cardName.replace(/ Card$/, '')} image={r.image} className="cj-rail-row-field" />
                     </div>
                     <div className="cj-rail-row-detail">
                       {r.rate}{r.unit === 'percent' ? '%' : 'x'} on {r.categories.join(' & ')}
@@ -921,9 +924,9 @@ export default function ProfileClient() {
               <ul className="cj-rail-list">
                 {upcomingRenewals.map((r) => (
                   <li key={r.name} className="cj-rail-row">
-                    <div className="cj-rail-row-meta">
+                    <div className="cj-rail-row-meta cj-rail-row-meta--card">
                       <span className="cj-rail-row-date">{r.renewal.split(' ')[0]} &apos;{r.renewal.split(' ')[1].slice(2)}</span>
-                      <span className="cj-rail-row-field">{r.name.replace(/ Card$/, '')}</span>
+                      <RailCard name={r.name.replace(/ Card$/, '')} image={r.image} className="cj-rail-row-field" />
                     </div>
                     <div className="cj-rail-row-detail">
                       ${r.fee.toLocaleString()} · in {r.daysOut} day{r.daysOut === 1 ? '' : 's'}
@@ -938,7 +941,9 @@ export default function ProfileClient() {
             <div className="cj-rail-label">News for you</div>
             {relevantNews.length > 0 ? (
               <ul className="cj-rail-list">
-                {relevantNews.slice(0, 5).map((n) => (
+                {relevantNews.slice(0, 5).map((n) => {
+                  const firstCard = getNewsCards(n)[0];
+                  return (
                   <li key={n.id} className="cj-rail-row">
                     <div className="cj-rail-row-meta">
                       <span className="cj-rail-row-date">
@@ -951,11 +956,12 @@ export default function ProfileClient() {
                       )}
                     </div>
                     <Link href={`/news/${n.id}`} className="cj-rail-row-link">{n.title}</Link>
-                    {n.card_names && n.card_names[0] && (
-                      <div className="cj-rail-row-detail">{n.card_names[0]}</div>
+                    {firstCard && (
+                      <RailCard name={firstCard.name} image={firstCard.image ?? undefined} className="cj-rail-row-detail" />
                     )}
                   </li>
-                ))}
+                  );
+                })}
               </ul>
             ) : (
               <div className="cj-rail-row-detail" style={{ paddingTop: 6 }}>
@@ -1979,6 +1985,18 @@ function SettingsTab(props: SettingsTabProps) {
 
 /* ========== Mobile-only: News view (Variant B) — wallet-filtered news with chip filters ========== */
 type NewsFilter = 'all' | NewsTag;
+
+/** Small card art + card name, for the right-rail lists (reminders, renewals, news). */
+function RailCard({ name, image, className }: { name: string; image?: string; className?: string }) {
+  return (
+    <span className={`cj-rail-card ${className ?? ''}`}>
+      <span className="cj-rail-card-thumb">
+        <CardImage cardImageLink={image} alt={name} fill sizes="28px" className="object-cover" />
+      </span>
+      <span className="cj-rail-card-name">{name}</span>
+    </span>
+  );
+}
 
 function MobileNewsView({ relevantNews, walletCardsCount }: { relevantNews: NewsItem[]; walletCardsCount: number }) {
   const [filter, setFilter] = useState<NewsFilter>('all');
