@@ -14,20 +14,20 @@ check_ignore:
 foreign_transaction_fee: false
 network: "visa"
 our_take: >
-  The Atmos Rewards Business is built for companies that already fly Alaska or
-  Hawaiian Airlines: 3 points per dollar on those airlines, 2 points on gas,
-  EV charging, transit, and shipping, and a welcome offer of 70,000 points
-  plus a $99 Companion Fare (plus taxes and fees from $23) after $4,000 in
-  purchases within 90 days. The $95 annual fee is easier to justify once you
-  add the free first checked bag and priority boarding for the cardmember on
-  Alaska flights, and the Companion Fare comes back every year you spend at
-  least $6,000 on the card. Activity also stays off your personal credit
-  reports, which helps keep personal utilization clean. The catch is that the
-  3x rate applies only to Alaska and Hawaiian purchases, and everything
-  outside the 2x categories earns just 1 point per dollar, so it is a weak
-  card for general business spend. Carry it if your team flies these airlines
-  often enough to use the bags and the annual companion fare; otherwise a
-  flat-rate business card will likely earn more.
+  The Atmos Rewards Business recently raised its welcome offer from 70,000 to
+  90,000 points after $6,000 in purchases within the first 90 days, and its
+  annual Companion Fare is the main reason to keep it. Every year you spend at
+  least $6,000 on the card, you get a $99 Companion Fare, plus taxes and fees
+  from $23. Earning is 3 points per dollar on Alaska and Hawaiian Airlines
+  purchases and 2x on dining, gas, EV charging, transit, and shipping, with 1x
+  on everything else. When you pay with the card, you get a free first checked
+  bag and priority boarding on Alaska Airlines flights, along with 20% back on
+  Alaska and Hawaiian inflight purchases, $100 off an annual Alaska Lounge+
+  Membership, and a $50 voucher for cancellations or delays of 2 hours or
+  more. Card activity also doesn't report to personal credit bureaus, which
+  helps keep it off your personal utilization. The catch is that the $95
+  annual fee pays off mainly if you fly Alaska and clear the $6,000 spend
+  threshold that unlocks the Companion Fare.
 tags:
   - travel
   - airline

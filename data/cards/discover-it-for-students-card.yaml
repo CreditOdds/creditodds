@@ -34,17 +34,16 @@ apply_link: https://www.discover.com/credit-cards/student/it-card.html
 foreign_transaction_fee: false
 network: "discover"
 our_take: >
-  The Discover it for Students gives new credit users a real rewards card with
-  no annual fee: 5% cash back in quarterly rotating categories, which are
-  dining, entertainment, and utilities for Q4 2026, on up to $1,500 in
-  spending each quarter after activation. The standout is Cashback Match,
-  where Discover matches all the cash back you earn at the end of your first
-  year, with no cap, effectively doubling first-year rewards. The catch is
-  that the rewards take some attention, since you must activate each quarter
-  and everything outside the bonus categories earns just 1%. The 0% intro APR
-  on purchases lasts only 6 months, so don't lean on it for anything you can't
-  pay off quickly. As a first card for building credit while earning something
-  back, it's a sensible pick.
+  The headline feature is Cashback Match: at the end of your first year,
+  Discover automatically matches all the cash back you earned, with no cap,
+  for new cardmembers. That doubles the 5% rotating categories, which for Q4
+  2026 are dining, entertainment, and utilities, on up to $1,500 in spending
+  each quarter before the rate drops to 1%. The catch is the work involved:
+  you have to activate the bonus categories every quarter, and everything
+  outside them earns a flat 1%. There is no annual fee and no foreign
+  transaction fee, plus a 0% intro APR on purchases for 6 months. After that
+  the regular APR runs 16.49% to 25.49%, so pay in full once the intro window
+  closes.
 benefits:
   - name: "Cashback Match"
     value: 0
