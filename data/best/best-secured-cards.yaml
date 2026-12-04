@@ -1,40 +1,38 @@
 # ============================================================
-# Best Secured Credit Cards — Ranking Reasoning (2026-11-15)
+# Best Secured Credit Cards — Ranking Reasoning (2026-12-02)
 # Consensus of: GPT, Gemini, Claude (borda count)
 # ============================================================
 #
 # #1 discover-it-secured-credit-card (Best Overall)  [GPT #1, Gemini #3, Claude #1]
-#   The Discover it Secured card stands out for its generous rewards
-#   structure, allowing cardholders to earn significant cash back on select
-#   categories. Its competitive APR and lack of an annual fee make it an
-#   excellent choice for those looking to build credit.
+#   This card stands out for its generous rewards structure, allowing
+#   cardholders to earn significant cash back in popular spending categories.
+#   Its combination of no annual fee and the ability to build credit makes it
+#   the top choice.
 #
-# #2 bank-of-america-cash-rewards-secured (Best for Customization)  [GPT #2, Gemini #2, Claude #2]
-#   The Bank of America Cash Rewards Secured card offers flexibility with its
-#   customizable rewards categories, allowing users to maximize their cash
-#   back based on spending habits. Its combination of rewards and no annual
-#   fee makes it a strong contender for those looking to rebuild credit.
+# #2 bank-of-america-cash-rewards-secured (Best for Rewards)  [GPT #2, Gemini #2, Claude #2]
+#   This card is ideal for those who want to maximize their rewards on
+#   everyday spending, especially in selected categories. Its flexibility in
+#   choosing the bonus category gives it an edge for diverse spending habits.
 #
-# #3 capital-one-quicksilver-secured (Best Flat Rate)  [GPT #3, Gemini #1, Claude #3]
-#   The Capital One Quicksilver Secured card is ideal for those who prefer a
-#   straightforward rewards structure, offering a consistent cash back rate on
-#   all purchases. Its lack of an annual fee and competitive rewards make it a
-#   solid option for rebuilding credit.
+# #3 capital-one-quicksilver-secured  [GPT #3, Gemini #1, Claude #3]
+#   This card is a solid option for those who frequently travel and want to
+#   earn rewards on their bookings. Its straightforward cash back structure
+#   makes it easy to use while building credit.
 #
 # #4 citi-secured-mastercard  [GPT #4, Gemini #4, Claude #4]
-#   The Citi Secured Mastercard is a straightforward option for those looking
-#   to build credit without the burden of an annual fee. While it lacks
-#   rewards, its low APR makes it a practical choice for responsible users.
+#   While it lacks rewards, this card is a straightforward option for those
+#   focused on rebuilding credit without the burden of annual fees. Its
+#   competitive APR makes it a practical choice for responsible users.
 #
 # #5 us-bank-secured  [GPT #5, Gemini #5, Claude #5]
-#   The US Bank Secured card offers a simple, no-frills approach to credit
-#   building. Its lack of an annual fee is appealing, but it does not provide
-#   rewards, placing it lower in the rankings.
+#   This card is a reliable choice for individuals looking to establish or
+#   rebuild credit. Its lack of fees and straightforward terms make it
+#   accessible for those starting their credit journey.
 #
 # #6 capital-one-platinum-secured  [GPT #6, Gemini #6, Claude #6]
-#   The Capital One Platinum Secured card is designed for those focused on
-#   rebuilding credit without the added cost of an annual fee. However, its
-#   higher APR and lack of rewards limit its appeal compared to other options.
+#   This card is designed for those who want to build credit without the
+#   hassle of annual fees. While it does not offer rewards, its
+#   straightforward approach makes it a solid option for credit building.
 #
 # ============================================================
 
@@ -47,11 +45,11 @@ updated_at: "2026-12-02"
 seo_title: Best Secured Credit Cards of 2026
 seo_description: Compare the best secured credit cards of 2026 for building credit. All have $0 annual fees and report to all three bureaus.
 intro: |
-  Secured credit cards are vital for those aiming to establish or improve their credit scores. Our top picks come with no annual fees, report to all three major credit bureaus, and offer valuable rewards to support your financial goals.
+  Secured credit cards are essential tools for individuals looking to build or rebuild their credit scores. Our top selections come with no annual fees, report to all three major credit bureaus, and provide valuable rewards to help you achieve your financial objectives.
 
 panel:
   method: borda
-  generated_at: "2026-11-15"
+  generated_at: "2026-12-02"
   models:
     - key: openai
       label: GPT
@@ -66,39 +64,38 @@ panel:
 cards:
   - slug: discover-it-secured-credit-card
     badge: Best Overall
-    highlight: Earn 5% cash back on rotating categories (activation required each quarter, up to $1,500) and 1% on all other purchases. No annual fee.
+    highlight: The Discover it Secured card offers 5% cash back on rotating categories (activation required each quarter, up to $1,500) and 1% on all other purchases, with no annual fee.
     consensus:
       score: 16
       ranks: { openai: 1, gemini: 3, claude: 1 }
 
   - slug: bank-of-america-cash-rewards-secured
-    badge: Best for Customization
-    highlight: Get 3% cash back in a choice category (up to $2,500 combined with groceries), 2% at grocery stores, and 1% on all other purchases, all with no annual fee.
+    badge: Best for Rewards
+    highlight: The Bank of America Cash Rewards Secured card provides 3% cash back in a chosen category (up to $2,500 combined with groceries), 2% at grocery stores, and 1% on all other purchases, all with no annual fee.
     consensus:
       score: 15
       ranks: { openai: 2, gemini: 2, claude: 2 }
 
   - slug: capital-one-quicksilver-secured
-    badge: Best Flat Rate
-    highlight: Earn 5% cash back on hotels and rental cars booked through Capital One Travel and 1.5% on all other purchases, with no annual fee.
+    highlight: The Capital One Quicksilver Secured card offers 5% cash back on hotels and rental cars booked through Capital One Travel and 1.5% on all other purchases, with no annual fee.
     consensus:
       score: 14
       ranks: { openai: 3, gemini: 1, claude: 3 }
 
   - slug: citi-secured-mastercard
-    highlight: No annual fee and a competitive APR of 25.99%.
+    highlight: The Citi Secured Mastercard has no annual fee and a regular APR of 25.99%.
     consensus:
       score: 9
       ranks: { openai: 4, gemini: 4, claude: 4 }
 
   - slug: us-bank-secured
-    highlight: No annual fee with a standard APR of 27.49%.
+    highlight: The US Bank Secured card features no annual fee and a regular APR of 27.49%.
     consensus:
       score: 6
       ranks: { openai: 5, gemini: 5, claude: 5 }
 
   - slug: capital-one-platinum-secured
-    highlight: No annual fee with a standard APR of 28.99%.
+    highlight: The Capital One Platinum Secured card has no annual fee and a regular APR of 28.99%.
     consensus:
       score: 3
       ranks: { openai: 6, gemini: 6, claude: 6 }

@@ -1,67 +1,72 @@
 # ============================================================
-# Best Cash Back Credit Cards — Ranking Reasoning (2026-11-15)
+# Best Cash Back Credit Cards — Ranking Reasoning (2026-12-02)
 # Consensus of: GPT, Gemini, Claude (borda count)
 # ============================================================
 #
 # #1 chase-freedom-flex (Best Overall)  [GPT #1, Gemini #3, Claude #1]
-#   The Chase Freedom Flex stands out for its flexible earning structure and
-#   substantial signup bonus. With a strong 5% cash back on rotating
-#   categories and no annual fee, it offers excellent value for a wide range
-#   of spending.
+#   The Chase Freedom Flex stands out for its combination of a substantial
+#   signup bonus and high earning potential in rotating categories. Its
+#   flexibility and no annual fee make it an excellent choice for maximizing
+#   cash back.
 #
-# #2 citi-double-cash  [GPT #3, Gemini #1, Claude #4]
-#   The Citi Double Cash card excels with its flat 2% cash back on all
-#   purchases, making it ideal for those who prefer simplicity. The signup
-#   bonus adds extra value, placing it among the top cash back options.
+# #2 citi-double-cash  [GPT #2, Gemini #1, Claude #3]
+#   The Citi Double Cash card is a strong contender due to its straightforward
+#   rewards structure, offering consistent cash back on every purchase. Its
+#   lack of an annual fee and solid earning potential make it a reliable
+#   option for everyday spending.
 #
-# #3 chase-freedom-unlimited (Best No-Fee)  [GPT #2, Gemini #4, Claude #2]
-#   The Chase Freedom Unlimited is a top choice for those seeking a
-#   straightforward cash back card with no annual fee. Its unlimited 1.5% cash
-#   back on all purchases, combined with a generous signup bonus, makes it a
-#   strong contender.
+# #3 chase-freedom-unlimited  [GPT #3, Gemini #4, Claude #2]
+#   The Chase Freedom Unlimited excels with its unlimited 1.5% cash back on
+#   all purchases and a generous signup bonus. Its travel rewards and no
+#   annual fee enhance its appeal for those looking for a versatile cash back
+#   card.
 #
-# #4 blue-cash-everyday-card  [GPT #4, Gemini #5, Claude #3]
+# #4 blue-cash-everyday-card  [GPT #4, Gemini #5, Claude #4]
 #   The Blue Cash Everyday card is particularly beneficial for grocery
-#   shoppers, offering a high cash back rate at supermarkets. Its no annual
-#   fee and solid signup bonus enhance its appeal for everyday spending.
+#   shoppers, offering high cash back rates at supermarkets. Its no annual fee
+#   and introductory 0% APR on purchases and balance transfers add to its
+#   value.
 #
-# #5 capital-one-quicksilver  [GPT #5, Gemini #7, Claude #5]
+# #5 wells-fargo-active-cash  [GPT #8, Gemini #2, Claude #8]
+#   The Wells Fargo Active Cash card offers a simple 2% cash back on all
+#   purchases, making it a great choice for those who prefer a flat-rate
+#   rewards structure. Its low annual fee and introductory offers enhance its
+#   attractiveness.
+#
+# #6 capital-one-quicksilver  [GPT #5, Gemini #8, Claude #5]
 #   The Capital One Quicksilver card provides a straightforward cash back
-#   experience with a solid signup bonus. Its 5% cash back on travel booked
-#   through Capital One adds extra value for frequent travelers.
-#
-# #6 wells-fargo-active-cash  [GPT #8, Gemini #2, Claude #8]
-#   The Wells Fargo Active Cash card is a strong choice for those looking for
-#   a simple cash back card with no annual fee. Its flat 2% cash back on all
-#   purchases makes it easy to earn rewards without worrying about categories.
+#   experience with a solid signup bonus and no annual fee. Its 5% cash back
+#   on travel booked through its portal makes it appealing for frequent
+#   travelers.
 #
 # #7 discover-it-cash-back  [GPT #6, Gemini #9, Claude #6]
-#   The Discover it Cash Back card offers a unique rotating category feature
-#   that allows cardholders to earn high cash back rates. Its no annual fee
-#   and introductory offer of matching cash back in the first year enhance its
-#   overall value.
+#   The Discover it Cash Back card is notable for its rotating categories that
+#   allow cardholders to earn high cash back rates. Its no annual fee and the
+#   potential for cash back match in the first year add to its overall value.
 #
-# #8 amazon-prime-rewards-visa-signature-card  [GPT #7, Gemini #8, Claude #7]
+# #8 amazon-prime-rewards-visa-signature-card  [GPT #7, Gemini #7, Claude #7]
 #   The Amazon Prime Rewards Visa Signature card is ideal for frequent Amazon
-#   shoppers, offering high cash back rates on Amazon purchases. Its lack of
-#   an annual fee for Prime members and substantial signup bonus make it a
-#   valuable option.
+#   shoppers, offering high cash back rates on Amazon and Whole Foods
+#   purchases. Its lack of an annual fee for Prime members enhances its
+#   appeal.
 #
 # #9 wells-fargo-autograph  [GPT #9, Gemini #6, Claude #9]
-#   The Wells Fargo Autograph card provides a diverse rewards structure with 3
-#   points per dollar in multiple categories. Its points can be valuable for
-#   those who spend across these areas, making it a versatile choice.
+#   The Wells Fargo Autograph card provides a diverse rewards structure with
+#   high points on various categories, making it suitable for a wide range of
+#   spending habits. Its competitive signup bonus and no annual fee further
+#   enhance its value.
 #
 # #10 capital-one-savorone  [GPT #10, Gemini #11, Claude #10]
 #   The Capital One SavorOne card is tailored for those who frequently dine
-#   out and enjoy entertainment. While it has an annual fee, the high cash
-#   back rates in popular categories can offset this cost for active users.
+#   out and enjoy entertainment, offering high cash back rates in those
+#   categories. However, its annual fee may deter some users compared to
+#   no-fee alternatives.
 #
 # #11 wells-fargo-signify-business-cash  [GPT #11, Gemini #10, Claude #11]
-#   The Wells Fargo Signify Business Cash card is designed for business owners
-#   looking for a straightforward cash back option. Its solid cash back rate
-#   and substantial signup bonus make it a practical choice for business
-#   expenses.
+#   The Wells Fargo Signify Business Cash card is designed for business
+#   owners, offering a substantial cash bonus and a flat 2% cash back on all
+#   purchases. Its no annual fee makes it a practical choice for managing
+#   business expenses.
 #
 # ============================================================
 
@@ -74,11 +79,11 @@ updated_at: "2026-12-02"
 seo_title: Best Cash Back Credit Cards of 2026
 seo_description: Compare the best cash back credit cards of 2026. Flat-rate 2% cards, 5% rotating categories, and the best signup bonuses.
 intro: |
-  Cash back credit cards provide a straightforward way to earn rewards on your everyday purchases. Our rankings showcase the best options based on lucrative signup bonuses, competitive earning rates, and overall value, helping you maximize your cash back rewards.
+  Cash back credit cards offer a simple and effective way to earn rewards on everyday spending. Our rankings highlight the best options based on generous signup bonuses, competitive earning rates, and overall value, ensuring you can make the most of your cash back rewards.
 
 panel:
   method: borda
-  generated_at: "2026-11-15"
+  generated_at: "2026-12-02"
   models:
     - key: openai
       label: GPT
@@ -93,55 +98,54 @@ panel:
 cards:
   - slug: chase-freedom-flex
     badge: Best Overall
-    highlight: Earn a $200 cash bonus after spending $500 in the first 3 months. Enjoy 5% cash back on rotating categories up to $1,500 each quarter and 1% on all other purchases.
+    highlight: Earn a $200 cash bonus after spending $500 in the first 3 months. Enjoy 5% cash back on rotating categories up to $1,500 quarterly, and 1% on all other purchases.
     consensus:
       score: 31
       ranks: { openai: 1, gemini: 3, claude: 1 }
 
   - slug: citi-double-cash
-    previous_rank: 3
-    highlight: Get a $200 cash bonus after spending $1,500 in the first 6 months. Earn 2% cash back on all purchases, 1% when you buy and 1% when you pay.
+    highlight: Receive a $200 cash bonus after spending $750 in the first 3 months. Earn 2% cash back on all purchases, 1% when you buy and 1% when you pay.
     consensus:
-      score: 28
-      ranks: { openai: 3, gemini: 1, claude: 4 }
+      score: 30
+      ranks: { openai: 2, gemini: 1, claude: 3 }
 
   - slug: chase-freedom-unlimited
-    badge: Best No-Fee
-    previous_rank: 2
-    highlight: Receive a $200 cash bonus after spending $500 in the first 3 months. Earn 5% cash back on travel purchased through the Chase Travel portal and 1.5% on all other purchases.
+    highlight: Get a $200 cash bonus after spending $500 in the first 3 months. Earn 5% cash back on travel purchased through the Chase Travel portal and 1.5% on all other purchases.
     consensus:
-      score: 28
-      ranks: { openai: 2, gemini: 4, claude: 2 }
+      score: 27
+      ranks: { openai: 3, gemini: 4, claude: 2 }
 
   - slug: blue-cash-everyday-card
     highlight: Earn a $200 cash bonus after spending $2,000 in the first 6 months. Get 3% cash back at U.S. supermarkets on up to $6,000 per year, then 1%.
     consensus:
-      score: 24
-      ranks: { openai: 4, gemini: 5, claude: 3 }
-
-  - slug: capital-one-quicksilver
-    highlight: Receive a $200 cash bonus after spending $500 in the first 3 months. Earn 5% cash back on hotels and rental cars booked through Capital One Travel.
-    consensus:
-      score: 19
-      ranks: { openai: 5, gemini: 7, claude: 5 }
+      score: 23
+      ranks: { openai: 4, gemini: 5, claude: 4 }
 
   - slug: wells-fargo-active-cash
+    previous_rank: 6
     highlight: Get a $100 cash bonus after spending $500 in the first 3 months. Earn 2% cash back on all purchases.
     consensus:
       score: 18
       ranks: { openai: 8, gemini: 2, claude: 8 }
 
+  - slug: capital-one-quicksilver
+    previous_rank: 5
+    highlight: Receive a $200 cash bonus after spending $500 in the first 3 months. Earn 5% cash back on hotels and rental cars booked through Capital One Travel.
+    consensus:
+      score: 18
+      ranks: { openai: 5, gemini: 8, claude: 5 }
+
   - slug: discover-it-cash-back
-    highlight: Earn 5% cash back on rotating categories each quarter (activation required) on up to $1,500 in purchases, and 1% on everything else.
+    highlight: Earn 5% cash back on rotating categories each quarter (activation required) on up to $1,500 in purchases, then 1% on all other purchases.
     consensus:
       score: 15
       ranks: { openai: 6, gemini: 9, claude: 6 }
 
   - slug: amazon-prime-rewards-visa-signature-card
-    highlight: Receive a $200 cash bonus with no spend requirement. Earn 5% cash back at Amazon and Whole Foods for Prime members.
+    highlight: Receive a $200 cash bonus with no spend requirement. Earn 5% cash back on Amazon.com and Whole Foods Market purchases for Prime members.
     consensus:
-      score: 14
-      ranks: { openai: 7, gemini: 8, claude: 7 }
+      score: 15
+      ranks: { openai: 7, gemini: 7, claude: 7 }
 
   - slug: wells-fargo-autograph
     highlight: Earn 20,000 points after spending $1,000 in the first 3 months. Get 3 points per dollar on dining, travel, gas, transit, streaming, and phone plans.
@@ -150,14 +154,12 @@ cards:
       ranks: { openai: 9, gemini: 6, claude: 9 }
 
   - slug: capital-one-savorone
-    previous_rank: 11
-    highlight: Earn 3% cash back on dining, entertainment, and groceries, plus a $200 cash bonus after spending $500 in the first 3 months. Annual fee of $39.
+    highlight: Earn 3% cash back on dining, entertainment, and streaming, plus 5% on hotels and rental cars booked through Capital One Travel. Annual fee of $39.
     consensus:
       score: 5
       ranks: { openai: 10, gemini: 11, claude: 10 }
 
   - slug: wells-fargo-signify-business-cash
-    previous_rank: 10
     highlight: Get a $500 cash bonus after spending $5,000 in the first 3 months. Earn 2% cash back on all purchases.
     consensus:
       score: 4
