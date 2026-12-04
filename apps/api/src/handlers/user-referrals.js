@@ -119,6 +119,28 @@ exports.UserReferralsHandler = async (event) => {
           break;
         }
 
+        // Server-side mirror of the profile's eligibility rule
+        // (getEligibleReferralCards in web-next profileSelectors.ts): the card
+        // must be in the user's wallet or have one of their records. The UI
+        // enforced this alone, so a direct POST could attach a link to any
+        // card.
+        const eligibility = await mysql.query(
+          `SELECT EXISTS(SELECT 1 FROM user_cards WHERE user_id = ? AND card_id = ?) AS in_wallet,
+                  EXISTS(SELECT 1 FROM records WHERE submitter_id = ? AND card_id = ? AND active = 1) AS has_record`,
+          [userId, postBody.card_id, userId, postBody.card_id]
+        );
+        if (!Number(eligibility[0]?.in_wallet) && !Number(eligibility[0]?.has_record)) {
+          await mysql.end();
+          response = {
+            statusCode: 400,
+            headers: responseHeaders,
+            body: JSON.stringify({
+              error: "Add this card to your wallet or submit a record for it before adding a referral.",
+            }),
+          };
+          break;
+        }
+
         // Check for existing active (non-archived) referral for this card by this user
         const existingActive = await mysql.query(
           "SELECT referral_id FROM referrals WHERE card_id = ? AND submitter_id = ? AND archived_at IS NULL",

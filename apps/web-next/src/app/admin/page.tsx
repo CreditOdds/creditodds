@@ -28,6 +28,8 @@ import {
   AdminRecord,
   AdminRecordDetail,
   AdminReferral,
+  RiskFlag,
+  SubmitterRisk,
   AdminSearch,
   AdminUserData,
   AuditLogEntry,
@@ -45,6 +47,8 @@ import {
   CheckIcon,
   XMarkIcon,
   TrashIcon,
+  EyeIcon,
+  EyeSlashIcon,
   ChartBarIcon,
   DocumentTextIcon,
   LinkIcon,
@@ -97,6 +101,9 @@ export default function AdminPage() {
 
   // UI states for condensed tabs
   const [showSubmitPanel, setShowSubmitPanel] = useState(false);
+  // Data Points filter: only records the silent risk check is holding.
+  const [heldOnly, setHeldOnly] = useState(false);
+  const heldOnlyRef = useRef(false);
   const [activitySection, setActivitySection] = useState<ActivitySection>('searches');
 
   // Processing states
@@ -134,7 +141,7 @@ export default function AdminPage() {
       // Load all data in parallel
       const [statsData, recordsData, referralsData, auditData, searchesData, graphsData] = await Promise.all([
         getAdminStats(token),
-        getAdminRecords(token),
+        getAdminRecords(token, 100, 0, undefined, heldOnlyRef.current),
         getAdminReferrals(token),
         getAdminAuditLog(token),
         getAdminSearches(token),
@@ -189,6 +196,47 @@ export default function AdminPage() {
       if (stats) setStats({ ...stats, total_records: stats.total_records - 1 });
     } catch (err) {
       alert(err instanceof Error ? err.message : "Failed to delete record");
+    } finally {
+      setProcessingId(null);
+    }
+  };
+
+  const handleToggleHeldFilter = async () => {
+    const next = !heldOnly;
+    try {
+      const token = await getToken();
+      if (!token) return;
+      const data = await getAdminRecords(token, 100, 0, undefined, next);
+      heldOnlyRef.current = next;
+      setHeldOnly(next);
+      setRecords(data.records);
+      setRecordsTotal(data.total);
+    } catch (err) {
+      console.error("Error filtering records:", err);
+      setError(err instanceof Error ? err.message : "Failed to filter records");
+    }
+  };
+
+  // Release a held record into public stats, or hold a published one.
+  const handleToggleHold = async (record: AdminRecord) => {
+    const nextReview = record.admin_review === 0 ? 1 : 0;
+    setProcessingId(record.record_id);
+    try {
+      const token = await getToken();
+      if (!token) return;
+      await updateAdminRecord({ record_id: record.record_id, admin_review: nextReview }, token);
+      setRecords(prev =>
+        heldOnly && nextReview === 1
+          ? prev.filter(r => r.record_id !== record.record_id)
+          : prev.map(r => (r.record_id === record.record_id ? { ...r, admin_review: nextReview } : r))
+      );
+      if (heldOnly && nextReview === 1) setRecordsTotal(prev => prev - 1);
+      if (stats && typeof stats.held_records === 'number') {
+        setStats({ ...stats, held_records: stats.held_records + (nextReview === 0 ? 1 : -1) });
+      }
+    } catch (err) {
+      console.error("Error updating hold:", err);
+      setError(err instanceof Error ? err.message : "Failed to update record");
     } finally {
       setProcessingId(null);
     }
@@ -404,16 +452,30 @@ export default function AdminPage() {
                     <DocumentTextIcon className="av-section-h-icon" />
                     All data points
                   </h2>
-                  <p className="av-section-sub">{recordsTotal.toLocaleString()} total · every stored field is shown; scroll sideways for the full row</p>
+                  <p className="av-section-sub">
+                    {recordsTotal.toLocaleString()} {heldOnly ? 'held' : 'total'} · every stored field is shown; scroll sideways for the full row
+                  </p>
                 </div>
-                <button
-                  type="button"
-                  onClick={() => setShowSubmitPanel((v) => !v)}
-                  className="av-btn av-btn-outline"
-                >
-                  <PlusCircleIcon className="av-btn-icon" />
-                  {showSubmitPanel ? 'Hide submit form' : 'Submit Record'}
-                </button>
+                <div style={{ display: 'flex', gap: 8 }}>
+                  <button
+                    type="button"
+                    onClick={handleToggleHeldFilter}
+                    className="av-btn av-btn-outline"
+                    aria-pressed={heldOnly}
+                    title="Records the silent risk check kept out of public stats"
+                  >
+                    <EyeSlashIcon className="av-btn-icon" />
+                    {heldOnly ? 'Show all' : `Held only${typeof stats?.held_records === 'number' ? ` (${stats.held_records})` : ''}`}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setShowSubmitPanel((v) => !v)}
+                    className="av-btn av-btn-outline"
+                  >
+                    <PlusCircleIcon className="av-btn-icon" />
+                    {showSubmitPanel ? 'Hide submit form' : 'Submit Record'}
+                  </button>
+                </div>
               </div>
               {showSubmitPanel && (
                 <SubmitRecordTab
@@ -428,6 +490,7 @@ export default function AdminPage() {
                 records={records}
                 processingId={processingId}
                 onDelete={handleDeleteRecord}
+                onToggleHold={handleToggleHold}
               />
             </section>
           )}
@@ -530,7 +593,9 @@ function StatsTab({ stats, graphData, graphDays, onGraphDaysChange }: {
           <div className="av-readoff-cell">
             <div className="av-readoff-k">Records</div>
             <div className="av-readoff-v">{stats.total_records.toLocaleString()}</div>
-            <div className="av-readoff-foot">total submitted</div>
+            <div className="av-readoff-foot">
+              {stats.held_records ? `${stats.held_records.toLocaleString()} held` : 'total submitted'}
+            </div>
           </div>
           <div className="av-readoff-cell">
             <div className="av-readoff-k">Referrals</div>
@@ -1331,14 +1396,53 @@ const DP_DETAIL_ROW: React.CSSProperties = {
   fontSize: 11.5,
 };
 
+// Risk signals from apps/api/src/lib/record-risk.js. Admin-only: never show
+// these to submitters, or they learn which numbers to fake.
+function RiskFlagPills({ flags }: { flags: RiskFlag[] }) {
+  return (
+    <>
+      {flags.map((f) => (
+        <span
+          key={f.code}
+          className={'av-pill ' + (f.weight >= 2 ? 'av-pill-den' : 'av-pill-arch')}
+          title={`${f.code} (+${f.weight})`}
+        >
+          {f.label}
+        </span>
+      ))}
+    </>
+  );
+}
+
+function SubmitterRiskSummary({ risk }: { risk: SubmitterRisk }) {
+  const firstSeen = risk.first_seen_at ? new Date(risk.first_seen_at).toLocaleDateString() : null;
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 4, marginTop: 4 }}>
+      <span className="av-mono" style={{ color: 'var(--ink-2)', fontSize: 11 }}>
+        {firstSeen ? `first seen ${firstSeen}` : 'no prior activity'}
+        {' · '}
+        {risk.record_count} record{risk.record_count === 1 ? '' : 's'}
+        {risk.held_count > 0 ? ` (${risk.held_count} held)` : ''}
+      </span>
+      {risk.flags.length > 0 && (
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4 }}>
+          <RiskFlagPills flags={risk.flags} />
+        </div>
+      )}
+    </div>
+  );
+}
+
 function RecordsTab({
   records,
   processingId,
-  onDelete
+  onDelete,
+  onToggleHold
 }: {
   records: AdminRecord[];
   processingId: number | null;
   onDelete: (id: number) => void;
+  onToggleHold: (record: AdminRecord) => void;
 }) {
   return (
     <div className="av-tape">
@@ -1398,6 +1502,16 @@ function RecordsTab({
               <div className="av-row-actions">
                 <button
                   type="button"
+                  onClick={() => onToggleHold(record)}
+                  disabled={processingId === record.record_id}
+                  className={'av-row-action-btn' + (record.admin_review === 0 ? ' av-action-approve' : '')}
+                  title={record.admin_review === 0 ? 'Release into public stats' : 'Hold out of public stats'}
+                  aria-label={record.admin_review === 0 ? 'Release record' : 'Hold record'}
+                >
+                  {record.admin_review === 0 ? <EyeIcon /> : <EyeSlashIcon />}
+                </button>
+                <button
+                  type="button"
                   onClick={() => onDelete(record.record_id)}
                   disabled={processingId === record.record_id}
                   className="av-row-action-btn av-action-danger"
@@ -1426,8 +1540,18 @@ function RecordsTab({
                 {/* bank_customer arrives as 0/1 from MySQL, not a boolean. */}
                 <DpField label="Bank cust" value={record.bank_customer ? 'Yes' : 'No'} />
                 <DpField label="Record" value={record.record_id} mono />
-                {record.admin_review ? <span className="av-pill av-pill-arch">Admin reviewed</span> : null}
+                {/* admin_review is 1 for every auto-published record, so only
+                    the held state (0) carries information. */}
+                {record.admin_review === 0 && (
+                  <span className="av-pill av-pill-pen" title="Stored, but kept out of public stats until released">Held</span>
+                )}
               </div>
+
+              {record.risk_flags && record.risk_flags.length > 0 && (
+                <div style={DP_DETAIL_ROW}>
+                  <RiskFlagPills flags={record.risk_flags} />
+                </div>
+              )}
 
               {denied && (
                 <div style={DP_DETAIL_ROW}>
@@ -1481,7 +1605,7 @@ function ReferralsTab({
       </div>
       <div className="av-tape">
         <div className="av-tape-scroll">
-          <div className="av-tape-head" style={{ gridTemplateColumns: 'minmax(180px, 1.2fr) minmax(200px, 1.6fr) 100px 120px 110px 140px 90px 70px' }}>
+          <div className="av-tape-head" style={{ gridTemplateColumns: 'minmax(180px, 1.2fr) minmax(200px, 1.6fr) 100px 120px 110px minmax(200px, 1.2fr) 90px 70px' }}>
             <span>Card</span>
             <span>Referral link</span>
             <span>Status</span>
@@ -1497,7 +1621,7 @@ function ReferralsTab({
             <div
               key={referral.referral_id}
               className={'av-tape-row' + (!referral.admin_approved ? ' av-tape-pending' : '')}
-              style={{ gridTemplateColumns: 'minmax(180px, 1.2fr) minmax(200px, 1.6fr) 100px 120px 110px 140px 90px 70px' }}
+              style={{ gridTemplateColumns: 'minmax(180px, 1.2fr) minmax(200px, 1.6fr) 100px 120px 110px minmax(200px, 1.2fr) 90px 70px' }}
             >
               <div className="av-card-cell">
                 <div className="av-thumb">
@@ -1607,8 +1731,11 @@ function ReferralsTab({
                 <div>{referral.impressions} views</div>
                 <div>{referral.clicks} clicks{typeof referral.unique_clicks === 'number' ? ` (${referral.unique_clicks} uniq)` : ''}</div>
               </div>
-              <div className="av-mono" style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-                {referral.submitter_id || 'Unknown'}
+              <div style={{ minWidth: 0 }}>
+                <div className="av-mono" style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                  {referral.submitter_id || 'Unknown'}
+                </div>
+                {referral.submitter_risk && <SubmitterRiskSummary risk={referral.submitter_risk} />}
               </div>
               <span className="av-mono">{new Date(referral.submit_datetime).toLocaleDateString()}</span>
               <div className="av-row-actions">
