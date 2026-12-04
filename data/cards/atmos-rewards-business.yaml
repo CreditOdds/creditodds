@@ -103,3 +103,9 @@ benefits:
     frequency: "per_purchase"
     category: "rewards"
     enrollment_required: false
+  - name: "Delay/Cancellation Voucher"
+    value: 0
+    description: "$50 voucher for cancellations or delays of 2 hours or more"
+    frequency: "per_flight"
+    category: "travel"
+    enrollment_required: false
