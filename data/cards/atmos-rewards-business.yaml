@@ -35,6 +35,10 @@ tags:
   - rewards
 reward_type: "points"
 rewards:
+  - category: flights_portal
+    value: 10
+    unit: points_per_dollar
+    note: "Flights booked through Atmos for Business"
   - category: airlines
     value: 3
     unit: points_per_dollar

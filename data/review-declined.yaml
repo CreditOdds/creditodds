@@ -196,6 +196,12 @@ rewards_value:
 
 # Benefit names declined on a specific card.
 benefits:
+  - { slug: capital-one-savor, name: "50% Off Handcrafted Beverages",
+      why: "Capital One Cafe drink discount: location-limited, below the small-benefits threshold (sweep 2026-12-05)" }
+  - { slug: capital-one-savorone, name: "50% Off Handcrafted Beverages",
+      why: "Capital One Cafe drink discount: location-limited, below the small-benefits threshold (sweep 2026-12-05)" }
+  - { slug: capital-one-savor-student, name: "50% Off Handcrafted Beverages",
+      why: "Capital One Cafe drink discount: location-limited, below the small-benefits threshold (sweep 2026-12-05)" }
   - { slug: ihg-rewards-premier-business, name: "Points Purchase Discount",
       why: "a discount on BUYING points carries no wallet value — below the small-benefits threshold (PR #1775)" }
   - { slug: navy-federal-more-rewards-american-express, name: "Booking.com Hotel Discount",
