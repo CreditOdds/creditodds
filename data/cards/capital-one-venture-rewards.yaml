@@ -25,6 +25,12 @@ benefits:
     frequency: "per_purchase"
     category: "dining"
     enrollment_required: false
+  - name: "Price Match Guarantee"
+    value: 0
+    description: "Travel credit for the difference if you find a cheaper eligible flight, hotel or rental car within 24 hours of booking through Capital One Travel."
+    frequency: "per_trip"
+    category: "travel"
+    enrollment_required: false
 tags:
   - travel
   - rewards
