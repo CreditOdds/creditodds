@@ -1,0 +1,69 @@
+name: "Fetch Go American Express"
+bank: "First Electronic Bank"
+slug: "fetch-go-american-express"
+image: "fetch-go-american-express.png"
+release_date: "2026-12-02"
+accepting_applications: true
+# There is no direct application. Applicants for the (unsecured) Fetch
+# American Express Card who don't qualify for it may be matched to Fetch Go,
+# so the apply link is the shared Fetch card application.
+apply_link: https://card.fetch.com/
+category: "secured"
+annual_fee: 0
+reward_type: "points"
+network: "amex"
+foreign_transaction_fee: false
+tags:
+  - secured
+  - rewards
+  - shopping
+rewards:
+  # Fetch decides which merchant category codes count as "grocery and retail"
+  # and can change the list without notice, so this row is a floor, not a
+  # complete map of where 10x applies. Points are Fetch Points (valued in
+  # data/valuations.yaml), redeemable only for gift cards and other rewards in
+  # the Fetch app, never for cash.
+  - category: "groceries"
+    value: 10
+    unit: "points_per_dollar"
+    note: "10 Fetch Points per $1 on eligible grocery and retail purchases; Fetch sets which merchant category codes qualify and can change them"
+  - category: "everything_else"
+    value: 5
+    unit: "points_per_dollar"
+apr:
+  regular:
+    min: 19.99
+    max: 34.24
+benefits:
+  - name: "Refundable security deposit"
+    value: 0
+    description: "Deposit starting at $200 sets a credit line of 2 to 4 times the deposit, depending on creditworthiness"
+    frequency: "ongoing"
+    category: "other"
+  - name: "Automatic upgrade path"
+    value: 0
+    description: "Cardholders who meet spending and payment requirements can be upgraded to the unsecured Fetch American Express Card, with the deposit returned as a statement credit, in as little as six months"
+    frequency: "ongoing"
+    category: "other"
+  - name: "Amex Offers"
+    value: 0
+    description: "Access to Amex Offers statement-credit deals on the card"
+    frequency: "ongoing"
+    category: "shopping"
+  - name: "Amex Experiences"
+    value: 0
+    description: "Ticket presales for select concerts, sporting events and entertainment"
+    frequency: "ongoing"
+    category: "entertainment"
+our_take: >
+  The Fetch Go American Express is a secured card for people who apply for
+  the Fetch American Express Card but don't qualify. It has no annual fee and
+  earns the same rewards as the unsecured version: 10 Fetch Points per dollar
+  on eligible grocery and retail purchases and 5 points per dollar on
+  everything else. Those multipliers sound large, but Fetch Points are worth
+  roughly a tenth of a cent each when redeemed for gift cards, so 10x works
+  out to a bit under 1% back and 5x to about half that. A refundable deposit
+  starting at $200 sets a credit line of 2 to 4 times what you put down, and
+  you can be upgraded to the regular card in as little as six months. It
+  makes the most sense if you already use the Fetch app; otherwise a secured
+  card that pays straight cash back is simpler.
