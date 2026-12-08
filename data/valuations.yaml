@@ -6,11 +6,17 @@ valuations:
     slug: "chase-ultimate-rewards"
     cpp: 1.25
     match: ["chase sapphire", "freedom", "ink business preferred"]
+  # Doctor of Credit priced a $50 Amazon gift card at 55,000 Fetch Points
+  # (~0.09cpp); points have no cash value. Must precede Amex MR.
+  - program: "Fetch Points"
+    slug: "fetch-points"
+    cpp: 0.09
+    match: ["fetch"]
   - program: "Amex Membership Rewards"
     slug: "amex-membership-rewards"
     cpp: 1.2
     match: ["american express", "amex", "gold card", "platinum card"]
-    exclude: ["delta", "hilton", "skymiles", "marriott", "bonvoy", "navy federal", "wells fargo"]
+    exclude: ["delta", "hilton", "skymiles", "marriott", "bonvoy", "navy federal", "wells fargo", "fetch"]
   - program: "Delta SkyMiles"
     slug: "delta-skymiles"
     cpp: 1.1

@@ -10,7 +10,11 @@ const valuations = [
   // Express" but which earn the partner's currency, not MR (e.g. "Marriott
   // Bonvoy Bevy American Express" earns Bonvoy points at ~0.7cpp, and
   // "Navy Federal More Rewards American Express" earns NavFed points).
-  { program: "Amex Membership Rewards", slug: "amex-membership-rewards", cpp: 1.2, match: ["american express", "amex", "gold card", "platinum card"], exclude: ["delta", "hilton", "skymiles", "marriott", "bonvoy", "navy federal", "wells fargo"], toolSlug: "amex-membership-rewards" },
+  // Fetch Points: Doctor of Credit priced a $50 Amazon gift card at 55,000
+  // points (~0.09cpp). Points have no cash value per Fetch's terms. Listed
+  // before Amex so "Fetch Go American Express" doesn't fall through to MR.
+  { program: "Fetch Points", slug: "fetch-points", cpp: 0.09, match: ["fetch"] },
+  { program: "Amex Membership Rewards", slug: "amex-membership-rewards", cpp: 1.2, match: ["american express", "amex", "gold card", "platinum card"], exclude: ["delta", "hilton", "skymiles", "marriott", "bonvoy", "navy federal", "wells fargo", "fetch"], toolSlug: "amex-membership-rewards" },
   { program: "Delta SkyMiles", slug: "delta-skymiles", cpp: 1.20, match: ["delta", "skymiles"], toolSlug: "delta-skymiles" },
   { program: "United MileagePlus", slug: "united-mileageplus", cpp: 1.21, match: ["united"], toolSlug: "united-miles" },
   { program: "Hilton Honors", slug: "hilton-honors", cpp: 0.5, match: ["hilton"], toolSlug: "hilton-honors-points" },
