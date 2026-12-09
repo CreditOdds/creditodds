@@ -2,6 +2,7 @@
 // Mirrors card-view.js, but keys rows by content_type + content_key (string)
 // since articles/news live in JSON, not the cards table.
 const mysql = require("../db");
+const { getClientIp, hashIp } = require("../click-identity");
 
 const responseHeaders = {
   "Access-Control-Allow-Headers":
@@ -12,6 +13,47 @@ const responseHeaders = {
 };
 
 const VALID_TYPES = ["article", "news"];
+
+// Every mainstream browser's User-Agent starts with "Mozilla/5.0 (". Anything
+// else is a script, a library default, or a misconfigured headless client.
+// The 2026-12 bot audit found a Tor-routed headless Chrome sending its UA
+// wrapped in literal quote marks; it ran JS on ~1.9k news pages a week and
+// made up most of the public news view counts.
+const BROWSER_UA = /^Mozilla\/5\.0 \(/;
+const BOT_UA = /bot|crawler|spider|scraper|headless|lighthouse|phantom|puppeteer|playwright|selenium/i;
+
+function isCountableUserAgent(userAgent) {
+  if (!userAgent || !BROWSER_UA.test(userAgent)) return false;
+  return !BOT_UA.test(userAgent);
+}
+
+// Records that this visitor (hashed IP) has been counted for this item today.
+// Returns true when the view is new and should be counted. Fails open: with no
+// pepper/IP, or if the dedupe table is missing or erroring, the view counts as
+// before, so a deploy that lands ahead of migration 059 doesn't drop views.
+async function isFirstViewToday(event, contentType, contentKey) {
+  const ipHash = hashIp(getClientIp(event));
+  if (!ipHash) return true;
+  try {
+    const result = await mysql.query(
+      `INSERT IGNORE INTO content_view_dedupe (view_date, content_type, content_key, ip_hash)
+       VALUES (CURDATE(), ?, ?, ?)`,
+      [contentType, contentKey, ipHash]
+    );
+    // Occasionally prune old days so the table stays a few days deep.
+    if (Math.random() < 0.01) {
+      await mysql.query(
+        `DELETE FROM content_view_dedupe WHERE view_date < CURDATE() - INTERVAL 2 DAY LIMIT 5000`
+      );
+    }
+    return (result?.affectedRows ?? 1) > 0;
+  } catch (error) {
+    console.warn("content-view dedupe unavailable, counting view:", error.code || error.message);
+    return true;
+  }
+}
+
+exports.isCountableUserAgent = isCountableUserAgent;
 
 exports.ContentViewHandler = async (event) => {
   console.info("received:", event.httpMethod, event.path);
@@ -49,9 +91,15 @@ exports.ContentViewHandler = async (event) => {
           break;
         }
 
-        // Filter out obvious bots
+        // Filter out bots and non-browser clients, then count each visitor
+        // once per item per day. Skipped views still get a 200 so clients
+        // can't tell they were dropped.
         const userAgent = event.headers?.['User-Agent'] || event.headers?.['user-agent'] || '';
-        if (/bot|crawler|spider|scraper/i.test(userAgent)) {
+        if (
+          !isCountableUserAgent(userAgent) ||
+          !(await isFirstViewToday(event, content_type, content_key))
+        ) {
+          await mysql.end();
           response = {
             statusCode: 200,
             headers: responseHeaders,
