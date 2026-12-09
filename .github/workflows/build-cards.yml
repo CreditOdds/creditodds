@@ -141,6 +141,21 @@ jobs:
           wire_changes=$(node -e "const fs=require('fs');try{const r=JSON.parse(fs.readFileSync('response.json','utf8'));const b=JSON.parse(r.body||'{}');console.log(JSON.stringify(b.details?.wire_changes||[]))}catch{console.log('[]')}")
           echo "wire_changes=$wire_changes" >> "$GITHUB_OUTPUT"
 
+      # Must run BEFORE the new-card social step: post-new-card.js waits for each
+      # new /card/<slug> page to return 200, and that page only exists once this
+      # rebuild deploys. It used to run last, so a new-card tweet could link a
+      # 404 for the whole build (same race as build-news.yml on 2026-12-09).
+      - name: Trigger Amplify rebuild
+        env:
+          AMPLIFY_WEBHOOK_URL: ${{ secrets.AMPLIFY_WEBHOOK_URL }}
+        run: |
+          if [ -n "$AMPLIFY_WEBHOOK_URL" ]; then
+            echo "Triggering Amplify rebuild to update sitemap..."
+            curl -s -X POST "$AMPLIFY_WEBHOOK_URL" || echo "Warning: Amplify webhook failed"
+          else
+            echo "Skipping Amplify rebuild (no webhook URL configured)"
+          fi
+
       - name: Post CardWire updates to Twitter
         if: steps.sync.outputs.wire_changes != '[]'
         env:
@@ -173,21 +188,13 @@ jobs:
             fi
           fi
 
+      # Blocks until every new card page returns 200 (scripts/lib/wait-for-live.js,
+      # 45 min default), then queues. On timeout it queues nothing and fails.
       - name: Queue new-card social posts
         if: steps.new-cards.outputs.files != ''
+        timeout-minutes: 55
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           SOCIAL_API_URL: ${{ secrets.SOCIAL_API_URL }}
           SOCIAL_API_KEY: ${{ secrets.SOCIAL_API_KEY }}
         run: node scripts/post-new-card.js --files ${{ steps.new-cards.outputs.files }}
-
-      - name: Trigger Amplify rebuild
-        env:
-          AMPLIFY_WEBHOOK_URL: ${{ secrets.AMPLIFY_WEBHOOK_URL }}
-        run: |
-          if [ -n "$AMPLIFY_WEBHOOK_URL" ]; then
-            echo "Triggering Amplify rebuild to update sitemap..."
-            curl -s -X POST "$AMPLIFY_WEBHOOK_URL" || echo "Warning: Amplify webhook failed"
-          else
-            echo "Skipping Amplify rebuild (no webhook URL configured)"
-          fi

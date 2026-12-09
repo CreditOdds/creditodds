@@ -20,6 +20,7 @@ const fs = require('fs');
 const yaml = require('js-yaml');
 const { appendBankHandles } = require('./lib/bank-handles');
 const { TWEET_TEXT_LIMIT, enforceTweetLimit } = require('./lib/social-text');
+const { waitForLive, reportNotLive } = require('./lib/wait-for-live');
 
 function sleep(ms) {
   return new Promise(resolve => setTimeout(resolve, ms));
@@ -368,6 +369,32 @@ async function main() {
 
   const blocked = [];
 
+  // Hold every post until its card page is live. /card/<slug> is statically
+  // generated (dynamicParams = false), so a new card 404s until the Amplify
+  // rebuild deploys, while a queued post publishes within about a minute.
+  // All-or-nothing: if any page is still missing at the timeout, queue nothing
+  // and fail the step. Read failures are ignored here; the loop reports them.
+  if (!dryRun) {
+    const linkUrls = [];
+    for (const filePath of files) {
+      try {
+        const card = yaml.load(fs.readFileSync(filePath, 'utf8'));
+        if (card && card.slug && card.name && card.social_post !== false && card.accepting_applications !== false) {
+          linkUrls.push(buildUrl(card.slug));
+        }
+      } catch { /* reported in the main loop */ }
+    }
+    const { ok, pending } = await waitForLive(linkUrls);
+    if (!ok) {
+      reportNotLive(pending, {
+        requeueHint: 'Once the page loads, re-run Build and Deploy Cards from the Actions tab (workflow_dispatch) with the card YAML in test_post_file to queue the post.',
+      });
+      process.exitCode = 1;
+      return;
+    }
+    console.log('');
+  }
+
   for (const filePath of files) {
     console.log(`Processing: ${filePath}`);
 
@@ -446,10 +473,10 @@ async function main() {
   }
 
   if (blocked.length > 0) {
-    // Deliberately not a non-zero exit: "Trigger Amplify rebuild" runs after
-    // this step in build-cards.yml with no `if: always()`, so failing here
-    // would skip the site deploy over a copy problem. The ::error:: annotation
-    // surfaces it on the run summary instead.
+    // Deliberately not a non-zero exit: dropping a post over bad copy is an
+    // editorial skip, not a broken pipeline. The ::error:: annotation surfaces
+    // it on the run summary instead. (The Amplify rebuild now runs BEFORE this
+    // step in build-cards.yml, so the old reason, protecting that step, is gone.)
     console.error(
       `\n${blocked.length} card(s) had no post queued because the generated copy `
       + `stated rates the card does not have: ${blocked.join(', ')}`
