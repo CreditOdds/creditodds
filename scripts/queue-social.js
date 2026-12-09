@@ -17,6 +17,7 @@ const fs = require('fs');
 const yaml = require('js-yaml');
 const { appendBankHandles, bankHandleSuffixLength, resolveBanksFromCardNames } = require('./lib/bank-handles');
 const { TWEET_TEXT_LIMIT, sanitizeSocialText, enforceTweetLimit, findFlattenedAttribution } = require('./lib/social-text');
+const { waitForLive, reportNotLive } = require('./lib/wait-for-live');
 
 async function sleep(ms) {
   return new Promise(resolve => setTimeout(resolve, ms));
@@ -321,6 +322,30 @@ async function main() {
   // network, or a malformed file, and has to fail the step so it gets seen.
   const skipped = [];
   let errors = 0;
+
+  // Hold every post until its page is live. A queued post publishes within
+  // about a minute, while a new page only exists after the Amplify rebuild
+  // (12 to 15 minutes, longer when builds queue up). All-or-nothing: if any
+  // page is still missing at the timeout, queue nothing and fail the step.
+  // Read failures are ignored here; the loop below reports them.
+  if (!dryRun) {
+    const linkUrls = [];
+    for (const filePath of files) {
+      try {
+        const item = yaml.load(fs.readFileSync(filePath, 'utf8'));
+        if (item && (item.id || item.slug)) linkUrls.push(buildUrl(type, item));
+      } catch { /* reported in the main loop */ }
+    }
+    const { ok, pending } = await waitForLive(linkUrls);
+    if (!ok) {
+      reportNotLive(pending, {
+        requeueHint: 'Once the page loads, re-run this workflow from the Actions tab (workflow_dispatch) with the YAML path in the file input to queue the post.',
+      });
+      process.exitCode = 1;
+      return;
+    }
+    console.log('');
+  }
 
   for (const filePath of files) {
     console.log(`Processing: ${filePath}`);

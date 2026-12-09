@@ -135,8 +135,14 @@ jobs:
             fi
           fi
 
+      # Blocks until every new news page returns 200 (scripts/lib/wait-for-live.js,
+      # 45 min default), then queues. The Amplify rebuild triggered above takes
+      # 12 to 15 min, and a queued post publishes within a minute, so queueing
+      # straight away tweeted a 404 link on 2026-12-09. On timeout it queues
+      # nothing and fails, which also skips IndexNow for a page that is not up.
       - name: Queue new news for social media
         if: steps.new-files.outputs.files != ''
+        timeout-minutes: 55
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           SOCIAL_API_URL: ${{ secrets.SOCIAL_API_URL }}
