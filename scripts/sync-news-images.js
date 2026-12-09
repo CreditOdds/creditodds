@@ -47,9 +47,9 @@
  *   --only <id>        Process just this one id (handy for previews).
  *   --limit <n>        Stop after generating <n> images this run (backfill in batches).
  *   --quality <q>      Image quality: low | medium | high (default medium).
- *   --model <m>        Image model (default gpt-image-1.5). gpt-image-1 and
- *                      gpt-image-1.5 accept input_fidelity: high; gpt-image-2 is
- *                      always high fidelity; gpt-image-1-mini has none.
+ *   --model <m>        Image model (default gpt-image-2, always high fidelity).
+ *                      gpt-image-1 accepts input_fidelity: high; gpt-image-1-mini
+ *                      has none. gpt-image-1.5 was retired by OpenAI (Dec 2026).
  *   --dry-run          Log what would happen, but don't call OpenAI or S3.
  */
 
@@ -87,17 +87,18 @@ const limit = argVal('--limit') ? parseInt(argVal('--limit'), 10) : Infinity;
 // model is not automatically the right one:
 //
 //   gpt-image-1     $0.25  medium→high tiers, input_fidelity OK  (previous default)
-//   gpt-image-1.5   ~$0.032 at medium/1536x1024, input_fidelity OK
+//   gpt-image-1.5   RETIRED by OpenAI by 2026-12-09 ("model does not exist");
+//                   was ~$0.032 at medium and the default until then
 //   gpt-image-2     ~$0.041 at medium, always high fidelity, REJECTS the param
 //   gpt-image-1-mini $0.019 at medium, no input_fidelity at all
 //
-// gpt-image-1.5 at medium is the cheapest option that still takes explicit
-// high input fidelity: ~87% off the old per-image cost with the card-faithful
-// behaviour unchanged. mini is cheaper still but cannot hold the card art, so
-// it is not a safe default for this pipeline.
+// gpt-image-2 at medium is now the cheapest model that holds the card art: it
+// processes image inputs at high fidelity automatically (so the param is
+// omitted, see NO_INPUT_FIDELITY). mini is cheaper still but cannot hold the
+// card art, so it is not a safe default for this pipeline.
 //
 // Both overridable per run (--model, --quality) for a one-off flagship render.
-const model = argVal('--model') || 'gpt-image-1.5';
+const model = argVal('--model') || 'gpt-image-2';
 const quality = argVal('--quality') || 'medium';
 
 // Models that reject `input_fidelity` outright. gpt-image-2 processes every
