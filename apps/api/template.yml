@@ -975,6 +975,7 @@ Resources:
           DATABASE: !Ref DATABASE
           USERNAME: !Ref USERNAME
           PASSWORD: !Ref PASSWORD
+          IP_HASH_PEPPER: !Ref IpHashPepper
       Events:
         TrackContentView:
           Type: Api
