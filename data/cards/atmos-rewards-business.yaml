@@ -18,9 +18,9 @@ our_take: >
   90,000 points after $6,000 in purchases within the first 90 days, and its
   annual Companion Fare is the main reason to keep it. Every year you spend at
   least $6,000 on the card, you get a $99 Companion Fare, plus taxes and fees
-  from $23. Earning is 3 points per dollar on Alaska and Hawaiian Airlines
-  purchases and 2x on dining, gas, EV charging, transit, and shipping, with 1x
-  on everything else. When you pay with the card, you get a free first checked
+  from $23. Earning is 10 points per dollar on flights booked through Atmos
+  for Business, 3 points per dollar on other Alaska and Hawaiian Airlines
+  purchases and 2x on dining, with 1x on everything else. When you pay with the card, you get a free first checked
   bag and priority boarding on Alaska Airlines flights, along with 20% back on
   Alaska and Hawaiian inflight purchases, $100 off an annual Alaska Lounge+
   Membership, and a $50 voucher for cancellations or delays of 2 hours or
@@ -45,18 +45,6 @@ rewards:
     note: "Alaska and Hawaiian Airlines purchases"
     merchant_gate: [alaska-airlines, hawaiian-airlines]
   - category: dining
-    value: 2
-    unit: points_per_dollar
-  - category: gas
-    value: 2
-    unit: points_per_dollar
-  - category: ev_charging
-    value: 2
-    unit: points_per_dollar
-  - category: transit
-    value: 2
-    unit: points_per_dollar
-  - category: shipping
     value: 2
     unit: points_per_dollar
   - category: everything_else
