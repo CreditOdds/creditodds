@@ -2,6 +2,7 @@ name: "Old Navy"
 slug: "old-navy"
 categories:
   - online_shopping
+  - select_clothing
 website: "https://www.oldnavy.gap.com"
 parent_company: "Gap, Inc."
 intro: |

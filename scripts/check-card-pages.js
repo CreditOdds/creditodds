@@ -541,7 +541,21 @@ function browserBlockedReason(url) {
 // This needs Google Chrome installed. Where it isn't (CI), the launch fails and
 // these cards skip with a reason that says so, which is the same outcome they
 // had before this list existed.
-const REAL_CHROME_HOSTS = new Set(['pnc.com', 'penfed.org']);
+//
+// Added 2026-12-12 (issue #2461): 53.com, etihad.com, kroger.com and ford.com,
+// four cards from the #2435 batch plus both Etihad cards, unverified since they
+// were added. Same machine, same split:
+//   curl, browser UA          -> 53.com HTTP 200 with a 381-char "page you're
+//                                trying to access doesn't appear to exist"
+//                                page (every 53.com URL, so not a dead link);
+//                                etihad.com and kroger.com hang; ford.com 403
+//   bundled Chromium headless -> 53.com same error page; etihad.com and
+//                                kroger.com net::ERR_HTTP2_PROTOCOL_ERROR;
+//                                ford.com Akamai "Access Denied" 403
+//   Chrome (channel 'chrome') headless, "Headless" dropped from the UA
+//                             -> HTTP 200 and the real product page on all
+//                                four (4.6k / 7.0k / 8.5k / 15.2k chars)
+const REAL_CHROME_HOSTS = new Set(['pnc.com', 'penfed.org', '53.com', 'etihad.com', 'kroger.com', 'ford.com']);
 
 function needsRealChrome(url) {
   try {
@@ -1287,6 +1301,23 @@ function pageShowsSignupOffer(pageContent) {
     if (windowRe.test(pageContent.slice(start, end))) return true;
   }
   return false;
+}
+
+// True when a plain fetch returned the offer copy with its dollar amounts left
+// blank: "Earn $ cash back bonus after spending $ on purchases in the first
+// months of account opening". The numbers are filled in client-side, so the
+// sentence is all there except the part that matters. pageShowsSignupOffer()
+// accepts it (spend verb + "account opening"), which skipped the browser
+// re-fetch, and the extractor had nothing to read. Citi Double Cash went
+// unverified that way from 2026-12-07 (issue #2461).
+//
+// Anchored to offer wording ("earn $", "after you spend $") rather than any
+// bare "$", because calculators print "$ $2,200" and "earn $ 396" with spacing
+// that is not a blank. The lookahead allows whitespace before the digit for the
+// same reason: Citi also prints "after $ 500".
+function offerAmountsBlank(pageContent) {
+  if (pageContent == null) return false;
+  return /\b(?:earn|after (?:you )?(?:spend|spending|make|making))\s+\$(?!\s*\d)/i.test(pageContent);
 }
 
 function detectChanges(card, extracted, now = new Date(), suppressions = [], pageContent = null) {
@@ -2162,8 +2193,10 @@ async function main() {
   const writeFetchArtifacts = async (card, { apply_link, pageContent, usedBrowser, browserFirstValid, prevBrowserFirst }) => {
     const { name, bank } = card.data;
 
-    if (!usedBrowser && !pageShowsSignupOffer(pageContent)) {
-      console.log('  No offer language in simple fetch — re-fetching with browser');
+    if (!usedBrowser && (!pageShowsSignupOffer(pageContent) || offerAmountsBlank(pageContent))) {
+      console.log(offerAmountsBlank(pageContent)
+        ? '  Offer amounts blank in simple fetch — re-fetching with browser'
+        : '  No offer language in simple fetch — re-fetching with browser');
       const browserContent = await fetchWithBrowser(apply_link);
       lastHostHit.set(hostOf(apply_link), Date.now());
       if (browserContent) {
@@ -2659,6 +2692,7 @@ module.exports = {
   needsBrowserRetry,
   normalizeBonusType,
   pageShowsSignupOffer,
+  offerAmountsBlank,
   updateSkipState,
   resolveKnownBlock,
   createTimeBudget,
