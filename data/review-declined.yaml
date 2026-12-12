@@ -32,6 +32,10 @@
 
 # Reward categories proposed as NEW that we decided not to add.
 rewards_added:
+  - { slug: wells-fargo-choice-privileges-mastercard, category: cell_phone_providers,
+      why: "same landline/cell phone plan 3x rate the card already models as `phone` (issue #2463)" }
+  - { slug: wells-fargo-choice-privileges-select-mastercard, category: cell_phone_providers,
+      why: "same landline/cell phone plan 5x rate the card already models as `phone` (issue #2463)" }
   - { slug: apple-card, category: electronics_stores,
       why: "the 3% tier is limited to Apple and named partner merchants; the existing merchant-specific online_shopping row models that scope without claiming 3% at electronics stores generally (issue #2122)" }
   - { slug: aaa-daily-advantage-visa-signature, category: travel,
@@ -103,6 +107,8 @@ rewards_added:
 # Every entry below was verified still live on the issuer's page; the
 # detector could not read the earn table (JS-rendered or bot-blocked).
 rewards_removed:
+  - { slug: wells-fargo-choice-privileges-mastercard, category: phone }
+  - { slug: wells-fargo-choice-privileges-select-mastercard, category: phone }
   - { slug: apple-card, category: online_shopping }
   - { slug: british-airways-visa-signature-card, category: hotels }
   - { slug: united-club-business, category: hotels_portal }
@@ -127,7 +133,6 @@ rewards_removed:
   - { slug: southwest-rapid-rewards-performance-business-credit-card, category: hotels }
   - { slug: united-explorer, category: hotels }
   - { slug: aaa-travel-advantage-visa-signature, category: ev_charging }
-  - { slug: atmos-rewards-business, category: ev_charging }
   - { slug: capital-one-quicksilver-secured, category: hotels_car_portal }
   - { slug: capital-one-quicksilver, category: hotels_car_portal }
   - { slug: capital-one-quicksilverone, category: hotels_car_portal }
