@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-17T15:59:25.817Z",
+  "generated_at": "2026-12-12T18:59:54.274Z",
   "count": 1128,
   "stores": [
     {
@@ -205,10 +205,11 @@
       ],
       "categories": [
         "online_shopping",
-        "department_stores"
+        "department_stores",
+        "sporting_goods"
       ],
       "website": "https://www.academy.com",
-      "intro": "Academy Sports + Outdoors is a Texas-rooted chain selling athletic gear, firearms, and outdoor equipment, and its stores tend to code as a department store. That means grocery and dining bonuses do not apply to a sporting-goods run. Online orders at academy.com usually code as online shopping, so a card rewarding online spend or a flat everyday rate is the practical choice.\n"
+      "intro": "Academy Sports + Outdoors is a Texas-rooted chain selling athletic gear, firearms, and outdoor equipment, and its stores tend to code as a department store or sporting goods store. That means grocery and dining bonuses do not apply to a sporting-goods run. Online orders at academy.com usually code as online shopping, so a card rewarding online spend or a flat everyday rate is the practical choice.\n"
     },
     {
       "name": "Accor",
@@ -1374,7 +1375,8 @@
       "slug": "athleta",
       "categories": [
         "department_stores",
-        "online_shopping"
+        "online_shopping",
+        "select_clothing"
       ],
       "website": "https://athleta.gap.com",
       "intro": "Athleta is Gap Inc's women's performance and athleisure brand and one of the company's\nfastest-growing banners, with around 270 U.S. stores plus a strong DTC channel. Most\ngeneral-purpose cards code in-store purchases as department store and athleta.gap.com\norders as online shopping. The Gap Inc Barclays cards earn elevated points across\nAthleta, Old Navy, Gap, and Banana Republic, so loyal shoppers usually consolidate\nspend on that program.\n",
@@ -1544,7 +1546,8 @@
       "slug": "banana-republic",
       "categories": [
         "department_stores",
-        "online_shopping"
+        "online_shopping",
+        "select_clothing"
       ],
       "website": "https://bananarepublic.gap.com",
       "intro": "Banana Republic is the upscale apparel brand within Gap Inc, positioned above Gap and\nOld Navy with workwear, suiting, and elevated basics across roughly 400 stores plus a\ngrowing factory outlet network. The in-house Banana Republic Rewards Mastercard from\nBarclays earns accelerated points across all Gap Inc banners, while general-purpose\ncards typically code purchases as department store in-mall and online shopping for\nbananarepublic.gap.com orders.\n",
@@ -6157,7 +6160,8 @@
       "slug": "gap",
       "categories": [
         "online_shopping",
-        "department_stores"
+        "department_stores",
+        "select_clothing"
       ],
       "website": "https://www.gap.com",
       "intro": "Gap is a U.S. apparel retailer with about 500 domestic stores plus a sister\nbrand portfolio (Old Navy, Banana Republic, Athleta) under Gap Inc. In-store\ncharges code as department stores or apparel; gap.com codes as online shopping.\nThe Gap Good Rewards co-branded Mastercard offers tiered cashback at Gap-family\nbrands. For non-cardholders, an online-shopping-bonus card or U.S. Bank Shopper\nCash Rewards (if Gap is selected) is the strongest pairing.\n"
@@ -10588,7 +10592,8 @@
       "name": "Old Navy",
       "slug": "old-navy",
       "categories": [
-        "online_shopping"
+        "online_shopping",
+        "select_clothing"
       ],
       "website": "https://www.oldnavy.gap.com",
       "parent_company": "Gap, Inc.",

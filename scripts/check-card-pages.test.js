@@ -21,6 +21,7 @@ const {
   needsBrowserRetry,
   normalizeBonusType,
   pageShowsSignupOffer,
+  offerAmountsBlank,
   updateSkipState,
   resolveKnownBlock,
   createTimeBudget,
@@ -427,6 +428,21 @@ test('pageShowsSignupOffer: spend language must anchor to a new-account window',
   assert.equal(pageShowsSignupOffer('Earn 3X Miles. Welcome Offer Key Details Loading'), false); // header only
   assert.equal(pageShowsSignupOffer('0% intro APR for the first 15 months on purchases'), false); // window without spend
   assert.equal(pageShowsSignupOffer(null), true); // unknown → present (back-compat)
+});
+
+test('offerAmountsBlank: offer copy with unrendered dollar amounts (#2461 Citi Double Cash)', () => {
+  const citiBlank = 'Citi Double Cash ® Card Great for cash back on purchases Earn $ cash back bonus after spending $ on purchases in the first months of account opening';
+  assert.equal(offerAmountsBlank(citiBlank), true);
+  // The page still passes the offer-language check, which is why the blank needs its own test
+  assert.equal(pageShowsSignupOffer(citiBlank), true);
+  assert.equal(offerAmountsBlank('after you spend $ in purchases within the first 3 months'), true);
+  // Rendered amounts, including Citi's "$ 500" spacing
+  assert.equal(offerAmountsBlank('Earn $200 cash back bonus after $750 in purchases in the first 3 months'), false);
+  assert.equal(offerAmountsBlank('bonus miles after spending $ 500 in purchases in the first 3 months'), false);
+  assert.equal(offerAmountsBlank('Earn $ 200 cash back'), false);
+  // Calculator widgets: a bare "$" that is not offer copy (Capital One pages)
+  assert.equal(offerAmountsBlank('1.5% cash back on all purchases $ $2,200 You could earn $ 396 in cash back per year.'), false);
+  assert.equal(offerAmountsBlank(null), false);
 });
 
 test('pageShowsSignupOffer: BENEFIT spend thresholds do not count (#1613 Marriott)', () => {
@@ -1219,6 +1235,15 @@ console.log('\nneedsRealChrome:');
 test('PNC and PenFed pages are routed to real Chrome, with or without www', () => {
   assert.equal(needsRealChrome('https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-cash-rewards-visa-credit-card.html'), true);
   assert.equal(needsRealChrome('https://penfed.org/credit-cards/pathfinder-rewards-visa'), true);
+});
+
+test('Fifth Third, Etihad, Kroger and Ford pages are routed to real Chrome (#2461)', () => {
+  assert.equal(needsRealChrome('https://www.53.com/content/fifth-third/en/personal-banking/bank/credit-cards/truly-simple.html'), true);
+  assert.equal(needsRealChrome('https://www.etihad.com/en-us/etihadguest/our-partners/financial/uscard'), true);
+  assert.equal(needsRealChrome('https://www.kroger.com/pr/rewards-mastercard'), true);
+  assert.equal(needsRealChrome('https://www.ford.com/ford-rewards/visa'), true);
+  // Subdomains are not covered: the set matches the exact host minus www.
+  assert.equal(needsRealChrome('https://www.fromtheroad.ford.com/us/en/articles/x.html'), false);
 });
 
 test('other hosts, lookalike hosts and junk stay on the bundled browser', () => {

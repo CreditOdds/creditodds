@@ -32,12 +32,15 @@ rewards:
     note: "Kroger pickup and delivery orders on Kroger.com and the sites and apps of Kroger Family of Companies banners; includes base and Boost points"
     merchant_specific: true
     merchant_gate: [kroger]
+  # Fuel centers only. No merchant_gate: the kroger store page is a grocery
+  # page with no gas category, so a gate there could never match (the store
+  # audit rejects it), and tagging the store as gas would let every generic gas
+  # card crowd out the grocery picks. merchant_specific keeps it off gas pages.
   - category: "gas"
     value: 4
     unit: "points_per_dollar"
     note: "Kroger Family of Companies fuel centers"
     merchant_specific: true
-    merchant_gate: [kroger]
   - category: "groceries"
     value: 3
     unit: "points_per_dollar"
