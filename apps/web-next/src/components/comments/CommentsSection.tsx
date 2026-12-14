@@ -11,6 +11,7 @@ import {
   deleteComment,
   getComments,
   postComment,
+  type CommentContentType,
   type PublicComment,
 } from '@/lib/api';
 
@@ -19,8 +20,14 @@ const BODY_MAX = 2000;
 // stay readable on a phone.
 const MAX_INDENT_DEPTH = 4;
 
+// Where each content type lives, for the sign-in redirect back to the thread.
+const CONTENT_PATHS: Record<CommentContentType, string> = {
+  article: '/articles',
+  news: '/news',
+};
+
 type Props = {
-  contentType: 'article';
+  contentType: CommentContentType;
   contentKey: string;
 };
 
@@ -155,7 +162,7 @@ export default function CommentsSection({ contentType, contentKey }: Props) {
     [getToken]
   );
 
-  const loginHref = `/login?redirect=${encodeURIComponent(`/${contentType === 'article' ? 'articles' : contentType}/${contentKey}#comments`)}`;
+  const loginHref = `/login?redirect=${encodeURIComponent(`${CONTENT_PATHS[contentType]}/${contentKey}#comments`)}`;
   const canPost = Boolean(user && user.emailVerified);
 
   return (

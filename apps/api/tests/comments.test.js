@@ -83,6 +83,13 @@ describe("GET /comments", () => {
     expect(mysql.query.mock.calls[1][0]).toMatch(/status <> 'pending'/);
   });
 
+  test("serves news threads too", async () => {
+    mysql.query.mockResolvedValueOnce({}).mockResolvedValueOnce([]);
+    const res = await CommentsHandler(evt({ method: "GET", resource: "/comments", query: { content_type: "news", content_key: "ebay-world-elite-mastercard-launch" } }));
+    expect(res.statusCode).toBe(200);
+    expect(mysql.query.mock.calls[1][1].slice(0, 2)).toEqual(["news", "ebay-world-elite-mastercard-launch"]);
+  });
+
   test("rejects unknown content types", async () => {
     const res = await CommentsHandler(evt({ method: "GET", resource: "/comments", query: { content_type: "card", content_key: "x" } }));
     expect(res.statusCode).toBe(400);
