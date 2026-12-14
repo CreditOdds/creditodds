@@ -11,6 +11,10 @@ const {
 } = require("../lib/record-risk");
 
 // Fallback admin user IDs (Firebase UIDs) - used if custom claims not set
+// archived_reason stamped on a referral the admin rejected. The profile page
+// keys off the `rejected:` prefix, so keep the prefix if this ever changes.
+const REFERRAL_REJECTED_REASON = 'rejected: admin';
+
 const FALLBACK_ADMIN_IDS = ['zXOyHmGl7HStyAqEdLsgXLA5inS2'];
 
 // Structured codes for the issuer-cited reason on a denial. Kept in sync with
@@ -96,7 +100,9 @@ exports.AdminStatsHandler = async (event) => {
       mysql.query("SELECT COUNT(*) as count FROM records"),
       mysql.query("SELECT COUNT(*) as count FROM referrals"),
       mysql.query("SELECT COUNT(DISTINCT submitter_id) as count FROM records"),
-      mysql.query("SELECT COUNT(*) as count FROM referrals WHERE admin_approved = 0"),
+      // Pending = still awaiting a decision. Archived rows (rejected, or
+      // archived some other way) are decided, so they leave the queue.
+      mysql.query("SELECT COUNT(*) as count FROM referrals WHERE admin_approved = 0 AND archived_at IS NULL"),
       mysql.query("SELECT COUNT(*) as count FROM records WHERE admin_review = 0 AND active = 1"),
       mysql.query("SELECT COUNT(*) as count FROM records WHERE DATE(submit_datetime) = CURDATE()"),
       mysql.query("SELECT COUNT(*) as count FROM records WHERE submit_datetime >= DATE_SUB(CURDATE(), INTERVAL 7 DAY)"),
@@ -294,9 +300,11 @@ exports.AdminRecordsHandler = async (event) => {
           inquiries_3: yup.number().integer().min(0).max(50).nullable(),
           inquiries_12: yup.number().integer().min(0).max(50).nullable(),
           inquiries_24: yup.number().integer().min(0).max(50).nullable(),
-          // 1 = published, 0 = held out of public stats. Lets the admin
-          // release a record the silent risk check held, or hold one by hand.
-          admin_review: yup.number().integer().oneOf([0, 1]),
+          // 1 = published, 0 = held out of public stats (awaiting a
+          // decision), 2 = rejected: kept out of public stats for good, but
+          // still stored, still on the submitter's own profile (silent, like
+          // a hold) and still counted against the account by record-risk.
+          admin_review: yup.number().integer().oneOf([0, 1, 2]),
         });
 
         const validated = await updateSchema.validate(updateData, { stripUnknown: true });
@@ -328,7 +336,7 @@ exports.AdminRecordsHandler = async (event) => {
         }
 
         await mysql.query("UPDATE records SET ? WHERE record_id = ?", [setFields, record_id]);
-        await logAuditAction(userId, 'UPDATE', 'record', record_id, {
+        await logAuditAction(userId, setFields.admin_review === 2 ? 'REJECT' : 'UPDATE', 'record', record_id, {
           before: currentRecord[0],
           after: setFields,
         });
@@ -508,7 +516,7 @@ exports.AdminReferralsHandler = async (event) => {
         const offset = parseInt(event.queryStringParameters?.offset) || 0;
         const pendingOnly = event.queryStringParameters?.pending === 'true';
 
-        let whereClause = pendingOnly ? "WHERE r.admin_approved = 0" : "";
+        let whereClause = pendingOnly ? "WHERE r.admin_approved = 0 AND r.archived_at IS NULL" : "";
 
         const results = await mysql.query(`
           SELECT
@@ -542,12 +550,12 @@ exports.AdminReferralsHandler = async (event) => {
             GROUP BY referral_id
           ) stats ON r.referral_id = stats.referral_id
           ${whereClause}
-          ORDER BY r.admin_approved ASC, r.submit_datetime DESC
+          ORDER BY (r.admin_approved = 0 AND r.archived_at IS NULL) DESC, r.submit_datetime DESC
           LIMIT ? OFFSET ?
         `, [limit, offset]);
 
         const countQuery = pendingOnly
-          ? "SELECT COUNT(*) as total FROM referrals WHERE admin_approved = 0"
+          ? "SELECT COUNT(*) as total FROM referrals WHERE admin_approved = 0 AND archived_at IS NULL"
           : "SELECT COUNT(*) as total FROM referrals";
         const countResult = await mysql.query(countQuery);
 
@@ -590,7 +598,7 @@ exports.AdminReferralsHandler = async (event) => {
     case "PUT":
       try {
         const body = JSON.parse(event.body);
-        const { referral_id, approved, referral_link, archived } = body;
+        const { referral_id, approved, referral_link, archived, rejected } = body;
 
         if (!referral_id) {
           return {
@@ -620,6 +628,30 @@ exports.AdminReferralsHandler = async (event) => {
             statusCode: 404,
             headers: responseHeaders,
             body: JSON.stringify({ error: "Referral not found" }),
+          };
+        }
+
+        // Reject: the decided "no" for a referral, instead of deleting it.
+        // Unapproved + archived with a `rejected:` reason, so it never serves
+        // on a card page, leaves the pending queue, and keeps its row (and
+        // click history) for the audit trail. The submitter is not told; the
+        // link just drops out of their active list. Restore (archived: false)
+        // is the undo: it clears the reason and puts the link back to pending.
+        if (rejected === true) {
+          await mysql.query(
+            `UPDATE referrals
+             SET admin_approved = 0,
+                 archived_at = ?,
+                 archived_reason = ?
+             WHERE referral_id = ?`,
+            [new Date(), REFERRAL_REJECTED_REASON, referral_id]
+          );
+          await logAuditAction(userId, 'REJECT', 'referral', referral_id, referral[0]);
+          await mysql.end();
+          return {
+            statusCode: 200,
+            headers: responseHeaders,
+            body: JSON.stringify({ message: "Referral rejected", referral_id }),
           };
         }
 

@@ -14,6 +14,11 @@
 //
 // The decision is per account and sticky: once a submitter has a held record,
 // their next ones are held too, until an admin releases or deletes them.
+//
+// admin_review values: 1 = published, 0 = held (awaiting a decision),
+// 2 = rejected by an admin (never published). A rejected record keeps the
+// account sticky exactly like a held one: rejecting must never make the
+// submitter's next record easier to publish than holding did.
 
 const HOLD_THRESHOLD = 3;
 
@@ -51,7 +56,7 @@ const RETRO_HOLD_MS = 72 * 60 * 60 * 1000;
 const STICKY_HOLD_MS = 90 * 24 * 60 * 60 * 1000;
 
 const SIGNALS = {
-  prior_hold: { weight: 3, label: "Submitter already has held records" },
+  prior_hold: { weight: 3, label: "Submitter already has held or rejected records" },
   score_floor: { weight: 3, label: "Credit score at the 300 floor" },
   low_score_approval: { weight: 2, label: "Approval far below this card's typical score" },
   score_swing: { weight: 2, label: "Scores swing 150+ points within 6 months" },
@@ -84,7 +89,7 @@ function isSecuredCard(cardName) {
  * @param {object} ctx
  *   - firstSeenAt: earliest activity by this submitter (record, referral or
  *     wallet card), or null if none before the candidate
- *   - recentHeldCount: the submitter's held records from the sticky window,
+ *   - recentHeldCount: the submitter's held or rejected records from the sticky window,
  *     excluding the candidate
  *   - cardStats: { approved_median_credit_score, approved_count } for the
  *     candidate's card, or null
@@ -209,7 +214,7 @@ async function loadSubmitterContexts(db, submitterIds) {
 function countRecentHeld(records, excludeRecordId, now = Date.now()) {
   return records.filter((r) =>
     r.record_id !== excludeRecordId &&
-    Number(r.admin_review) === 0 &&
+    Number(r.admin_review) !== 1 &&
     now - (toMs(r.submit_datetime) ?? 0) <= STICKY_HOLD_MS
   ).length;
 }
@@ -291,6 +296,7 @@ function summarizeSubmitter(ctx, cardStatsById = new Map()) {
     first_seen_at: ctx.firstSeenAt,
     record_count: ctx.records.length,
     held_count: ctx.records.filter((r) => Number(r.admin_review) === 0).length,
+    rejected_count: ctx.records.filter((r) => Number(r.admin_review) === 2).length,
     flags: [...flagCodes].map((code) => ({ code, ...SIGNALS[code] })),
   };
 }

@@ -1715,7 +1715,8 @@ export interface AdminRecord {
   inquiries_3?: number | null;
   inquiries_12?: number | null;
   inquiries_24?: number | null;
-  // 1 = published, 0 = held out of public stats (see apps/api/src/lib/record-risk.js).
+  // 1 = published, 0 = held out of public stats, 2 = rejected by an admin
+  // (see apps/api/src/lib/record-risk.js).
   admin_review?: number;
   risk_flags?: RiskFlag[];
 }
@@ -1733,6 +1734,7 @@ export interface SubmitterRisk {
   first_seen_at: string | null;
   record_count: number;
   held_count: number;
+  rejected_count?: number;
   flags: RiskFlag[];
 }
 
@@ -1914,6 +1916,33 @@ export async function restoreAdminReferral(
     throw new Error(`Failed to restore referral: ${errorText}`);
   }
   return res.json();
+}
+
+// Reject = unapprove + archive with a `rejected:` reason. The row (and its
+// click history) stays; Restore is the undo.
+export async function rejectAdminReferral(
+  referralId: number,
+  token: string
+): Promise<{ message: string }> {
+  const res = await fetch(`${API_BASE}/admin/referrals`, {
+    method: 'PUT',
+    headers: {
+      'Content-Type': 'application/json',
+      Authorization: `Bearer ${token}`,
+    },
+    body: JSON.stringify({ referral_id: referralId, rejected: true }),
+  });
+  if (!res.ok) {
+    const errorText = await res.text().catch(() => 'Unknown error');
+    throw new Error(`Failed to reject referral: ${errorText}`);
+  }
+  const data = await res.json();
+  // An API deployed before reject existed answers 200 without doing
+  // anything, so confirm the server actually rejected it.
+  if (data?.message !== 'Referral rejected') {
+    throw new Error('Reject is not live on the API yet (backend not deployed).');
+  }
+  return data;
 }
 
 export async function deleteAdminReferral(
