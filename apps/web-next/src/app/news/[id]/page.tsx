@@ -16,6 +16,7 @@ import CardImage from "@/components/ui/CardImage";
 import { V2Footer } from "@/components/landing-v2/Chrome";
 import { FollowXCallout } from "@/components/landing-v2/FollowXCallout";
 import ViewTracker from "@/components/ViewTracker";
+import CommentsSection from "@/components/comments/CommentsSection";
 import { truncateTitle } from "@/lib/seo";
 import "../../landing.css";
 
@@ -260,6 +261,8 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
               Source: <span>{item.source}</span>
             </div>
           )}
+
+          <CommentsSection contentType="news" contentKey={item.id} />
 
           <div className="article-follow">
             <FollowXCallout sub="Don't miss an update" />

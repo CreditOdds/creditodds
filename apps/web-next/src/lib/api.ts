@@ -2057,6 +2057,7 @@ export async function getAdminAuditLog(
 // viewers, or right after a write) to bust it.
 
 export type CommentStatus = 'visible' | 'removed' | 'deleted' | 'pending';
+export type CommentContentType = 'article' | 'news';
 
 export interface CommentAuthor {
   handle: string;
@@ -2086,7 +2087,7 @@ async function commentError(res: Response, fallback: string): Promise<CommentApi
 }
 
 export async function getComments(
-  contentType: 'article',
+  contentType: CommentContentType,
   contentKey: string,
   fresh = false
 ): Promise<PublicComment[]> {
@@ -2099,7 +2100,7 @@ export async function getComments(
 }
 
 export async function postComment(
-  input: { content_type: 'article'; content_key: string; body: string; parent_id?: number | null },
+  input: { content_type: CommentContentType; content_key: string; body: string; parent_id?: number | null },
   token: string
 ): Promise<{ comment: PublicComment; held_for_review: boolean }> {
   const res = await fetch(`${API_BASE}/comments`, {
