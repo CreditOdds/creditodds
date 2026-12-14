@@ -89,6 +89,27 @@ describe("UserRecordsHandler POST", () => {
     expect(mysql.query.mock.calls.some(([sql]) => /UPDATE records SET admin_review = 0/.test(sql))).toBe(true);
   });
 
+  test("a recently rejected record keeps the account's next record held", async () => {
+    const inserted = [];
+    routeQueries({ walletFirstSeen: YEAR_AGO, inserted });
+    const base = mysql.query.getMockImplementation();
+    mysql.query.mockImplementation(async (sql, params) => {
+      if (/FROM records r JOIN cards c/.test(sql)) {
+        return [{
+          record_id: 7, submitter_id: SUB, card_id: 3, credit_score: 700, result: 1,
+          listed_income: 50000, starting_credit_limit: 2000, length_credit: 4,
+          date_applied: new Date(Date.now() - 20 * 24 * 60 * 60 * 1000),
+          submit_datetime: new Date(Date.now() - 10 * 24 * 60 * 60 * 1000),
+          admin_review: 2, card_name: "Discover it Cash Back", bank: "Discover",
+        }];
+      }
+      return base(sql, params);
+    });
+    const res = await UserRecordsHandler(event("POST", recordBody()));
+    expect(res.statusCode).toBe(200);
+    expect(inserted[0].admin_review).toBe(0);
+  });
+
   test("a scoring failure fails open and publishes", async () => {
     const inserted = [];
     routeQueries({ walletFirstSeen: YEAR_AGO, inserted });
@@ -126,5 +147,63 @@ describe("UserReferralsHandler POST eligibility", () => {
     });
     const res = await UserReferralsHandler(event("POST", body));
     expect(res.statusCode).toBe(200);
+  });
+});
+
+describe("UserRecordsHandler PATCH keeps the admin's verdict", () => {
+  function patchEvent(body) {
+    return { ...event("PATCH", body), queryStringParameters: { record_id: "41" } };
+  }
+
+  function routePatch(storedReview, updates) {
+    routeQueries({ walletFirstSeen: YEAR_AGO, inserted: [] });
+    const base = mysql.query.getMockImplementation();
+    mysql.query.mockImplementation(async (sql, params) => {
+      if (/SELECT card_id, admin_review FROM records/.test(sql)) return [{ card_id: 2, admin_review: storedReview }];
+      if (/UPDATE records SET \? WHERE record_id/.test(sql)) {
+        updates.push(params[0]);
+        return { affectedRows: 1 };
+      }
+      return base(sql, params);
+    });
+  }
+
+  test.each([
+    ["rejected", 2],
+    ["held", 0],
+  ])("editing a %s record does not republish it", async (_label, stored) => {
+    const updates = [];
+    routePatch(stored, updates);
+    const res = await UserRecordsHandler(patchEvent(recordBody()));
+    expect(res.statusCode).toBe(200);
+    expect(updates[0].admin_review).toBe(stored);
+  });
+
+  test("editing a published record with ordinary values keeps it published", async () => {
+    const updates = [];
+    routePatch(1, updates);
+    const res = await UserRecordsHandler(patchEvent(recordBody()));
+    expect(res.statusCode).toBe(200);
+    expect(updates[0].admin_review).toBe(1);
+  });
+});
+
+describe("UserReferralsHandler GET hides an admin rejection", () => {
+  test("a rejected link comes back with no archived_reason", async () => {
+    mysql.query.mockImplementation(async (sql) => {
+      if (/FROM referrals r\s+JOIN cards c/.test(sql)) {
+        return [
+          { referral_id: 1, card_id: 2, archived_at: "2026-12-13", archived_reason: "rejected: admin" },
+          { referral_id: 2, card_id: 3, archived_at: "2026-12-01", archived_reason: "auto: expired" },
+        ];
+      }
+      if (/FROM referral_stats/.test(sql)) return [];
+      throw new Error(`unexpected query: ${sql}`);
+    });
+    const res = await UserReferralsHandler({ ...event("GET"), body: null });
+    expect(res.statusCode).toBe(200);
+    const [submitted] = JSON.parse(res.body);
+    expect(submitted[0].archived_reason).toBeNull();
+    expect(submitted[1].archived_reason).toBe("auto: expired");
   });
 });

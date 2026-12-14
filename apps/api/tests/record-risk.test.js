@@ -152,6 +152,7 @@ describe("read-time helpers for the admin console", () => {
     const summary = summarizeSubmitter(ctx, new Map([[3, discoverStats]]));
     expect(summary.record_count).toBe(3);
     expect(summary.held_count).toBe(2);
+    expect(summary.rejected_count).toBe(0);
     expect(summary.flags.map((f) => f.code)).toEqual(
       expect.arrayContaining(["score_floor", "low_score_approval", "score_swing", "cloned_profile", "new_submitter"])
     );

@@ -122,7 +122,7 @@ User-submitted credit card application results.
 | `inquiries_24` | INT | Hard inquiries in last 24 months |
 | `submitter_ip_address` | VARCHAR | IP address |
 | `submit_datetime` | TIMESTAMP | Submission timestamp |
-| `admin_review` | BOOLEAN | Approved for public display |
+| `admin_review` | TINYINT | Public-display state: 1 = published, 0 = held for admin review, 2 = rejected by an admin (never published, still stored) |
 | `active` | BOOLEAN | Soft-delete flag |
 
 #### `referrals`

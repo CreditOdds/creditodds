@@ -260,8 +260,8 @@ exports.UserRecordsHandler = async (event) => {
           value.starting_credit_limit = null;
         }
 
-        // Owner-scoped. A held record stays held through edits (otherwise an
-        // edit would be a way out of review); a published one is re-checked
+        // Owner-scoped. A held or rejected record stays that way through
+        // edits (otherwise an edit would be a way out of review); a published one is re-checked
         // with the edited values, the same silent way as a new submission.
         const existing = await mysql.query(
           `SELECT card_id, admin_review FROM records
@@ -277,7 +277,10 @@ exports.UserRecordsHandler = async (event) => {
           };
           break;
         }
-        let adminReview = Number(existing[0].admin_review) === 0 ? 0 : 1;
+        // Held (0) and admin-rejected (2) both survive the edit unchanged;
+        // only a published record (1) is re-scored.
+        const storedReview = Number(existing[0].admin_review);
+        let adminReview = storedReview === 0 || storedReview === 2 ? storedReview : 1;
         if (adminReview === 1) {
           const risk = await assessSubmission(
             mysql,

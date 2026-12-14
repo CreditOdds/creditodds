@@ -21,6 +21,7 @@ import {
   deleteAdminRecord,
   deleteAdminReferral,
   restoreAdminReferral,
+  rejectAdminReferral,
   updateReferralApproval,
   createAdminRecord,
   updateAdminRecord,
@@ -61,7 +62,8 @@ import {
   CursorArrowRaysIcon,
   ClipboardDocumentCheckIcon,
   BuildingStorefrontIcon,
-  ArrowUturnLeftIcon
+  ArrowUturnLeftIcon,
+  NoSymbolIcon
 } from "@heroicons/react/24/outline";
 
 // Master admin user ID (Firebase UID)
@@ -217,30 +219,43 @@ export default function AdminPage() {
     }
   };
 
-  // Release a held record into public stats, or hold a published one.
-  const handleToggleHold = async (record: AdminRecord) => {
-    const nextReview = record.admin_review === 0 ? 1 : 0;
+  // Move a record between published (1), held (0) and rejected (2).
+  // Release, hold, reject and undo-reject all go through here.
+  const handleSetReview = async (record: AdminRecord, nextReview: 0 | 1 | 2) => {
     setProcessingId(record.record_id);
     try {
       const token = await getToken();
       if (!token) return;
       await updateAdminRecord({ record_id: record.record_id, admin_review: nextReview }, token);
+      // The held filter lists admin_review = 0 only.
+      const leavesHeldView = heldOnly && nextReview !== 0;
       setRecords(prev =>
-        heldOnly && nextReview === 1
+        leavesHeldView
           ? prev.filter(r => r.record_id !== record.record_id)
           : prev.map(r => (r.record_id === record.record_id ? { ...r, admin_review: nextReview } : r))
       );
-      if (heldOnly && nextReview === 1) setRecordsTotal(prev => prev - 1);
-      if (stats && typeof stats.held_records === 'number') {
-        setStats({ ...stats, held_records: stats.held_records + (nextReview === 0 ? 1 : -1) });
+      if (leavesHeldView) setRecordsTotal(prev => prev - 1);
+      const heldDelta = (nextReview === 0 ? 1 : 0) - (record.admin_review === 0 ? 1 : 0);
+      if (heldDelta !== 0) {
+        setStats(prev =>
+          prev && typeof prev.held_records === 'number'
+            ? { ...prev, held_records: prev.held_records + heldDelta }
+            : prev
+        );
       }
     } catch (err) {
-      console.error("Error updating hold:", err);
+      console.error("Error updating record review:", err);
       setError(err instanceof Error ? err.message : "Failed to update record");
     } finally {
       setProcessingId(null);
     }
   };
+
+  const handleToggleHold = (record: AdminRecord) =>
+    handleSetReview(record, record.admin_review === 0 ? 1 : 0);
+  const handleRejectRecord = (record: AdminRecord) => handleSetReview(record, 2);
+  // Undo puts a rejected record back in the held queue, awaiting a decision.
+  const handleUnrejectRecord = (record: AdminRecord) => handleSetReview(record, 0);
 
   const handleApproveReferral = async (referralId: number, approve: boolean) => {
     setProcessingId(referralId);
@@ -293,7 +308,12 @@ export default function AdminPage() {
       const token = await getToken();
       if (!token) return;
 
+      const referral = referrals.find(r => r.referral_id === referralId);
       await restoreAdminReferral(referralId, token);
+      // An unapproved link comes back as pending.
+      if (referral && !referral.admin_approved) {
+        setStats(prev => (prev ? { ...prev, pending_referrals: prev.pending_referrals + 1 } : prev));
+      }
       setReferrals(prev =>
         prev.map(r =>
           r.referral_id === referralId
@@ -315,6 +335,31 @@ export default function AdminPage() {
     }
   };
 
+  const handleRejectReferral = async (referralId: number) => {
+    setProcessingId(referralId);
+    try {
+      const token = await getToken();
+      if (!token) return;
+
+      const referral = referrals.find(r => r.referral_id === referralId);
+      await rejectAdminReferral(referralId, token);
+      setReferrals(prev =>
+        prev.map(r =>
+          r.referral_id === referralId
+            ? { ...r, admin_approved: 0, archived_at: new Date().toISOString(), archived_reason: 'rejected: admin' }
+            : r
+        )
+      );
+      if (referral && isPendingReferral(referral)) {
+        setStats(prev => (prev ? { ...prev, pending_referrals: prev.pending_referrals - 1 } : prev));
+      }
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Failed to reject referral");
+    } finally {
+      setProcessingId(null);
+    }
+  };
+
   const handleDeleteReferral = async (referralId: number) => {
     if (!confirm("Are you sure you want to delete this referral?")) return;
 
@@ -329,7 +374,7 @@ export default function AdminPage() {
       setReferralsTotal(prev => prev - 1);
       if (stats) {
         const newStats = { ...stats, total_referrals: stats.total_referrals - 1 };
-        if (referral && !referral.admin_approved) {
+        if (referral && isPendingReferral(referral)) {
           newStats.pending_referrals = stats.pending_referrals - 1;
         }
         setStats(newStats);
@@ -344,6 +389,8 @@ export default function AdminPage() {
   const handleUserLookup = (userId: string) => {
     setUserLookupId(userId);
     setActiveTab('user');
+    // Submitter links sit far down long lists; start the lookup at the top.
+    window.scrollTo({ top: 0 });
   };
 
   if (authState.isLoading || loading) {
@@ -490,6 +537,9 @@ export default function AdminPage() {
                 records={records}
                 processingId={processingId}
                 onDelete={handleDeleteRecord}
+                onReject={handleRejectRecord}
+                onUnreject={handleUnrejectRecord}
+                onUserClick={handleUserLookup}
                 onToggleHold={handleToggleHold}
               />
             </section>
@@ -502,7 +552,9 @@ export default function AdminPage() {
               onApprove={handleApproveReferral}
               onRestore={handleRestoreReferral}
               onDelete={handleDeleteReferral}
+              onReject={handleRejectReferral}
               onEdit={handleEditReferral}
+              onUserClick={handleUserLookup}
             />
           )}
           {activeTab === 'activity' && (
@@ -548,7 +600,7 @@ export default function AdminPage() {
             <UserLookupTab getToken={getToken} initialUserId={userLookupId} />
           )}
           {activeTab === 'carddata' && (
-            <CardDataTab getToken={getToken} />
+            <CardDataTab getToken={getToken} onUserClick={handleUserLookup} />
           )}
         </div>
       </main>
@@ -1372,7 +1424,7 @@ function monthOnly(value: string | null | undefined): string {
 // every field as its own column needs ~13 of them, which forces sideways
 // scrolling and makes the tab unreadable, so the remaining fields go into
 // labelled lines underneath: rows get taller, never wider.
-const DP_COLUMNS = 'minmax(220px, 1.6fr) 70px 110px 90px minmax(180px, 1.4fr) 90px 36px';
+const DP_COLUMNS = 'minmax(220px, 1.6fr) 70px 110px 90px minmax(180px, 1.4fr) 90px 104px';
 
 // One labelled value on the detail lines. Kept flush and low-contrast so the
 // primary columns above still carry the row.
@@ -1416,13 +1468,17 @@ function RiskFlagPills({ flags }: { flags: RiskFlag[] }) {
 
 function SubmitterRiskSummary({ risk }: { risk: SubmitterRisk }) {
   const firstSeen = risk.first_seen_at ? new Date(risk.first_seen_at).toLocaleDateString() : null;
+  const unpublished = [
+    risk.held_count > 0 ? `${risk.held_count} held` : null,
+    (risk.rejected_count ?? 0) > 0 ? `${risk.rejected_count} rejected` : null,
+  ].filter(Boolean);
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 4, marginTop: 4 }}>
       <span className="av-mono" style={{ color: 'var(--ink-2)', fontSize: 11 }}>
         {firstSeen ? `first seen ${firstSeen}` : 'no prior activity'}
         {' · '}
         {risk.record_count} record{risk.record_count === 1 ? '' : 's'}
-        {risk.held_count > 0 ? ` (${risk.held_count} held)` : ''}
+        {unpublished.length > 0 ? ` (${unpublished.join(', ')})` : ''}
       </span>
       {risk.flags.length > 0 && (
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4 }}>
@@ -1433,16 +1489,73 @@ function SubmitterRiskSummary({ risk }: { risk: SubmitterRisk }) {
   );
 }
 
+// admin_review: 1 = published, 0 = held, 2 = rejected.
+const REVIEW_HELD = 0;
+const REVIEW_REJECTED = 2;
+
+function isRejectedReferral(r: Pick<AdminReferral, 'archived_reason'>): boolean {
+  return typeof r.archived_reason === 'string' && r.archived_reason.startsWith('rejected:');
+}
+
+// Awaiting a decision: not approved, not archived (rejected or otherwise).
+function isPendingReferral(r: Pick<AdminReferral, 'admin_approved' | 'archived_at'>): boolean {
+  return !r.admin_approved && !r.archived_at;
+}
+
+// Only the non-published states carry information; published shows nothing.
+function ReviewPill({ review }: { review?: number }) {
+  if (review === REVIEW_HELD) {
+    return <span className="av-pill av-pill-pen" title="Stored, but kept out of public stats until released">Held</span>;
+  }
+  if (review === REVIEW_REJECTED) {
+    return <span className="av-pill av-pill-den" title="Rejected: kept, never shown in public stats. The submitter is not told.">Rejected</span>;
+  }
+  return null;
+}
+
+// Submitter id that opens the User Lookup tab. Null ids render as plain text.
+function SubmitterLink({
+  submitterId,
+  onUserClick,
+  fallback = 'Unknown',
+  style,
+}: {
+  submitterId: string | null | undefined;
+  onUserClick: (userId: string) => void;
+  fallback?: string;
+  style?: React.CSSProperties;
+}) {
+  const base: React.CSSProperties = { overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', display: 'block', maxWidth: '100%', ...style };
+  if (!submitterId) return <span className="av-mono" style={base}>{fallback}</span>;
+  return (
+    <button
+      type="button"
+      onClick={() => onUserClick(submitterId)}
+      className="av-link av-mono"
+      style={{ ...base, textAlign: 'left', padding: 0, background: 'none', border: 0, cursor: 'pointer' }}
+      title="Open in User Lookup"
+    >
+      {submitterId}
+    </button>
+  );
+}
+
 function RecordsTab({
   records,
   processingId,
   onDelete,
-  onToggleHold
+  onToggleHold,
+  onReject,
+  onUnreject,
+  onUserClick
 }: {
   records: AdminRecord[];
   processingId: number | null;
   onDelete: (id: number) => void;
   onToggleHold: (record: AdminRecord) => void;
+  onReject: (record: AdminRecord) => void;
+  onUnreject: (record: AdminRecord) => void;
+  onUserClick: (userId: string) => void;
 }) {
   return (
     <div className="av-tape">
@@ -1493,23 +1606,46 @@ function RecordsTab({
                 </span>
               </span>
               <div style={{ minWidth: 0 }}>
-                <div className="av-mono" style={{ color: 'var(--ink)', overflow: 'hidden', textOverflow: 'ellipsis' }}>
-                  {record.submitter_id || 'Unknown'}
-                </div>
+                <SubmitterLink submitterId={record.submitter_id} onUserClick={onUserClick} />
                 {record.submitter_ip_address && <div className="av-mono">{record.submitter_ip_address}</div>}
               </div>
               <span className="av-mono">{new Date(record.submit_datetime).toLocaleDateString()}</span>
               <div className="av-row-actions">
-                <button
-                  type="button"
-                  onClick={() => onToggleHold(record)}
-                  disabled={processingId === record.record_id}
-                  className={'av-row-action-btn' + (record.admin_review === 0 ? ' av-action-approve' : '')}
-                  title={record.admin_review === 0 ? 'Release into public stats' : 'Hold out of public stats'}
-                  aria-label={record.admin_review === 0 ? 'Release record' : 'Hold record'}
-                >
-                  {record.admin_review === 0 ? <EyeIcon /> : <EyeSlashIcon />}
-                </button>
+                {record.admin_review === REVIEW_REJECTED ? (
+                  <button
+                    type="button"
+                    onClick={() => onUnreject(record)}
+                    disabled={processingId === record.record_id}
+                    className="av-row-action-btn"
+                    title="Undo reject (back to held)"
+                    aria-label="Undo reject"
+                  >
+                    <ArrowUturnLeftIcon />
+                  </button>
+                ) : (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() => onToggleHold(record)}
+                      disabled={processingId === record.record_id}
+                      className={'av-row-action-btn' + (record.admin_review === 0 ? ' av-action-approve' : '')}
+                      title={record.admin_review === 0 ? 'Release into public stats' : 'Hold out of public stats'}
+                      aria-label={record.admin_review === 0 ? 'Release record' : 'Hold record'}
+                    >
+                      {record.admin_review === 0 ? <EyeIcon /> : <EyeSlashIcon />}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => onReject(record)}
+                      disabled={processingId === record.record_id}
+                      className="av-row-action-btn av-action-danger"
+                      title="Reject (keep it, never publish it)"
+                      aria-label="Reject record"
+                    >
+                      <NoSymbolIcon />
+                    </button>
+                  </>
+                )}
                 <button
                   type="button"
                   onClick={() => onDelete(record.record_id)}
@@ -1541,10 +1677,8 @@ function RecordsTab({
                 <DpField label="Bank cust" value={record.bank_customer ? 'Yes' : 'No'} />
                 <DpField label="Record" value={record.record_id} mono />
                 {/* admin_review is 1 for every auto-published record, so only
-                    the held state (0) carries information. */}
-                {record.admin_review === 0 && (
-                  <span className="av-pill av-pill-pen" title="Stored, but kept out of public stats until released">Held</span>
-                )}
+                    held (0) and rejected (2) carry information. */}
+                <ReviewPill review={record.admin_review} />
               </div>
 
               {record.risk_flags && record.risk_flags.length > 0 && (
@@ -1579,7 +1713,9 @@ function ReferralsTab({
   onApprove,
   onRestore,
   onDelete,
-  onEdit
+  onReject,
+  onEdit,
+  onUserClick
 }: {
   referrals: AdminReferral[];
   total: number;
@@ -1587,7 +1723,9 @@ function ReferralsTab({
   onApprove: (id: number, approve: boolean) => void;
   onRestore: (id: number) => void;
   onDelete: (id: number) => void;
+  onReject: (id: number) => void;
   onEdit: (id: number, newLink: string) => void;
+  onUserClick: (userId: string) => void;
 }) {
   const [editingId, setEditingId] = useState<number | null>(null);
   const [editValue, setEditValue] = useState('');
@@ -1605,7 +1743,7 @@ function ReferralsTab({
       </div>
       <div className="av-tape">
         <div className="av-tape-scroll">
-          <div className="av-tape-head" style={{ gridTemplateColumns: 'minmax(180px, 1.2fr) minmax(200px, 1.6fr) 100px 120px 110px minmax(200px, 1.2fr) 90px 70px' }}>
+          <div className="av-tape-head" style={{ gridTemplateColumns: 'minmax(180px, 1.2fr) minmax(200px, 1.6fr) 100px 120px 110px minmax(200px, 1.2fr) 90px 100px' }}>
             <span>Card</span>
             <span>Referral link</span>
             <span>Status</span>
@@ -1620,8 +1758,8 @@ function ReferralsTab({
           ) : referrals.map((referral) => (
             <div
               key={referral.referral_id}
-              className={'av-tape-row' + (!referral.admin_approved ? ' av-tape-pending' : '')}
-              style={{ gridTemplateColumns: 'minmax(180px, 1.2fr) minmax(200px, 1.6fr) 100px 120px 110px minmax(200px, 1.2fr) 90px 70px' }}
+              className={'av-tape-row' + (isPendingReferral(referral) ? ' av-tape-pending' : '')}
+              style={{ gridTemplateColumns: 'minmax(180px, 1.2fr) minmax(200px, 1.6fr) 100px 120px 110px minmax(200px, 1.2fr) 90px 100px' }}
             >
               <div className="av-card-cell">
                 <div className="av-thumb">
@@ -1697,10 +1835,14 @@ function ReferralsTab({
                 )}
               </div>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-                <span className={'av-pill ' + (referral.admin_approved ? 'av-pill-app' : 'av-pill-pen')}>
-                  {referral.admin_approved ? 'Approved' : 'Pending'}
-                </span>
-                {referral.archived_at && (
+                {isRejectedReferral(referral) ? (
+                  <span className="av-pill av-pill-den" title="Rejected: kept, never served. The submitter is not told.">Rejected</span>
+                ) : (
+                  <span className={'av-pill ' + (referral.admin_approved ? 'av-pill-app' : 'av-pill-pen')}>
+                    {referral.admin_approved ? 'Approved' : 'Pending'}
+                  </span>
+                )}
+                {referral.archived_at && !isRejectedReferral(referral) && (
                   <span className="av-pill av-pill-arch">
                     {referral.archived_reason?.startsWith('auto:') ? 'Auto-archived'
                       : referral.archived_reason?.startsWith('dismissed-auto:') ? 'Auto-archived (dismissed)'
@@ -1732,14 +1874,12 @@ function ReferralsTab({
                 <div>{referral.clicks} clicks{typeof referral.unique_clicks === 'number' ? ` (${referral.unique_clicks} uniq)` : ''}</div>
               </div>
               <div style={{ minWidth: 0 }}>
-                <div className="av-mono" style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-                  {referral.submitter_id || 'Unknown'}
-                </div>
+                <SubmitterLink submitterId={referral.submitter_id} onUserClick={onUserClick} />
                 {referral.submitter_risk && <SubmitterRiskSummary risk={referral.submitter_risk} />}
               </div>
               <span className="av-mono">{new Date(referral.submit_datetime).toLocaleDateString()}</span>
               <div className="av-row-actions">
-                {!referral.admin_approved ? (
+                {referral.archived_at ? null : !referral.admin_approved ? (
                   <button
                     type="button"
                     onClick={() => onApprove(referral.referral_id, true)}
@@ -1766,10 +1906,22 @@ function ReferralsTab({
                     onClick={() => onRestore(referral.referral_id)}
                     disabled={processingId === referral.referral_id}
                     className="av-row-action-btn av-action-approve"
-                    title="Restore (un-archive and reset link checks)"
+                    title={isRejectedReferral(referral) ? 'Undo reject (back to pending)' : 'Restore (un-archive and reset link checks)'}
                     aria-label="Restore referral"
                   >
                     <ArrowUturnLeftIcon />
+                  </button>
+                )}
+                {!referral.archived_at && (
+                  <button
+                    type="button"
+                    onClick={() => onReject(referral.referral_id)}
+                    disabled={processingId === referral.referral_id}
+                    className="av-row-action-btn av-action-danger"
+                    title="Reject (keep it, never serve it)"
+                    aria-label="Reject referral"
+                  >
+                    <NoSymbolIcon />
                   </button>
                 )}
                 <button
@@ -1977,10 +2129,11 @@ function UserLookupTab({
                     </div>
                     <span>{record.credit_score}</span>
                     <span>${record.listed_income?.toLocaleString()}</span>
-                    <span>
+                    <span style={{ display: 'flex', flexDirection: 'column', gap: 4, alignItems: 'flex-start' }}>
                       <span className={'av-pill ' + (record.result ? 'av-pill-app' : 'av-pill-den')}>
                         {record.result ? 'Approved' : 'Denied'}
                       </span>
+                      <ReviewPill review={record.admin_review} />
                     </span>
                     <span className="av-mono">{new Date(record.submit_datetime).toLocaleDateString()}</span>
                   </div>
@@ -2053,10 +2206,16 @@ function UserLookupTab({
                       {referral.referral_link}
                     </a>
                     <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-                      <span className={'av-pill ' + (referral.admin_approved ? 'av-pill-app' : 'av-pill-pen')}>
-                        {referral.admin_approved ? 'Approved' : 'Pending'}
-                      </span>
-                      {referral.archived_at && <span className="av-pill av-pill-arch">Archived</span>}
+                      {isRejectedReferral(referral) ? (
+                        <span className="av-pill av-pill-den">Rejected</span>
+                      ) : (
+                        <>
+                          <span className={'av-pill ' + (referral.admin_approved ? 'av-pill-app' : 'av-pill-pen')}>
+                            {referral.admin_approved ? 'Approved' : 'Pending'}
+                          </span>
+                          {referral.archived_at && <span className="av-pill av-pill-arch">Archived</span>}
+                        </>
+                      )}
                     </div>
                     <div className="av-mono" style={{ color: 'var(--ink-2)' }}>
                       <div>{referral.impressions} views</div>
@@ -2077,7 +2236,13 @@ function UserLookupTab({
 // ============ CARD DATA TAB ============
 const CREDIT_SCORE_SOURCES = ['FICO: *', 'FICO: Experian', 'FICO: TransUnion', 'FICO: Equifax', 'VantageScore'];
 
-function CardDataTab({ getToken }: { getToken: () => Promise<string | null> }) {
+function CardDataTab({
+  getToken,
+  onUserClick
+}: {
+  getToken: () => Promise<string | null>;
+  onUserClick: (userId: string) => void;
+}) {
   const { cards } = useCardCatalog();
   const [cardSearch, setCardSearch] = useState('');
   const [selectedCard, setSelectedCard] = useState<Card | null>(null);
@@ -2138,6 +2303,22 @@ function CardDataTab({ getToken }: { getToken: () => Promise<string | null> }) {
       setCardRecordsTotal(prev => prev - 1);
     } catch (err) {
       setTableError(err instanceof Error ? err.message : "Failed to delete record");
+    } finally {
+      setProcessingId(null);
+    }
+  };
+
+  // Reject (2) or undo a reject back to held (0), in place.
+  const handleSetReview = async (record: AdminRecordDetail, nextReview: 0 | 2) => {
+    setProcessingId(record.record_id);
+    setTableError(null);
+    try {
+      const token = await getToken();
+      if (!token) return;
+      await updateAdminRecord({ record_id: record.record_id, admin_review: nextReview }, token);
+      setCardRecords(prev => prev.map(r => (r.record_id === record.record_id ? { ...r, admin_review: nextReview } : r)));
+    } catch (err) {
+      setTableError(err instanceof Error ? err.message : "Failed to update record");
     } finally {
       setProcessingId(null);
     }
@@ -2243,7 +2424,7 @@ function CardDataTab({ getToken }: { getToken: () => Promise<string | null> }) {
           ) : (
             <div className="av-tape">
               <div className="av-tape-scroll">
-                <div className="av-tape-head" style={{ gridTemplateColumns: '60px 70px 130px 90px 80px 90px 90px 80px 90px 90px minmax(120px, 1fr) 60px' }}>
+                <div className="av-tape-head" style={{ gridTemplateColumns: '60px 70px 130px 90px 80px 90px 90px 80px 90px 90px minmax(120px, 1fr) 100px' }}>
                   <span>ID</span>
                   <span>Score</span>
                   <span>Source</span>
@@ -2258,16 +2439,17 @@ function CardDataTab({ getToken }: { getToken: () => Promise<string | null> }) {
                   <span />
                 </div>
                 {cardRecords.map((record) => (
-                  <div key={record.record_id} className="av-tape-row" style={{ gridTemplateColumns: '60px 70px 130px 90px 80px 90px 90px 80px 90px 90px minmax(120px, 1fr) 60px' }}>
+                  <div key={record.record_id} className="av-tape-row" style={{ gridTemplateColumns: '60px 70px 130px 90px 80px 90px 90px 80px 90px 90px minmax(120px, 1fr) 100px' }}>
                     <span className="av-mono">{record.record_id}</span>
                     <span>{record.credit_score}</span>
                     <span className="av-mono">{record.credit_score_source !== undefined ? CREDIT_SCORE_SOURCES[record.credit_score_source] || '-' : '-'}</span>
                     <span>${record.listed_income?.toLocaleString()}</span>
                     <span>{record.length_credit != null ? `${record.length_credit}y` : '-'}</span>
-                    <span>
+                    <span style={{ display: 'flex', flexDirection: 'column', gap: 4, alignItems: 'flex-start' }}>
                       <span className={'av-pill ' + (record.result ? 'av-pill-app' : 'av-pill-den')}>
                         {record.result ? 'Approved' : 'Denied'}
                       </span>
+                      <ReviewPill review={record.admin_review} />
                     </span>
                     <span>{record.starting_credit_limit != null ? `$${record.starting_credit_limit.toLocaleString()}` : '-'}</span>
                     <span>{record.bank_customer !== undefined ? (record.bank_customer ? 'Yes' : 'No') : '-'}</span>
@@ -2279,9 +2461,7 @@ function CardDataTab({ getToken }: { getToken: () => Promise<string | null> }) {
                     <span className="av-mono">
                       {record.date_applied ? new Date(record.date_applied).toLocaleDateString('en-US', { year: 'numeric', month: 'short' }) : '-'}
                     </span>
-                    <span className="av-mono" style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-                      {record.submitter_id || '-'}
-                    </span>
+                    <SubmitterLink submitterId={record.submitter_id} onUserClick={onUserClick} fallback="-" />
                     <div className="av-row-actions">
                       <button
                         type="button"
@@ -2291,6 +2471,29 @@ function CardDataTab({ getToken }: { getToken: () => Promise<string | null> }) {
                       >
                         <PencilIcon />
                       </button>
+                      {record.admin_review === REVIEW_REJECTED ? (
+                        <button
+                          type="button"
+                          onClick={() => handleSetReview(record, 0)}
+                          disabled={processingId === record.record_id}
+                          className="av-row-action-btn"
+                          title="Undo reject (back to held)"
+                          aria-label="Undo reject"
+                        >
+                          <ArrowUturnLeftIcon />
+                        </button>
+                      ) : (
+                        <button
+                          type="button"
+                          onClick={() => handleSetReview(record, 2)}
+                          disabled={processingId === record.record_id}
+                          className="av-row-action-btn av-action-danger"
+                          title="Reject (keep it, never publish it)"
+                          aria-label="Reject record"
+                        >
+                          <NoSymbolIcon />
+                        </button>
+                      )}
                       <button
                         type="button"
                         onClick={() => handleDeleteRecord(record.record_id)}

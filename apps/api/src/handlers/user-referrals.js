@@ -53,6 +53,13 @@ exports.UserReferralsHandler = async (event) => {
           [userId]
         );
         const submitted = JSON.parse(JSON.stringify(submittedRaw));
+        // An admin rejection is silent: the link just reads as archived.
+        // Never send the `rejected:` reason to the submitter's browser.
+        for (const r of submitted) {
+          if (typeof r.archived_reason === "string" && r.archived_reason.startsWith("rejected:")) {
+            r.archived_reason = null;
+          }
+        }
 
         // Stats join, only if there's anything to look up
         if (submitted.length > 0) {
