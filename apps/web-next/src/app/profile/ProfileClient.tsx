@@ -89,13 +89,6 @@ function isAutoArchivedReferral(r: Pick<Referral, 'archived_at' | 'archived_reas
   return !!r.archived_at && typeof r.archived_reason === 'string' && r.archived_reason.startsWith('auto:');
 }
 
-// An admin rejected the link (archived_reason "rejected: ..."). Deliberately
-// silent: the link drops out of the active list with no notice, the same way
-// a held data point gives the submitter no signal.
-function isRejectedReferral(r: Pick<Referral, 'archived_at' | 'archived_reason'>): boolean {
-  return !!r.archived_at && typeof r.archived_reason === 'string' && r.archived_reason.startsWith('rejected:');
-}
-
 function isWalletArchivedReferral(r: Pick<Referral, 'archived_at' | 'archived_reason'>): boolean {
   return !!r.archived_at && typeof r.archived_reason === 'string' && r.archived_reason.startsWith('wallet:');
 }
@@ -1562,7 +1555,7 @@ function ReferralsTab(props: ReferralsTabProps) {
   // archived (already shown as the existing yellow notice).
   const autoArchived = groupUnreplacedAutoArchivedByCard(referrals);
   const walletArchived = referrals.filter(isWalletArchivedReferral);
-  const adminArchived = referrals.filter(r => r.archived_at && r.archived_reason && !isAutoArchivedReferral(r) && !isWalletArchivedReferral(r) && !isRejectedReferral(r));
+  const adminArchived = referrals.filter(r => r.archived_at && r.archived_reason && !isAutoArchivedReferral(r) && !isWalletArchivedReferral(r));
   const removedCount = walletArchived.length + adminArchived.length;
   const eligibleCardIds = new Set(eligibleReferralCards.map(c => c.card_id));
   const totalImpressions = active.reduce((s, r) => s + (r.impressions ?? 0), 0);

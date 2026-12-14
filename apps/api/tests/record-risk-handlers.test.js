@@ -187,3 +187,23 @@ describe("UserRecordsHandler PATCH keeps the admin's verdict", () => {
     expect(updates[0].admin_review).toBe(1);
   });
 });
+
+describe("UserReferralsHandler GET hides an admin rejection", () => {
+  test("a rejected link comes back with no archived_reason", async () => {
+    mysql.query.mockImplementation(async (sql) => {
+      if (/FROM referrals r\s+JOIN cards c/.test(sql)) {
+        return [
+          { referral_id: 1, card_id: 2, archived_at: "2026-12-13", archived_reason: "rejected: admin" },
+          { referral_id: 2, card_id: 3, archived_at: "2026-12-01", archived_reason: "auto: expired" },
+        ];
+      }
+      if (/FROM referral_stats/.test(sql)) return [];
+      throw new Error(`unexpected query: ${sql}`);
+    });
+    const res = await UserReferralsHandler({ ...event("GET"), body: null });
+    expect(res.statusCode).toBe(200);
+    const [submitted] = JSON.parse(res.body);
+    expect(submitted[0].archived_reason).toBeNull();
+    expect(submitted[1].archived_reason).toBe("auto: expired");
+  });
+});

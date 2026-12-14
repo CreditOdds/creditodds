@@ -389,6 +389,8 @@ export default function AdminPage() {
   const handleUserLookup = (userId: string) => {
     setUserLookupId(userId);
     setActiveTab('user');
+    // Submitter links sit far down long lists; start the lookup at the top.
+    window.scrollTo({ top: 0 });
   };
 
   if (authState.isLoading || loading) {
@@ -1466,13 +1468,17 @@ function RiskFlagPills({ flags }: { flags: RiskFlag[] }) {
 
 function SubmitterRiskSummary({ risk }: { risk: SubmitterRisk }) {
   const firstSeen = risk.first_seen_at ? new Date(risk.first_seen_at).toLocaleDateString() : null;
+  const unpublished = [
+    risk.held_count > 0 ? `${risk.held_count} held` : null,
+    (risk.rejected_count ?? 0) > 0 ? `${risk.rejected_count} rejected` : null,
+  ].filter(Boolean);
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 4, marginTop: 4 }}>
       <span className="av-mono" style={{ color: 'var(--ink-2)', fontSize: 11 }}>
         {firstSeen ? `first seen ${firstSeen}` : 'no prior activity'}
         {' · '}
         {risk.record_count} record{risk.record_count === 1 ? '' : 's'}
-        {risk.held_count > 0 ? ` (${risk.held_count} held)` : ''}
+        {unpublished.length > 0 ? ` (${unpublished.join(', ')})` : ''}
       </span>
       {risk.flags.length > 0 && (
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4 }}>
