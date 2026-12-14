@@ -76,15 +76,7 @@ async function getTopStores(limit) {
     }));
 }
 
-// Keep in sync with FALLBACK_ADMIN_IDS / isAdmin in src/handlers/admin.js.
-const FALLBACK_ADMIN_IDS = ['zXOyHmGl7HStyAqEdLsgXLA5inS2'];
-
-function isAdmin(event) {
-  const userId = event.requestContext?.authorizer?.sub;
-  const adminClaim = event.requestContext?.authorizer?.admin;
-  if (adminClaim === 'true') return true;
-  return FALLBACK_ADMIN_IDS.includes(userId);
-}
+const { isAdmin } = require("../lib/admin-auth");
 
 const responseHeaders = {
   "Access-Control-Allow-Headers":

@@ -8,6 +8,7 @@ import { Disclosure, Menu, Transition } from "@headlessui/react";
 import { Bars3Icon, WalletIcon, XMarkIcon } from "@heroicons/react/24/outline";
 import { useAuth } from "@/auth/AuthProvider";
 import { useUserSettings } from "@/user-settings/UserSettingsProvider";
+import { usePublicHandle } from "@/hooks/usePublicHandle";
 import UserAvatar from "@/components/user/UserAvatar";
 
 type NavItem = {
@@ -108,10 +109,13 @@ export default function Navbar() {
   const { authState, logout } = useAuth();
   const { settings } = useUserSettings();
   const pathname = usePathname();
-  // Render the avatar immediately with the UID fallback; once settings load
-  // (from localStorage cache or the GET), the `key={avatarSeed}` swap triggers
-  // the existing fade animation if the saved seed differs.
-  const avatarSeed = settings?.avatar_seed ?? authState.user?.uid ?? authState.user?.email ?? null;
+  // Default avatar is seeded by the public handle (a hash of the UID, see
+  // lib/publicHandle.ts) so it matches the avatar shown on the user's
+  // comments. Once settings load (from localStorage cache or the GET), the
+  // `key={avatarSeed}` swap triggers the existing fade animation if the saved
+  // seed differs.
+  const publicHandle = usePublicHandle(authState.user?.uid);
+  const avatarSeed = settings?.avatar_seed ?? publicHandle ?? null;
 
   const isActive = (item: NavItem) => item.matches(pathname);
   const isProfileActive = pathname === "/profile" || pathname.startsWith("/profile/");
@@ -172,13 +176,17 @@ export default function Navbar() {
                         <>
                           <Menu.Button className="inline-flex h-9 w-9 items-center justify-center overflow-hidden rounded-[3px] border border-[#ddd7ec] bg-white p-0 text-sm transition-colors hover:border-[#1a1330] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#6d3fe8] focus-visible:ring-offset-2">
                             <span className="sr-only">Open user menu</span>
-                            <span key={avatarSeed ?? 'guest'} className="cj-avatar-fade-in">
-                              <UserAvatar
-                                seed={avatarSeed}
-                                size={32}
-                                title="Account menu"
-                              />
-                            </span>
+                            {/* Empty for the instant the handle hash takes, so a
+                                generic "guest" face never flashes first. */}
+                            {avatarSeed && (
+                              <span key={avatarSeed} className="cj-avatar-fade-in">
+                                <UserAvatar
+                                  seed={avatarSeed}
+                                  size={32}
+                                  title="Account menu"
+                                />
+                              </span>
+                            )}
                           </Menu.Button>
                           <Transition
                             show={menuOpen}

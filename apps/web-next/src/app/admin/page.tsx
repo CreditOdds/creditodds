@@ -6,8 +6,11 @@ import CardImage from "@/components/ui/CardImage";
 import { useAuth } from "@/auth/AuthProvider";
 import { V2Footer } from "@/components/landing-v2/Chrome";
 import "../landing.css";
+import { ADMIN_USER_IDS } from "@/lib/admin";
+import CommentsTab from "./CommentsTab";
 import {
   getAdminStats,
+  getAdminComments,
   getAdminRecords,
   getAdminReferrals,
   getAdminAuditLog,
@@ -63,17 +66,16 @@ import {
   ClipboardDocumentCheckIcon,
   BuildingStorefrontIcon,
   ArrowUturnLeftIcon,
-  NoSymbolIcon
+  NoSymbolIcon,
+  ChatBubbleLeftRightIcon
 } from "@heroicons/react/24/outline";
 
-// Master admin user ID (Firebase UID)
-const ADMIN_USER_IDS = ['zXOyHmGl7HStyAqEdLsgXLA5inS2'];
 
 // Visible tabs after the Apr 2026 condensation:
 //   - 'submit' merged into 'records' (toggle button)
 //   - 'searches' + 'audit' merged into 'activity' (sub-tab toggle)
 //   - 'applyclicks' merged into 'stats' (rendered as a section)
-type TabType = 'stats' | 'records' | 'referrals' | 'activity' | 'user' | 'carddata';
+type TabType = 'stats' | 'records' | 'referrals' | 'activity' | 'comments' | 'user' | 'carddata';
 type ActivitySection = 'searches' | 'audit';
 
 export default function AdminPage() {
@@ -112,6 +114,23 @@ export default function AdminPage() {
   const [processingId, setProcessingId] = useState<number | null>(null);
 
   const isAdmin = authState.user && ADMIN_USER_IDS.includes(authState.user.uid);
+
+  // Pending (link-held) comments, for the tab badge. The Comments tab keeps
+  // it current after each moderation action.
+  const [commentsPending, setCommentsPending] = useState<number | undefined>(undefined);
+  useEffect(() => {
+    if (!isAdmin) return;
+    let cancelled = false;
+    (async () => {
+      const token = await getToken();
+      if (!token) return;
+      const data = await getAdminComments(token, 'pending', 1).catch(() => null);
+      if (!cancelled && data) setCommentsPending(data.pending_count);
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [isAdmin, getToken]);
 
   const loadGraphs = async (days: number) => {
     try {
@@ -420,6 +439,7 @@ export default function AdminPage() {
     { id: 'records' as TabType, name: 'Data Points', icon: DocumentTextIcon, count: recordsTotal, badge: stats?.held_records || undefined },
     { id: 'referrals' as TabType, name: 'Referrals', icon: LinkIcon, count: referralsTotal, badge: stats?.pending_referrals },
     { id: 'activity' as TabType, name: 'Activity', icon: ClipboardDocumentListIcon },
+    { id: 'comments' as TabType, name: 'Comments', icon: ChatBubbleLeftRightIcon, badge: commentsPending },
     { id: 'user' as TabType, name: 'User Lookup', icon: UserIcon },
     { id: 'carddata' as TabType, name: 'Card Data', icon: CreditCardIcon },
   ];
@@ -595,6 +615,9 @@ export default function AdminPage() {
                 <AuditTab logs={auditLogs} />
               )}
             </section>
+          )}
+          {activeTab === 'comments' && (
+            <CommentsTab getToken={getToken} onUserClick={handleUserLookup} onPendingCountChange={setCommentsPending} />
           )}
           {activeTab === 'user' && (
             <UserLookupTab getToken={getToken} initialUserId={userLookupId} />
