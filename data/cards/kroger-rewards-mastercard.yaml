@@ -60,11 +60,11 @@ rewards:
     value: 1
     unit: "points_per_dollar"
 signup_bonus:
-  value: 150
+  value: 100
   type: "cash"
   spend_requirement: 750
   timeframe_months: 3
-  note: "Limited-time $150 Kroger Reward for applications approved December 2 to 15, 2026 (normally $100), after $750 in purchases outside Kroger within 90 days. Redeemable on groceries only"
+  note: "$100 Kroger Reward redeemable for eligible grocery purchases only (not fuel); spend must be outside Kroger transactions."
 apr:
   regular:
     min: 18.24
