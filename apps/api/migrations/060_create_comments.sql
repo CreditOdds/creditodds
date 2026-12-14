@@ -13,8 +13,10 @@
 -- user_id is the Firebase UID and is never sent to the browser; the public
 -- handle is derived from it (lib/public-handle.js). Deleting an account sets
 -- user_id to NULL, and the comment then shows as "Deleted user".
--- Charset/collation are left to the database default on purpose so user_id
--- compares cleanly with user_settings.user_id in the public read's JOIN.
+-- Table charset/collation are left to the database default on purpose so
+-- user_id compares cleanly with user_settings.user_id in the public read's
+-- JOIN. body alone is pinned to utf8mb4 so emoji survive (the handler also
+-- runs SET NAMES utf8mb4, since the mysql driver defaults to 3-byte utf8).
 -- author_is_admin is captured at post time for the Admin badge, because the
 -- Firebase admin claim is only known while the author's request is in flight.
 CREATE TABLE IF NOT EXISTS comments (
@@ -24,7 +26,7 @@ CREATE TABLE IF NOT EXISTS comments (
   parent_id INT UNSIGNED NULL,
   user_id VARCHAR(255) NULL,
   author_is_admin TINYINT(1) NOT NULL DEFAULT 0,
-  body TEXT NOT NULL,
+  body TEXT CHARACTER SET utf8mb4 NOT NULL,
   status VARCHAR(16) NOT NULL DEFAULT 'visible',
   created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
   moderated_at DATETIME NULL,

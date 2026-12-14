@@ -67,15 +67,26 @@ exports.DeleteAccountHandler = async (event) => {
     );
 
     // 4. Anonymize comments: the text stays up (replies keep their context),
-    // but the author shows as "Deleted user" once user_id is gone.
-    await mysql.query(
-      "UPDATE comments SET user_id = NULL WHERE user_id = ?",
-      [userId]
-    );
+    // but the author shows as "Deleted user" once user_id is gone. Also clear
+    // the UID from moderated_by (set when they deleted one of their own).
+    // Tolerates the table not existing yet so account deletion never breaks
+    // if this code ships before migration 060 runs.
+    try {
+      await mysql.query(
+        "UPDATE comments SET user_id = NULL WHERE user_id = ?",
+        [userId]
+      );
+      await mysql.query(
+        "UPDATE comments SET moderated_by = NULL WHERE moderated_by = ?",
+        [userId]
+      );
+    } catch (error) {
+      if (error && error.code !== "ER_NO_SUCH_TABLE") throw error;
+    }
 
     await mysql.end();
 
-    // 4. Delete Firebase user account
+    // 5. Delete Firebase user account
     try {
       await admin.deleteUser(userId);
       console.info(`Firebase user ${userId} deleted successfully`);
@@ -85,7 +96,7 @@ exports.DeleteAccountHandler = async (event) => {
       console.error("Firebase user deletion failed:", firebaseError.message);
     }
 
-    // 5. Remove from the newsletter audience (best-effort; the daily
+    // 6. Remove from the newsletter audience (best-effort; the daily
     // newsletter-sync prune also catches this if the call fails here)
     const email = event.requestContext?.authorizer?.email;
     if (email && brevo.isConfigured()) {

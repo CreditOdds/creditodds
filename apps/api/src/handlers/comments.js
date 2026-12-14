@@ -260,6 +260,10 @@ async function deleteComment(event) {
 
   if (!isAdmin(event)) return respond(403, { error: "You can only delete your own comments" });
 
+  // A comment its author already deleted stays deleted: flipping it to
+  // 'removed' would let a later admin "restore" republish it.
+  if (row.status === "deleted") return respond(200, { id: commentId, status: "deleted" });
+
   if (row.status !== "removed") {
     await mysql.query(
       `UPDATE comments SET status = 'removed', moderated_at = NOW(), moderated_by = ? WHERE comment_id = ?`,
@@ -302,10 +306,12 @@ async function adminList(event) {
 }
 
 // ---------- PUT /admin/comments ----------
-// approve: pending -> visible; remove: any -> removed; restore: removed -> visible
+// approve: pending -> visible; remove: pending/visible -> removed;
+// restore: removed -> visible. Author-deleted comments are never touched, so
+// an admin can't republish something its author took down.
 const ADMIN_ACTIONS = {
   approve: { from: ["pending"], to: "visible", audit: "APPROVE" },
-  remove: { from: ["pending", "visible", "deleted"], to: "removed", audit: "REMOVE" },
+  remove: { from: ["pending", "visible"], to: "removed", audit: "REMOVE" },
   restore: { from: ["removed"], to: "visible", audit: "RESTORE" },
 };
 
@@ -344,6 +350,9 @@ exports.CommentsHandler = async (event) => {
 
   const resource = event.resource || event.path || "";
   try {
+    // The mysql driver connects as 3-byte utf8 by default, which mangles or
+    // rejects emoji. This Lambda's connections switch to utf8mb4.
+    await mysql.query("SET NAMES utf8mb4");
     if (resource.startsWith("/admin/comments")) {
       if (!isAdmin(event)) return respond(403, { error: "Admin access required" });
       if (event.httpMethod === "GET") return await adminList(event);

@@ -200,7 +200,7 @@ export default function CommentsTab({
                         Approve
                       </button>
                     )}
-                    {c.status !== 'removed' && (
+                    {(c.status === 'pending' || c.status === 'visible') && (
                       <button
                         type="button"
                         className="av-link"

@@ -63,7 +63,7 @@ describe("helpers", () => {
 
 describe("GET /comments", () => {
   test("hides body and author of tombstones, never leaks the uid", async () => {
-    mysql.query.mockResolvedValueOnce([
+    mysql.query.mockResolvedValueOnce({}).mockResolvedValueOnce([
       { comment_id: 1, parent_id: null, user_id: "uid-a", author_is_admin: 0, body: "hello", status: "visible", created_at: new Date("2026-12-01T00:00:00Z"), avatar_seed: null },
       { comment_id: 2, parent_id: 1, user_id: "uid-b", author_is_admin: 0, body: "spam", status: "removed", created_at: new Date("2026-12-01T00:01:00Z"), avatar_seed: "seed-b" },
       { comment_id: 3, parent_id: 1, user_id: null, author_is_admin: 0, body: "orphan", status: "visible", created_at: new Date("2026-12-01T00:02:00Z"), avatar_seed: null },
@@ -79,13 +79,14 @@ describe("GET /comments", () => {
     expect(comments[1]).toMatchObject({ status: "removed", body: null, author: null, parent_id: 1 });
     expect(comments[2]).toMatchObject({ status: "visible", body: "orphan", author: null });
     expect(comments[3].author).toMatchObject({ avatar_seed: "custom", is_admin: true });
-    expect(mysql.query.mock.calls[0][0]).toMatch(/status <> 'pending'/);
+    expect(mysql.query.mock.calls[0][0]).toBe("SET NAMES utf8mb4");
+    expect(mysql.query.mock.calls[1][0]).toMatch(/status <> 'pending'/);
   });
 
   test("rejects unknown content types", async () => {
     const res = await CommentsHandler(evt({ method: "GET", resource: "/comments", query: { content_type: "card", content_key: "x" } }));
     expect(res.statusCode).toBe(400);
-    expect(mysql.query).not.toHaveBeenCalled();
+    expect(mysql.query.mock.calls.filter(([sql]) => /FROM comments/.test(sql))).toHaveLength(0);
   });
 });
 
@@ -96,6 +97,7 @@ describe("POST /comments", () => {
   function mockPostQueries({ parent, counts = { last_minute: 0, last_day: 0, duplicates: 0 } } = {}) {
     const inserts = [];
     mysql.query.mockImplementation(async (sql, params) => {
+      if (sql === "SET NAMES utf8mb4") return {};
       if (/SELECT comment_id, content_type, content_key, status FROM comments/.test(sql)) return parent ? [parent] : [];
       if (/COUNT\(\*\) AS last_day/.test(sql)) return [counts];
       if (/INSERT INTO comments/.test(sql)) {
@@ -173,6 +175,7 @@ describe("DELETE /comments/{id}", () => {
   function mockRow(row) {
     const updates = [];
     mysql.query.mockImplementation(async (sql, params) => {
+      if (sql === "SET NAMES utf8mb4") return {};
       if (/SELECT comment_id, user_id, status FROM comments/.test(sql)) return row ? [row] : [];
       if (/UPDATE comments/.test(sql)) {
         updates.push({ sql, params });
@@ -205,6 +208,14 @@ describe("DELETE /comments/{id}", () => {
     expect(logAuditAction).toHaveBeenCalledWith("admin-x", "REMOVE", "comment", 7, expect.anything());
   });
 
+  test("admin cannot turn an author-deleted comment into a restorable removal", async () => {
+    const updates = mockRow({ comment_id: 9, user_id: "uid-a", status: "deleted" });
+    const res = await del(9, user(ADMIN_UID));
+    expect(JSON.parse(res.body).status).toBe("deleted");
+    expect(updates).toHaveLength(0);
+    expect(logAuditAction).not.toHaveBeenCalled();
+  });
+
   test("admin can remove a deleted-account comment", async () => {
     mockRow({ comment_id: 8, user_id: null, status: "visible" });
     expect(JSON.parse((await del(8, user(ADMIN_UID))).body).status).toBe("removed");
@@ -219,6 +230,7 @@ describe("/admin/comments", () => {
 
   test("lists with handle and pending count", async () => {
     mysql.query
+      .mockResolvedValueOnce({})
       .mockResolvedValueOnce([{ comment_id: 1, content_type: "article", content_key: "p", parent_id: null, user_id: "uid-a", author_is_admin: 0, body: "x", status: "pending", created_at: new Date(), moderated_at: null }])
       .mockResolvedValueOnce([{ total: 1 }])
       .mockResolvedValueOnce([{ total: 1 }]);
@@ -231,6 +243,7 @@ describe("/admin/comments", () => {
   test("moderation transitions are enforced", async () => {
     const put = (body) => CommentsHandler(evt({ method: "PUT", resource: "/admin/comments", body, auth: user(ADMIN_UID) }));
     mysql.query.mockImplementation(async (sql) => {
+      if (sql === "SET NAMES utf8mb4") return {};
       if (/SELECT comment_id, status FROM comments/.test(sql)) return [{ comment_id: 3, status: "visible" }];
       return { affectedRows: 1 };
     });
@@ -238,5 +251,16 @@ describe("/admin/comments", () => {
     expect((await put({ comment_id: 3, action: "restore" })).statusCode).toBe(409);
     expect(JSON.parse((await put({ comment_id: 3, action: "remove" })).body).status).toBe("removed");
     expect((await put({ comment_id: 3, action: "nuke" })).statusCode).toBe(400);
+  });
+
+  test("author-deleted comments cannot be removed or restored", async () => {
+    const put = (body) => CommentsHandler(evt({ method: "PUT", resource: "/admin/comments", body, auth: user(ADMIN_UID) }));
+    mysql.query.mockImplementation(async (sql) => {
+      if (sql === "SET NAMES utf8mb4") return {};
+      if (/SELECT comment_id, status FROM comments/.test(sql)) return [{ comment_id: 4, status: "deleted" }];
+      throw new Error(`unexpected query: ${sql}`);
+    });
+    expect((await put({ comment_id: 4, action: "remove" })).statusCode).toBe(409);
+    expect((await put({ comment_id: 4, action: "restore" })).statusCode).toBe(409);
   });
 });
