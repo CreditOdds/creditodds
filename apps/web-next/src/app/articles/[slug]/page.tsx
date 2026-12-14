@@ -14,6 +14,7 @@ import { BreadcrumbSchema } from "@/components/seo/JsonLd";
 import { V2Footer } from "@/components/landing-v2/Chrome";
 import { FollowXCallout } from "@/components/landing-v2/FollowXCallout";
 import ViewTracker from "@/components/ViewTracker";
+import CommentsSection from "@/components/comments/CommentsSection";
 import { getContentViewCounts } from "@/lib/api";
 import { truncateTitle } from "@/lib/seo";
 import "../../landing.css";
@@ -241,6 +242,8 @@ export default async function ArticlePage({ params }: Props) {
                 {article.related_cards_info && article.related_cards_info.length > 0 && (
                   <RelatedCards cards={article.related_cards_info} />
                 )}
+
+                <CommentsSection contentType="article" contentKey={article.slug} />
 
                 <RelatedArticles articles={relatedArticles} />
 

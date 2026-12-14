@@ -43,7 +43,7 @@ export default function PrivacyPage() {
               why, and how to reach us if something doesn&apos;t sit right.
             </p>
             <div className="cj-page-meta">
-              <span><b>Last updated</b> · September 28, 2026</span>
+              <span><b>Last updated</b> · December 14, 2026</span>
               <span><b>Standard</b> · GDPR-aligned</span>
               <span><b>Trackers</b> · none beyond Google Analytics</span>
             </div>
@@ -131,6 +131,8 @@ export default function PrivacyPage() {
             <dl className="cj-deflist">
               <dt>You give us</dt>
               <dd>Email and name when you create an account. The data points you submit when you report an application result — credit score, income, outcome.</dd>
+              <dt>Public comments</dt>
+              <dd>Comments you post are public. They show a pseudonymous name generated from your account ID (never your email or real name) and your avatar. You can delete your own comments at any time. If you delete your account, your comments stay up with the author shown as &quot;Deleted user&quot;.</dd>
               <dt>We collect automatically</dt>
               <dd>IP address (for abuse prevention), basic browser/device class, and anonymized analytics.</dd>
               <dt>What we do not collect</dt>

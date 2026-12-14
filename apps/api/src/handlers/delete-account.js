@@ -66,6 +66,13 @@ exports.DeleteAccountHandler = async (event) => {
       [userId]
     );
 
+    // 4. Anonymize comments: the text stays up (replies keep their context),
+    // but the author shows as "Deleted user" once user_id is gone.
+    await mysql.query(
+      "UPDATE comments SET user_id = NULL WHERE user_id = ?",
+      [userId]
+    );
+
     await mysql.end();
 
     // 4. Delete Firebase user account

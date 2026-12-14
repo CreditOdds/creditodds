@@ -1005,6 +1005,94 @@ Resources:
             RestApiId:
               Ref: CreditCardOddsAPI
 
+  CommentsFunction:
+    Type: AWS::Serverless::Function
+    Metadata:
+      BuildMethod: esbuild
+      BuildProperties:
+        EntryPoints:
+          - src/handlers/comments.js
+        Target: node22
+        Sourcemap: false
+        Minify: false
+    Properties:
+      Handler: src/handlers/comments.CommentsHandler
+      Runtime: nodejs22.x
+      MemorySize: 256
+      Timeout: 30
+      Description: Article comments (public read, signed-in post/delete, admin moderation)
+      Environment:
+        Variables:
+          ENDPOINT: !Ref ENDPOINT
+          DATABASE: !Ref DATABASE
+          USERNAME: !Ref USERNAME
+          PASSWORD: !Ref PASSWORD
+      Events:
+        GetComments:
+          Type: Api
+          Properties:
+            Auth:
+              Authorizer: NONE
+            Path: /comments
+            Method: GET
+            RestApiId:
+              Ref: CreditCardOddsAPI
+        PostComment:
+          Type: Api
+          Properties:
+            Path: /comments
+            Method: POST
+            RestApiId:
+              Ref: CreditCardOddsAPI
+        CommentsOptions:
+          Type: Api
+          Properties:
+            Auth:
+              Authorizer: NONE
+            Path: /comments
+            Method: OPTIONS
+            RestApiId:
+              Ref: CreditCardOddsAPI
+        DeleteComment:
+          Type: Api
+          Properties:
+            Path: /comments/{id}
+            Method: DELETE
+            RestApiId:
+              Ref: CreditCardOddsAPI
+        CommentOptions:
+          Type: Api
+          Properties:
+            Auth:
+              Authorizer: NONE
+            Path: /comments/{id}
+            Method: OPTIONS
+            RestApiId:
+              Ref: CreditCardOddsAPI
+        AdminListComments:
+          Type: Api
+          Properties:
+            Path: /admin/comments
+            Method: GET
+            RestApiId:
+              Ref: CreditCardOddsAPI
+        AdminModerateComment:
+          Type: Api
+          Properties:
+            Path: /admin/comments
+            Method: PUT
+            RestApiId:
+              Ref: CreditCardOddsAPI
+        AdminCommentsOptions:
+          Type: Api
+          Properties:
+            Auth:
+              Authorizer: NONE
+            Path: /admin/comments
+            Method: OPTIONS
+            RestApiId:
+              Ref: CreditCardOddsAPI
+
   StoreEventFunction:
     Type: AWS::Serverless::Function
     Metadata:

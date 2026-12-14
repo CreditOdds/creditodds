@@ -2,6 +2,7 @@
 const yup = require("yup");
 const mysql = require("../db");
 const { logAuditAction } = require("../lib/audit-log");
+const { isAdmin } = require("../lib/admin-auth");
 const { validateReferralLink } = require("../lib/validate-referral-link");
 const {
   loadSubmitterContexts,
@@ -10,12 +11,9 @@ const {
   summarizeSubmitter,
 } = require("../lib/record-risk");
 
-// Fallback admin user IDs (Firebase UIDs) - used if custom claims not set
 // archived_reason stamped on a referral the admin rejected. The profile page
 // keys off the `rejected:` prefix, so keep the prefix if this ever changes.
 const REFERRAL_REJECTED_REASON = 'rejected: admin';
-
-const FALLBACK_ADMIN_IDS = ['zXOyHmGl7HStyAqEdLsgXLA5inS2'];
 
 // Structured codes for the issuer-cited reason on a denial. Kept in sync with
 // REASON_DENIED_CODES in apps/api/src/handlers/user-records.js and the
@@ -36,20 +34,6 @@ const REASON_DENIED_CODES = [
   "other",
   "not_specified",
 ];
-
-// Check if user is admin via custom claim or fallback list
-function isAdmin(event) {
-  const userId = event.requestContext?.authorizer?.sub;
-  const adminClaim = event.requestContext?.authorizer?.admin;
-
-  // Check custom claim first (preferred method)
-  if (adminClaim === 'true') {
-    return true;
-  }
-
-  // Fallback to hardcoded list
-  return FALLBACK_ADMIN_IDS.includes(userId);
-}
 
 const responseHeaders = {
   // Authenticated, user-specific responses: never cache at browser or any

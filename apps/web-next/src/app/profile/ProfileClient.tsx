@@ -7,6 +7,7 @@ import Link from "next/link";
 import dynamic from "next/dynamic";
 import { useAuth } from "@/auth/AuthProvider";
 import { useUserSettings } from "@/user-settings/UserSettingsProvider";
+import { usePublicHandle } from '@/hooks/usePublicHandle';
 import UserAvatar from "@/components/user/UserAvatar";
 import { V2Footer } from "@/components/landing-v2/Chrome";
 import { getAllCards, getRecords, getReferrals, deleteRecord, archiveReferral, dismissExpiredReferralWarning, getWallet, getWalletEvents, deleteAccount, reorderWallet, getNewsletterSettings, updateNewsletterSettings, NewsletterSettings, WalletCard, WalletCardEvent, Card } from "@/lib/api";
@@ -1747,6 +1748,7 @@ function SettingsTab(props: SettingsTabProps) {
   const { email, handle, confirmingDelete, setConfirmingDelete, deleteConfirmText, setDeleteConfirmText, deletingAccount, onDeleteAccount, onLogout } = props;
   const { authState, getToken } = useAuth();
   const { settings, setAvatarSeed } = useUserSettings();
+  const publicHandle = usePublicHandle(authState.user?.uid);
   const [pendingSeed, setPendingSeed] = useState<string | null>(null);
   const [isSaving, setIsSaving] = useState(false);
   const [saveError, setSaveError] = useState<string | null>(null);
@@ -1790,10 +1792,11 @@ function SettingsTab(props: SettingsTabProps) {
   };
 
   // Same flicker guard as the Navbar: hold until /user-settings resolves so
-  // we don't render the UID-seeded fallback before the saved seed lands.
+  // we don't render the default (public-handle-seeded) avatar before the saved
+  // seed lands. The default matches what the user's comments show.
   const settingsLoaded = settings !== null;
   const savedSeed = settingsLoaded
-    ? settings.avatar_seed ?? authState.user?.uid ?? authState.user?.email ?? null
+    ? settings.avatar_seed ?? publicHandle ?? null
     : null;
   const displayedSeed = pendingSeed ?? savedSeed;
   const hasPending = pendingSeed !== null;
@@ -1830,6 +1833,7 @@ function SettingsTab(props: SettingsTabProps) {
   const rows = [
     { k: 'Email', v: email || '—' },
     { k: 'Username', v: handle ? `@${handle}` : '—' },
+    { k: 'Public name', v: publicHandle ? `${publicHandle} · shown on your comments` : '—' },
   ];
 
   return (

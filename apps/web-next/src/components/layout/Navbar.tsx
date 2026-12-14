@@ -8,6 +8,7 @@ import { Disclosure, Menu, Transition } from "@headlessui/react";
 import { Bars3Icon, WalletIcon, XMarkIcon } from "@heroicons/react/24/outline";
 import { useAuth } from "@/auth/AuthProvider";
 import { useUserSettings } from "@/user-settings/UserSettingsProvider";
+import { usePublicHandle } from "@/hooks/usePublicHandle";
 import UserAvatar from "@/components/user/UserAvatar";
 
 type NavItem = {
@@ -108,10 +109,13 @@ export default function Navbar() {
   const { authState, logout } = useAuth();
   const { settings } = useUserSettings();
   const pathname = usePathname();
-  // Render the avatar immediately with the UID fallback; once settings load
-  // (from localStorage cache or the GET), the `key={avatarSeed}` swap triggers
-  // the existing fade animation if the saved seed differs.
-  const avatarSeed = settings?.avatar_seed ?? authState.user?.uid ?? authState.user?.email ?? null;
+  // Default avatar is seeded by the public handle (a hash of the UID, see
+  // lib/publicHandle.ts) so it matches the avatar shown on the user's
+  // comments. Once settings load (from localStorage cache or the GET), the
+  // `key={avatarSeed}` swap triggers the existing fade animation if the saved
+  // seed differs.
+  const publicHandle = usePublicHandle(authState.user?.uid);
+  const avatarSeed = settings?.avatar_seed ?? publicHandle ?? null;
 
   const isActive = (item: NavItem) => item.matches(pathname);
   const isProfileActive = pathname === "/profile" || pathname.startsWith("/profile/");

@@ -2051,3 +2051,120 @@ export async function getAdminAuditLog(
   }
   return res.json();
 }
+
+// ---------- Comments ----------
+// Public thread read is cached ~30s at CloudFront; pass fresh=true (signed-in
+// viewers, or right after a write) to bust it.
+
+export type CommentStatus = 'visible' | 'removed' | 'deleted' | 'pending';
+
+export interface CommentAuthor {
+  handle: string;
+  avatar_seed: string;
+  is_admin: boolean;
+}
+
+export interface PublicComment {
+  id: number;
+  parent_id: number | null;
+  status: CommentStatus;
+  body: string | null;
+  // null on tombstones, and on visible comments whose author deleted their account
+  author: CommentAuthor | null;
+  created_at: string;
+}
+
+export class CommentApiError extends Error {
+  constructor(message: string, public status: number, public code?: string) {
+    super(message);
+  }
+}
+
+async function commentError(res: Response, fallback: string): Promise<CommentApiError> {
+  const data = await res.json().catch(() => null);
+  return new CommentApiError(data?.error || fallback, res.status, data?.code);
+}
+
+export async function getComments(
+  contentType: 'article',
+  contentKey: string,
+  fresh = false
+): Promise<PublicComment[]> {
+  const params = new URLSearchParams({ content_type: contentType, content_key: contentKey });
+  if (fresh) params.set('_', String(Date.now()));
+  const res = await fetch(`${API_BASE}/comments?${params}`, { cache: 'no-store' });
+  if (!res.ok) throw await commentError(res, 'Failed to load comments');
+  const data = await res.json();
+  return data.comments ?? [];
+}
+
+export async function postComment(
+  input: { content_type: 'article'; content_key: string; body: string; parent_id?: number | null },
+  token: string
+): Promise<{ comment: PublicComment; held_for_review: boolean }> {
+  const res = await fetch(`${API_BASE}/comments`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
+    body: JSON.stringify(input),
+    cache: 'no-store',
+  });
+  if (!res.ok) throw await commentError(res, 'Failed to post comment');
+  return res.json();
+}
+
+export async function deleteComment(
+  commentId: number,
+  token: string
+): Promise<{ id: number; status: CommentStatus }> {
+  const res = await fetch(`${API_BASE}/comments/${commentId}`, {
+    method: 'DELETE',
+    headers: { Authorization: `Bearer ${token}` },
+    cache: 'no-store',
+  });
+  if (!res.ok) throw await commentError(res, 'Failed to delete comment');
+  return res.json();
+}
+
+export interface AdminComment {
+  id: number;
+  content_type: string;
+  content_key: string;
+  parent_id: number | null;
+  status: CommentStatus;
+  body: string;
+  user_id: string | null;
+  handle: string | null;
+  is_admin: boolean;
+  created_at: string;
+  moderated_at: string | null;
+}
+
+export async function getAdminComments(
+  token: string,
+  status: 'all' | CommentStatus = 'all',
+  limit = 50,
+  offset = 0
+): Promise<{ comments: AdminComment[]; total: number; pending_count: number }> {
+  const params = new URLSearchParams({ status, limit: String(limit), offset: String(offset), _: String(Date.now()) });
+  const res = await fetch(`${API_BASE}/admin/comments?${params}`, {
+    headers: { Authorization: `Bearer ${token}` },
+    cache: 'no-store',
+  });
+  if (!res.ok) throw await commentError(res, 'Failed to load comments');
+  return res.json();
+}
+
+export async function moderateComment(
+  commentId: number,
+  action: 'approve' | 'remove' | 'restore',
+  token: string
+): Promise<{ id: number; status: CommentStatus }> {
+  const res = await fetch(`${API_BASE}/admin/comments`, {
+    method: 'PUT',
+    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
+    body: JSON.stringify({ comment_id: commentId, action }),
+    cache: 'no-store',
+  });
+  if (!res.ok) throw await commentError(res, 'Failed to update comment');
+  return res.json();
+}
