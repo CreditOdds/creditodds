@@ -1,7 +1,7 @@
-// Comments on site content (articles and news).
+// Comments on site content (articles, news and card pages).
 //
 // Routes (one Lambda, auth set per route in template.yml):
-//   GET    /comments?content_type=article|news&content_key=<slug>   public, cached
+//   GET    /comments?content_type=article|news|card&content_key=<slug>   public, cached
 //   POST   /comments                                            signed in
 //   DELETE /comments/{id}                                       author or admin
 //   GET    /admin/comments?status=pending|visible|removed|deleted|all   admin
@@ -16,8 +16,8 @@ const { isAdmin } = require("../lib/admin-auth");
 const { logAuditAction } = require("../lib/audit-log");
 const { publicHandle } = require("../lib/public-handle");
 
-// content_key is the article slug or the news item id (both kebab-case).
-const CONTENT_TYPES = ["article", "news"];
+// content_key is the article slug, news item id or card slug (all kebab-case).
+const CONTENT_TYPES = ["article", "news", "card"];
 const CONTENT_KEY_PATTERN = /^[a-z0-9][a-z0-9-]{0,190}$/;
 const BODY_MAX = 2000;
 const PER_MINUTE_LIMIT = 5;

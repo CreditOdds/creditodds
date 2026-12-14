@@ -46,6 +46,7 @@ const REPLACEMENTS_ANCHOR = "what-to-get-instead";
 import ProductChangeFlow, { ProductChangeNode } from "./ProductChangeFlow";
 import SubHistoryChart, { SubChange } from "./SubHistoryChart";
 import "../../landing.css";
+import CommentsSection from "@/components/comments/CommentsSection";
 
 const ScatterPlot = dynamic(() => import("@/components/charts/ScatterPlot"), {
   ssr: false,
@@ -641,6 +642,7 @@ export default function CardClient({
       ...(hasProductChanges ? ["changes"] : []),
       ...(news.length > 0 ? ["wire"] : []),
       ...(articles.length > 0 ? ["reading"] : []),
+      "comments",
     ];
     return Object.fromEntries(
       visible.map((id, i) => [id, String(i + 1).padStart(2, "0")]),
@@ -1060,6 +1062,9 @@ export default function CardClient({
               <span className="cj-toc-num">{sectionNumbers.reading}</span>Reading
             </a>
           )}
+          <a href="#comments" className="cj-toc-link">
+            <span className="cj-toc-num">{sectionNumbers.comments}</span>Comments
+          </a>
         </aside>
 
         {/* Main */}
@@ -1905,6 +1910,15 @@ export default function CardClient({
               </div>
             </section>
           )}
+
+          {/* Comments: always shown, last numbered section. */}
+          <section id="comments" className="cj-section">
+            <div className="cj-section-num">{sectionNumbers.comments} · comments</div>
+            <h2 className="cj-section-h2">
+              Reader <em className="cj-section-accent">comments</em>
+            </h2>
+            <CommentsSection contentType="card" contentKey={card.slug} embedded />
+          </section>
 
           {/* "What to get instead". Lives at the very bottom of the main
               column: at the top it sat outside the .cj-layout grid, which left
