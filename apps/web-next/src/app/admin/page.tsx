@@ -1422,7 +1422,7 @@ function monthOnly(value: string | null | undefined): string {
 // every field as its own column needs ~13 of them, which forces sideways
 // scrolling and makes the tab unreadable, so the remaining fields go into
 // labelled lines underneath: rows get taller, never wider.
-const DP_COLUMNS = 'minmax(220px, 1.6fr) 70px 110px 90px minmax(180px, 1.4fr) 90px 36px';
+const DP_COLUMNS = 'minmax(220px, 1.6fr) 70px 110px 90px minmax(180px, 1.4fr) 90px 104px';
 
 // One labelled value on the detail lines. Kept flush and low-contrast so the
 // primary columns above still carry the row.
