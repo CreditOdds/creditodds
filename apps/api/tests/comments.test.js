@@ -90,8 +90,14 @@ describe("GET /comments", () => {
     expect(mysql.query.mock.calls[1][1].slice(0, 2)).toEqual(["news", "ebay-world-elite-mastercard-launch"]);
   });
 
+  test("serves card threads too", async () => {
+    mysql.query.mockResolvedValueOnce({}).mockResolvedValueOnce([]);
+    const res = await CommentsHandler(evt({ method: "GET", resource: "/comments", query: { content_type: "card", content_key: "chase-sapphire-preferred" } }));
+    expect(res.statusCode).toBe(200);
+  });
+
   test("rejects unknown content types", async () => {
-    const res = await CommentsHandler(evt({ method: "GET", resource: "/comments", query: { content_type: "card", content_key: "x" } }));
+    const res = await CommentsHandler(evt({ method: "GET", resource: "/comments", query: { content_type: "store", content_key: "x" } }));
     expect(res.statusCode).toBe(400);
     expect(mysql.query.mock.calls.filter(([sql]) => /FROM comments/.test(sql))).toHaveLength(0);
   });

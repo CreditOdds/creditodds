@@ -24,11 +24,16 @@ const MAX_INDENT_DEPTH = 4;
 const CONTENT_PATHS: Record<CommentContentType, string> = {
   article: '/articles',
   news: '/news',
+  card: '/card',
 };
 
 type Props = {
   contentType: CommentContentType;
   contentKey: string;
+  // Embedded inside a page section that already supplies the heading and the
+  // #comments anchor (the card page's numbered sections). Drops this
+  // component's own heading, id and top rule.
+  embedded?: boolean;
 };
 
 type Node = { comment: PublicComment; children: Node[] };
@@ -73,7 +78,7 @@ function buildTree(comments: PublicComment[]): Node[] {
   return build(null);
 }
 
-export default function CommentsSection({ contentType, contentKey }: Props) {
+export default function CommentsSection({ contentType, contentKey, embedded = false }: Props) {
   const { authState, getToken } = useAuth();
   const user = authState.user;
   const myHandle = usePublicHandle(user?.uid);
@@ -166,10 +171,17 @@ export default function CommentsSection({ contentType, contentKey }: Props) {
   const canPost = Boolean(user && user.emailVerified);
 
   return (
-    <section className="comments-v2" id="comments" aria-labelledby="comments-heading">
-      <h2 id="comments-heading" className="cm-heading">
-        Comments{visibleCount > 0 && <span className="cm-count">{visibleCount}</span>}
-      </h2>
+    <section
+      className={'comments-v2' + (embedded ? ' cm-embedded' : '')}
+      id={embedded ? undefined : 'comments'}
+      aria-labelledby={embedded ? undefined : 'comments-heading'}
+      aria-label={embedded ? 'Comments' : undefined}
+    >
+      {!embedded && (
+        <h2 id="comments-heading" className="cm-heading">
+          Comments{visibleCount > 0 && <span className="cm-count">{visibleCount}</span>}
+        </h2>
+      )}
 
       {authState.isLoading ? null : !user ? (
         <div className="cm-signin">

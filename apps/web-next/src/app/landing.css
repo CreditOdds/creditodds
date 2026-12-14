@@ -7564,6 +7564,11 @@
   padding-left: 18px;
   border-left: 2px solid var(--line);
 }
+.landing-v2 .comments-v2.cm-embedded {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
 /* Past the max indent, replies line up with their parent instead of
    stepping further right. */
 .landing-v2 .comments-v2 .cm-item-flat > .cm-replies {

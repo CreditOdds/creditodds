@@ -10,9 +10,11 @@ import {
 
 type Filter = 'all' | CommentStatus;
 
+// "All" first: the tab is for reviewing everything people post, newest
+// first. Pending only fills up when a comment contains a link.
 const FILTERS: { id: Filter; label: string }[] = [
-  { id: 'pending', label: 'Pending' },
   { id: 'all', label: 'All' },
+  { id: 'pending', label: 'Pending' },
   { id: 'visible', label: 'Visible' },
   { id: 'removed', label: 'Removed' },
   { id: 'deleted', label: 'Deleted by user' },
@@ -42,7 +44,8 @@ export default function CommentsTab({
   onUserClick: (userId: string) => void;
   onPendingCountChange?: (count: number) => void;
 }) {
-  const [filter, setFilter] = useState<Filter>('pending');
+  const [filter, setFilter] = useState<Filter>('all');
+  const [pendingCount, setPendingCount] = useState(0);
   const [offset, setOffset] = useState(0);
   const [rows, setRows] = useState<AdminComment[]>([]);
   const [total, setTotal] = useState(0);
@@ -66,6 +69,7 @@ export default function CommentsTab({
         setRows(data.comments);
         setTotal(data.total);
         setError(null);
+        setPendingCount(data.pending_count);
         onPendingCountChange?.(data.pending_count);
       })
       .catch((err) => {
@@ -114,6 +118,7 @@ export default function CommentsTab({
             onClick={() => changeView(f.id, 0)}
           >
             {f.label}
+            {f.id === 'pending' && pendingCount > 0 && ` · ${pendingCount}`}
           </button>
         ))}
       </div>

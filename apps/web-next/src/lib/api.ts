@@ -2057,7 +2057,7 @@ export async function getAdminAuditLog(
 // viewers, or right after a write) to bust it.
 
 export type CommentStatus = 'visible' | 'removed' | 'deleted' | 'pending';
-export type CommentContentType = 'article' | 'news';
+export type CommentContentType = 'article' | 'news' | 'card';
 
 export interface CommentAuthor {
   handle: string;
