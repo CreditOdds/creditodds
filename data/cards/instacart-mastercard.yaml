@@ -1,0 +1,71 @@
+name: "Instacart Mastercard"
+bank: "Chase"
+slug: "instacart-mastercard"
+image: "instacart-mastercard.png"
+accepting_applications: true
+category: "cashback"
+annual_fee: 0
+reward_type: "cashback"
+network: "mastercard"
+foreign_transaction_fee: false
+apply_link: https://creditcards.chase.com/cash-back-credit-cards/instacart
+tags:
+  - cashback
+  - rewards
+rewards:
+  - category: "groceries"
+    value: 5
+    unit: "percent"
+    note: "Instacart.com and Instacart app purchases, including Instacart+ memberships (first $6,000/year, then 1%)"
+    spend_cap: 6000
+    cap_period: annual
+    rate_after_cap: 1
+    merchant_specific: true
+    merchant_gate: [instacart]
+  - category: "travel_portal"
+    value: 5
+    unit: "percent"
+    note: "Flights, hotels and more purchased through Chase Travel"
+  - category: "dining"
+    value: 2
+    unit: "percent"
+    note: "Restaurants, takeout and eligible delivery services, including restaurant orders on Instacart powered by Uber Eats"
+  - category: "gas"
+    value: 2
+    unit: "percent"
+    note: "Gas stations"
+  - category: "streaming"
+    value: 2
+    unit: "percent"
+    note: "Select streaming services"
+  - category: "everything_else"
+    value: 1
+    unit: "percent"
+signup_bonus:
+  value: 50
+  type: "cash"
+  spend_requirement: 0
+  timeframe_months: 0
+  note: "$50 Instacart credit loaded to your Instacart account upon approval; not valid on restaurant orders, alcohol, gift cards, prescriptions, fees, taxes or tips. One new cardmember bonus per Instacart account"
+apr:
+  regular:
+    min: 18.49
+    max: 27.99
+benefits:
+  - name: "Chase Pay Over Time"
+    value: 0
+    description: "Split eligible purchases of $100 or more into 3 to 24 month plans for a fixed monthly fee instead of interest"
+    frequency: "ongoing"
+    category: "shopping"
+our_take: >
+  If you order groceries through Instacart most weeks, this no-annual-fee
+  card pays 5% cash back on Instacart.com and app purchases, including the
+  Instacart+ membership, on the first $6,000 a year. Past that cap the rate
+  falls to 1%, a limit Chase added in 2025, so the 5% tops out at $300 a year.
+  You also earn 5% on Chase Travel bookings, 2% at restaurants, gas stations
+  and select streaming services, and 1% elsewhere. The welcome offer is modest:
+  a $50 Instacart credit on approval with no spending requirement. Rewards are
+  true cash back, redeemable as a statement credit or direct deposit with no
+  minimum, and there is no foreign transaction fee. Outside Instacart it is an
+  ordinary 1% to 2% card, so it works best as a dedicated grocery delivery
+  card rather than an everyday one.

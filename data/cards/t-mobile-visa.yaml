@@ -1,0 +1,58 @@
+name: "T-Mobile Visa"
+bank: "Capital One"
+slug: "t-mobile-visa"
+image: "t-mobile-visa.png"
+accepting_applications: true
+category: "cashback"
+annual_fee: 0
+reward_type: "cashback"
+network: "visa"
+foreign_transaction_fee: false
+apply_link: https://www.capitalone.com/credit-cards/t-mobile/
+tags:
+  - cashback
+  - rewards
+rewards:
+  # The 5% covers hardware only. Wireless service, device installment (EIP)
+  # payments and fees are excluded and earn the base 2%, so do not read this
+  # as a rate on the monthly phone bill.
+  - category: "phone"
+    value: 5
+    unit: "percent"
+    note: "Phones, devices and accessories bought at T-Mobile.com, in the T-Life app, and at T-Mobile stores and authorized retailers. Wireless service, device installment payments and fees are excluded and earn 2%"
+    merchant_specific: true
+    merchant_gate: [t-mobile]
+  - category: "everything_else"
+    value: 2
+    unit: "percent"
+    note: "Earned as T-Mobile Rewards, redeemable only toward your T-Mobile wireless bill or T-Mobile phones, devices and accessories"
+# No signup_bonus block: Capital One lists no public welcome offer.
+apr:
+  regular:
+    min: 18.99
+    max: 28.99
+benefits:
+  - name: "T-Mobile AutoPay Discount"
+    value: 0
+    description: "The only credit card eligible for T-Mobile's AutoPay discount, $5 per line per month on up to eight lines on eligible postpaid plans. Customers already receiving the discount through a debit card or bank account do not get an additional discount"
+    frequency: "monthly"
+    category: "shopping"
+    merchants:
+      - t-mobile
+  - name: "Rewards Never Expire"
+    value: 0
+    description: "T-Mobile Rewards do not expire for the life of the account, though unredeemed rewards may be lost if the card account is closed"
+    frequency: "ongoing"
+    category: "shopping"
+our_take: >
+  This card only makes sense for T-Mobile postpaid customers, who are the
+  only people allowed to apply. It earns 2% back on every purchase and 5% on
+  phones, devices and accessories bought from T-Mobile, with no annual fee and
+  no foreign transaction fee. It is also the only credit card that keeps
+  T-Mobile's AutoPay discount of $5 per line, which other credit cards lost in
+  October 2025. The big catch is redemption: rewards come as T-Mobile Rewards
+  that can only pay your wireless bill or buy T-Mobile hardware, so this is
+  not true cash back. The 5% rate also excludes the monthly service bill and
+  device installment payments, which earn 2%. There is no welcome bonus. If
+  you would rather have flexible cash, a standard 2% card paired with a debit
+  card on AutoPay gets you most of the way there.

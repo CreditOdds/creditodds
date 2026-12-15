@@ -6,6 +6,8 @@ aliases:
 categories:
   - groceries
 website: "https://www.instacart.com"
+co_brand_cards:
+  - instacart-mastercard
 intro: |
   Instacart is the largest U.S. grocery delivery and pickup marketplace, partnering
   with Costco, Wegmans, ALDI, Publix, and many regional chains. Orders placed through
