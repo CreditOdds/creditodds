@@ -5,6 +5,8 @@ aliases:
 categories:
   - dining
 website: "https://www.doordash.com"
+co_brand_cards:
+  - doordash-rewards-mastercard
 intro: |
   DoorDash is the largest U.S. food-delivery service by market share, covering both
   restaurant delivery and (via DashMart and grocery partners) household goods. Restaurant

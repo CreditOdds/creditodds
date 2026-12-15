@@ -1,0 +1,99 @@
+name: "DoorDash Rewards Mastercard"
+bank: "Chase"
+slug: "doordash-rewards-mastercard"
+image: "doordash-rewards-mastercard.png"
+accepting_applications: true
+category: "cashback"
+annual_fee: 0
+reward_type: "cashback"
+network: "mastercard"
+foreign_transaction_fee: false
+apply_link: https://creditcards.chase.com/cash-back-credit-cards/doordash
+tags:
+  - cashback
+  - dining
+rewards:
+  - category: "dining"
+    value: 4
+    unit: "percent"
+    note: "DoorDash and Caviar orders of every type (restaurants, groceries, retail and more) placed directly on their sites and apps; no earning cap. DashPass subscription fees are excluded"
+    merchant_specific: true
+    merchant_gate: [doordash]
+  - category: "dining"
+    value: 3
+    unit: "percent"
+    note: "Dining purchased directly from a restaurant"
+  - category: "groceries"
+    value: 2
+    unit: "percent"
+    note: "Grocery stores, online or in-store"
+  - category: "everything_else"
+    value: 1
+    unit: "percent"
+# No signup_bonus block: the new cardmember offer is a free year of DashPass,
+# not cash or points, so it is modeled as a one-time benefit below.
+apr:
+  regular:
+    min: 18.49
+    max: 27.99
+benefits:
+  - name: "Free Year of DashPass"
+    value: 96
+    description: "New cardmembers receive 12 months of complimentary DashPass ($96 value) upon approval, for the primary cardmember and up to one authorized user. Auto-renews at $96 per year unless cancelled"
+    frequency: "one_time"
+    category: "dining"
+    merchants:
+      - doordash
+  - name: "DashPass Anniversary Bonus"
+    value: 96
+    description: "Spend at least $10,000 on the card in an anniversary year to receive another 12 months of complimentary DashPass ($96 value). Without that spend, DashPass renews at the paid rate"
+    frequency: "annual"
+    category: "dining"
+    merchants:
+      - doordash
+  - name: "Monthly 10% Off DoorDash Order"
+    value: 10
+    value_unit: "percent"
+    description: "10% off one convenience, grocery, alcohol, retail or DashMart order on DoorDash each calendar month, up to $15 off per order, through March 31, 2027. Not valid on Caviar"
+    frequency: "monthly"
+    category: "dining"
+    merchants:
+      - doordash
+  - name: "Purchase Protection"
+    value: 0
+    description: "Covers eligible new purchases for 120 days from the purchase date against damage or theft, up to $500 per item"
+    frequency: "ongoing"
+    category: "protection"
+  - name: "Extended Warranty Protection"
+    value: 0
+    description: "Extends the manufacturer's U.S. warranty by an additional year on eligible warranties of three years or less"
+    frequency: "ongoing"
+    category: "protection"
+  - name: "Trip Cancellation/Interruption Insurance"
+    value: 0
+    description: "Reimburses up to $1,500 per covered traveler and $6,000 per trip for prepaid, non-refundable travel expenses when a trip is cancelled or cut short for a covered reason"
+    frequency: "ongoing"
+    category: "travel"
+  - name: "Auto Rental Collision Damage Waiver"
+    value: 0
+    description: "Covers theft and collision damage for most rental cars when you decline the rental company's coverage; secondary to your personal insurance in the U.S."
+    frequency: "ongoing"
+    category: "travel"
+  - name: "Cell Phone Protection"
+    value: 0
+    description: "Secondary coverage against covered theft or damage for phones on a monthly bill paid with the card"
+    frequency: "ongoing"
+    category: "protection"
+our_take: >
+  For regular DoorDash and Caviar customers, this no-annual-fee card earns an
+  uncapped 4% cash back on every type of order placed on those apps, plus 3%
+  on dining bought directly from restaurants and 2% at grocery stores. Instead
+  of a cash bonus, new cardmembers get a free year of DashPass, worth $96, and
+  can earn another year each anniversary by spending $10,000 on the card.
+  There is also 10% off one grocery, convenience or retail DoorDash order a
+  month, up to $15, through March 2027. Protections are better than most
+  no-fee cards offer, with purchase protection, extended warranty, trip
+  cancellation coverage and cell phone protection. The catches: DashPass
+  auto-renews at $96 a year once the free period ends, everything outside
+  food earns just 1%, and several general cash back cards match its 3% dining
+  rate.

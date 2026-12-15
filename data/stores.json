@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:59:54.274Z",
+  "generated_at": "2026-12-15T21:58:33.962Z",
   "count": 1128,
   "stores": [
     {
@@ -4579,6 +4579,9 @@
         "dining"
       ],
       "website": "https://www.doordash.com",
+      "co_brand_cards": [
+        "doordash-rewards-mastercard"
+      ],
       "intro": "DoorDash is the largest U.S. food-delivery service by market share, covering both\nrestaurant delivery and (via DashMart and grocery partners) household goods. Restaurant\norders code as dining/restaurants on every card we track, and several cards specifically\ncall out DoorDash for elevated dining bonuses or DashPass perks. DashMart and\ngrocery-partner orders typically code as the underlying merchant rather than as dining.\n"
     },
     {
@@ -7638,6 +7641,9 @@
         "groceries"
       ],
       "website": "https://www.instacart.com",
+      "co_brand_cards": [
+        "instacart-mastercard"
+      ],
       "intro": "Instacart is the largest U.S. grocery delivery and pickup marketplace, partnering\nwith Costco, Wegmans, ALDI, Publix, and many regional chains. Orders placed through\nthe Instacart app or instacart.com generally code as groceries on most cards, but\nsome banks classify the charge as the underlying merchant — worth confirming on\na small order before relying on a 6% grocery card. Several premium cards (Sapphire\nReserve, Venture X) include Instacart+ memberships and statement credits.\n"
     },
     {
