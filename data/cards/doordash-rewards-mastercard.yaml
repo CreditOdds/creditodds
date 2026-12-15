@@ -46,15 +46,15 @@ benefits:
       - doordash
   - name: "DashPass Anniversary Bonus"
     value: 96
-    description: "Complimentary 12 months of DashPass ($96 value) each anniversary year in which you spend at least $10,000 on the card"
+    description: "Spend at least $10,000 on the card in an anniversary year to receive another 12 months of complimentary DashPass ($96 value). Without that spend, DashPass renews at the paid rate"
     frequency: "annual"
     category: "dining"
     merchants:
       - doordash
   - name: "Monthly 10% Off DoorDash Order"
-    value: 180
-    value_per_cycle: 15
-    description: "10% off one convenience, grocery, alcohol, retail or DashMart order on DoorDash each calendar month, up to $15 off per month, through March 31, 2027. Not valid on Caviar"
+    value: 10
+    value_unit: "percent"
+    description: "10% off one convenience, grocery, alcohol, retail or DashMart order on DoorDash each calendar month, up to $15 off per order, through March 31, 2027. Not valid on Caviar"
     frequency: "monthly"
     category: "dining"
     merchants:
@@ -84,11 +84,6 @@ benefits:
     description: "Secondary coverage against covered theft or damage for phones on a monthly bill paid with the card"
     frequency: "ongoing"
     category: "protection"
-  - name: "World Elite Mastercard Benefits"
-    value: 0
-    description: "World Elite Concierge available 24/7 and access to Mastercard Priceless Experiences"
-    frequency: "ongoing"
-    category: "lifestyle"
 our_take: >
   For regular DoorDash and Caviar customers, this no-annual-fee card earns an
   uncapped 4% cash back on every type of order placed on those apps, plus 3%

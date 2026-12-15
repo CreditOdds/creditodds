@@ -51,12 +51,6 @@ apr:
   regular:
     min: 18.49
     max: 27.99
-benefits:
-  - name: "Chase Pay Over Time"
-    value: 0
-    description: "Split eligible purchases of $100 or more into 3 to 24 month plans for a fixed monthly fee instead of interest"
-    frequency: "ongoing"
-    category: "shopping"
 our_take: >
   If you order groceries through Instacart most weeks, this no-annual-fee
   card pays 5% cash back on Instacart.com and app purchases, including the
