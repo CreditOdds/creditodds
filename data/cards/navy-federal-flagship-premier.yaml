@@ -3,6 +3,7 @@ bank: "Navy Federal"
 slug: "navy-federal-flagship-premier"
 accepting_applications: true
 category: "travel"
+image: "navy-federal-flagship-premier.png"
 release_date: "2026-09-10"
 annual_fee: 95
 reward_type: "points"
