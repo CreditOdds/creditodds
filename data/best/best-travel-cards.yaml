@@ -1,93 +1,87 @@
 # ============================================================
-# Best Travel Credit Cards — Ranking Reasoning (2026-12-02)
+# Best Travel Credit Cards — Ranking Reasoning (2026-12-16)
 # Consensus of: GPT, Gemini, Claude (borda count)
 # ============================================================
 #
-# #1 chase-sapphire-preferred (Best Overall)  [GPT #2, Gemini #1, Claude #1]
+# #1 chase-sapphire-preferred (Best Overall)  [GPT #3, Gemini #1, Claude #1]
 #   The Chase Sapphire Preferred stands out for its robust rewards structure
-#   and valuable travel benefits, making it an excellent choice for both
-#   casual and frequent travelers. Its high earning potential on travel and
-#   dining, combined with a generous signup bonus, solidifies its position as
-#   the top travel credit card.
+#   and valuable travel benefits, making it an excellent choice for travelers.
+#   Its high earning potential on travel and dining, combined with a strong
+#   signup bonus, solidifies its position as the best overall card.
 #
-# #2 chase-sapphire-reserve (Best Premium)  [GPT #1, Gemini #3, Claude #4]
-#   The Chase Sapphire Reserve offers premium travel benefits and a high
-#   rewards rate, particularly for travel and dining. Its substantial signup
-#   bonus and extensive perks, such as access to airport lounges and travel
-#   insurance, justify the higher annual fee for frequent travelers.
+# #2 capital-one-venture-x (Best Premium)  [GPT #2, Gemini #2, Claude #2]
+#   The Capital One Venture X Rewards card is designed for premium travelers,
+#   offering high rewards rates and extensive travel perks. Its generous bonus
+#   structure and valuable benefits justify the higher annual fee, placing it
+#   prominently in our rankings.
 #
-# #3 capital-one-venture-x (Best for Luxury Travel)  [GPT #3, Gemini #2, Claude #5]
-#   The Capital One Venture X Rewards card excels with its high rewards rate
-#   on travel and entertainment, making it ideal for luxury travelers. The
-#   generous signup bonus and comprehensive travel benefits, including access
-#   to exclusive lounges, enhance its overall value.
+# #3 chase-sapphire-reserve (Best for Luxury Travel)  [GPT #1, Gemini #5, Claude #3]
+#   The Chase Sapphire Reserve is tailored for luxury travelers, providing
+#   exceptional rewards on travel and dining, along with premium benefits like
+#   access to airport lounges. Its high signup bonus and comprehensive travel
+#   protections justify its top-tier ranking.
 #
-# #4 citi-strata-premier  [GPT #6, Gemini #5, Claude #2]
-#   The Citi Strata Premier card provides excellent rewards for travel-related
-#   expenses, particularly through its travel portal. Its low annual fee and
-#   solid earning potential on various categories make it a valuable option
-#   for travelers looking to maximize their rewards.
+# #4 citi-strata-premier  [GPT #6, Gemini #3, Claude #4]
+#   The Citi Strata Premier card offers strong rewards for travel-related
+#   purchases, particularly through Citi's travel portal. Its competitive
+#   bonus and reasonable annual fee make it a solid option for travelers
+#   looking to maximize their rewards.
 #
-# #5 american-express-gold-card (Best for Dining)  [GPT #4, Gemini #4, Claude #6]
-#   The American Express Gold Card is particularly advantageous for food
-#   enthusiasts, offering high rewards rates on dining and grocery purchases.
-#   Its substantial signup bonus and flexible redemption options make it a
-#   strong contender for those who prioritize dining rewards.
+# #5 american-express-gold-card  [GPT #5, Gemini #4, Claude #6]
+#   The American Express Gold card excels in dining and grocery rewards,
+#   appealing to food enthusiasts and frequent shoppers. Its substantial
+#   signup bonus and flexible rewards structure contribute to its favorable
+#   ranking among travel cards.
 #
-# #6 wells-fargo-autograph (Best No-Fee)  [GPT #8, Gemini #6, Claude #3]
-#   The Wells Fargo Autograph card offers a compelling rewards structure
-#   without an annual fee, making it an attractive option for budget-conscious
-#   travelers. Its versatile earning categories allow cardholders to maximize
-#   rewards on everyday spending.
+# #6 citi-strata-elite  [GPT #4, Gemini #8, Claude #5]
+#   The Citi Strata Elite card offers high rewards rates for travel purchases,
+#   particularly through Citi's travel portal. Its premium features and
+#   substantial signup bonus position it well for frequent travelers.
 #
-# #7 citi-strata-elite (Best for High Earners)  [GPT #5, Gemini #8, Claude #7]
-#   The Citi Strata Elite card is designed for high spenders, offering
-#   exceptional rewards rates on travel bookings. Its premium benefits and
-#   substantial signup bonus cater to frequent travelers who can take full
-#   advantage of its earning potential.
+# #7 capital-one-venture-rewards  [GPT #9, Gemini #7, Claude #7]
+#   The Capital One Venture Rewards card provides a straightforward rewards
+#   structure with a solid signup bonus. Its competitive earning rates on
+#   travel purchases make it a valuable option for those looking to earn
+#   rewards without a high annual fee.
 #
-# #8 capital-one-venture-rewards  [GPT #7, Gemini #7, Claude #8]
-#   The Capital One Venture Rewards card is a solid choice for travelers
-#   seeking straightforward rewards. Its competitive signup bonus and flexible
-#   redemption options make it appealing for those who want to earn miles
-#   without complex categories.
+# #8 wells-fargo-autograph (Best No-Fee)  [GPT #10, Gemini #6, Claude #8]
+#   The Wells Fargo Autograph card is an excellent choice for those seeking a
+#   no-annual-fee option with solid rewards. Its versatile earning categories
+#   and low barrier to entry make it appealing for casual travelers.
 #
-# #9 us-bank-altitude-go-visa-signature (Best for Beginners)  [GPT #9, Gemini #9, Claude #9]
-#   The US Bank Altitude Go Visa Signature card is ideal for those new to
-#   travel rewards, offering a straightforward rewards structure and no annual
-#   fee. Its high earning rate on dining makes it a great entry point for
-#   beginners looking to earn rewards on everyday purchases.
+# #9 us-bank-altitude-go-visa-signature (Best for Beginners)  [GPT #11, Gemini #11, Claude #9]
+#   The US Bank Altitude Go Visa Signature card is ideal for beginners,
+#   offering a simple rewards structure with no annual fee. Its high earning
+#   rate on dining and flexible redemption options make it a practical choice
+#   for those starting their rewards journey.
 #
-# #10 bank-of-america-travel-rewards  [GPT #10, Gemini #10, Claude #10]
-#   The Bank of America Travel Rewards card is a solid option for those
-#   seeking a no-fee travel card. While its rewards rate is lower than some
-#   competitors, the lack of an annual fee and a straightforward earning
-#   structure make it accessible for casual travelers.
+# #10 atmos-rewards-ascent  [GPT #8, Gemini #10, Claude #14]
+#   The Atmos Rewards Ascent card provides targeted rewards for specific
+#   airline purchases, making it a good fit for travelers who frequently fly
+#   with those airlines. Its competitive signup bonus and reasonable annual
+#   fee enhance its appeal.
 #
-# #11 atmos-rewards-ascent  [GPT #12, Gemini #12, Claude #11]
-#   The Atmos Rewards Ascent card offers a competitive signup bonus and
-#   rewards for specific airline purchases, making it a good choice for
-#   travelers who frequently fly with Alaska or Hawaiian Airlines. Its annual
-#   fee is reasonable given the potential for high rewards in targeted
-#   categories.
+# #11 atmos-rewards-summit  [GPT #7, Gemini #14, Claude #13]
+#   The Atmos Rewards Summit card offers a substantial signup bonus and
+#   rewards for airline purchases, catering to dedicated travelers. Its higher
+#   annual fee is balanced by the potential for significant rewards.
 #
-# #12 atmos-rewards-summit  [GPT #11, Gemini #13, Claude #13]
-#   The Atmos Rewards Summit card provides a substantial signup bonus and
-#   rewards for airline purchases, appealing to frequent flyers. However, its
-#   higher annual fee may deter casual travelers, placing it lower in the
-#   rankings despite its attractive features.
+# #12 bilt-palladium  [GPT #14, Gemini #9, Claude #11]
+#   The Bilt Palladium card is designed for those who want to earn rewards on
+#   rent and travel expenses. Its unique earning structure and substantial
+#   signup bonus position it as a premium option for renters and travelers
+#   alike.
 #
-# #13 bilt-palladium  [GPT #13, Gemini #11, Claude #14]
-#   The Bilt Palladium card is tailored for those who prioritize travel
-#   rewards, especially for hotel bookings. Its high annual fee is offset by
-#   the potential for significant rewards, but it may not be suitable for all
-#   travelers due to its cost.
+# #13 bank-of-america-travel-rewards  [GPT #13, Gemini #12, Claude #10]
+#   The Bank of America Travel Rewards card is a great entry-level option for
+#   those new to travel rewards. Its no-annual-fee structure and
+#   straightforward earning potential make it accessible for a wide range of
+#   consumers.
 #
-# #14 world-of-hyatt-business-credit-card  [GPT #14, Gemini #14, Claude #12]
-#   The World of Hyatt Business card is designed for loyal Hyatt customers,
-#   offering high rewards rates at Hyatt properties. Its reasonable annual fee
-#   and targeted rewards structure make it a valuable option for business
-#   travelers who frequently stay at Hyatt hotels.
+# #14 world-of-hyatt-business-credit-card  [GPT #12, Gemini #13, Claude #12]
+#   The World of Hyatt Business card is tailored for Hyatt loyalists, offering
+#   high rewards rates for hotel stays. Its reasonable annual fee and strong
+#   signup bonus make it a compelling choice for business travelers.
 #
 # ============================================================
 
@@ -96,15 +90,15 @@ slug: best-travel-cards
 title: Best Travel Credit Cards
 description: The top travel credit cards ranked by rewards, travel perks, and overall value — from premium to no-annual-fee options.
 date: "2026-03-01"
-updated_at: "2026-12-13"
+updated_at: "2026-12-16"
 seo_title: Best Travel Credit Cards of 2026
 seo_description: Compare the best travel credit cards of 2026. From Chase Sapphire Reserve to no-fee options — ranked by rewards and perks.
 intro: |
-  The best travel credit cards provide a mix of lucrative rewards and essential travel benefits, catering to frequent flyers and occasional travelers alike. Our rankings consider factors such as signup bonuses, ongoing rewards rates, annual fees, and redemption options to guide you in selecting the ideal card for your travel aspirations.
+  The best travel credit cards offer a blend of generous rewards and valuable travel benefits, making them ideal for both frequent travelers and those planning occasional getaways. Our rankings evaluate factors such as signup bonuses, ongoing rewards rates, annual fees, and redemption flexibility to help you choose the perfect card for your travel needs.
 
 panel:
   method: borda
-  generated_at: "2026-12-02"
+  generated_at: "2026-12-16"
   models:
     - key: openai
       label: GPT
@@ -119,98 +113,98 @@ panel:
 cards:
   - slug: chase-sapphire-preferred
     badge: Best Overall
-    highlight: Earn 75,000 points after spending $5,000 in the first 3 months. The annual fee is $95, with 5 points per dollar on all Chase Travel purchases.
+    highlight: Earn 75,000 points after spending $5,000 in the first 3 months. The annual fee is $95, with 5 points per dollar on all Chase Travel purchases and 3 points on dining and gas.
     consensus:
-      score: 41
-      ranks: { openai: 2, gemini: 1, claude: 1 }
-
-  - slug: chase-sapphire-reserve
-    badge: Best Premium
-    highlight: Receive 100,000 points after spending $6,000 in the first 3 months. The annual fee is $795, with 8 points per dollar on travel booked through the Chase Travel portal.
-    consensus:
-      score: 37
-      ranks: { openai: 1, gemini: 3, claude: 4 }
+      score: 40
+      ranks: { openai: 3, gemini: 1, claude: 1 }
 
   - slug: capital-one-venture-x
-    badge: Best for Luxury Travel
-    highlight: Get 75,000 miles after spending $4,000 in the first 3 months. The annual fee is $395, with 10 points per dollar on hotels booked through the Capital One Travel portal.
+    badge: Best Premium
+    previous_rank: 3
+    highlight: Receive 75,000 miles after spending $4,000 in the first 3 months. The annual fee is $395, offering 10 points per dollar on hotels booked through the Capital One portal and 5 points on flights.
     consensus:
-      score: 35
-      ranks: { openai: 3, gemini: 2, claude: 5 }
+      score: 39
+      ranks: { openai: 2, gemini: 2, claude: 2 }
+
+  - slug: chase-sapphire-reserve
+    badge: Best for Luxury Travel
+    previous_rank: 2
+    highlight: Get 100,000 points after spending $6,000 in the first 3 months. The annual fee is $795, with 8 points per dollar on travel booked through the Chase portal and 3 points on dining.
+    consensus:
+      score: 36
+      ranks: { openai: 1, gemini: 5, claude: 3 }
 
   - slug: citi-strata-premier
-    previous_rank: 5
-    highlight: Receive 60,000 points after spending $4,000 in the first 3 months. The annual fee is $95, with 10 points per dollar on hotels and car rentals booked through Citi Travel.
+    highlight: Earn 60,000 points after spending $4,000 in the first 3 months. The annual fee is $95, with 10 points per dollar on hotels and car rentals booked through Citi Travel.
     consensus:
       score: 32
-      ranks: { openai: 6, gemini: 5, claude: 2 }
+      ranks: { openai: 6, gemini: 3, claude: 4 }
 
   - slug: american-express-gold-card
-    badge: Best for Dining
-    previous_rank: 4
-    highlight: Earn 100,000 points after spending $8,000 in the first 6 months. The annual fee is $325, with 4 points per dollar on dining and groceries.
+    highlight: Receive 100,000 points after spending $8,000 in the first 6 months. The annual fee is $325, with 4 points per dollar on dining and groceries, capped at $50,000 annually.
     consensus:
-      score: 31
-      ranks: { openai: 4, gemini: 4, claude: 6 }
+      score: 30
+      ranks: { openai: 5, gemini: 4, claude: 6 }
+
+  - slug: citi-strata-elite
+    previous_rank: 7
+    highlight: Get 75,000 points after spending $6,000 in the first 3 months. The annual fee is $595, with 12 points per dollar on hotels and car rentals booked through Citi Travel.
+    consensus:
+      score: 28
+      ranks: { openai: 4, gemini: 8, claude: 5 }
+
+  - slug: capital-one-venture-rewards
+    previous_rank: 8
+    highlight: Earn 75,000 miles after spending $4,000 in the first 3 months. The annual fee is $95, with 5 points per dollar on hotels booked through the Capital One portal.
+    consensus:
+      score: 22
+      ranks: { openai: 9, gemini: 7, claude: 7 }
 
   - slug: wells-fargo-autograph
     badge: Best No-Fee
-    previous_rank: 8
-    highlight: Receive 20,000 points after spending $1,000 in the first 3 months. There is no annual fee, with 3 points per dollar on dining, travel, gas, and more.
-    consensus:
-      score: 28
-      ranks: { openai: 8, gemini: 6, claude: 3 }
-
-  - slug: citi-strata-elite
-    badge: Best for High Earners
     previous_rank: 6
-    highlight: Get 75,000 points after spending $6,000 in the first 3 months. The annual fee is $595, with 12 points per dollar on hotels and car rentals booked through Citi Travel.
+    highlight: Earn 20,000 points after spending $1,000 in the first 3 months. This card has no annual fee, offering 3 points per dollar on dining, travel, gas, and more.
     consensus:
-      score: 25
-      ranks: { openai: 5, gemini: 8, claude: 7 }
-
-  - slug: capital-one-venture-rewards
-    previous_rank: 7
-    highlight: Earn 75,000 miles after spending $4,000 in the first 3 months. The annual fee is $95, with 5 points per dollar on hotels and car rentals booked through the Capital One Travel portal.
-    consensus:
-      score: 23
-      ranks: { openai: 7, gemini: 7, claude: 8 }
+      score: 21
+      ranks: { openai: 10, gemini: 6, claude: 8 }
 
   - slug: us-bank-altitude-go-visa-signature
     badge: Best for Beginners
-    highlight: Earn 20,000 points after spending $1,000 in the first 3 months. There is no annual fee, with 4 points per dollar on dining up to $2,000 per quarter.
+    highlight: Earn 20,000 points after spending $1,000 in the first 3 months. This card has no annual fee, with 4 points per dollar on dining up to $2,000 per quarter.
     consensus:
-      score: 18
-      ranks: { openai: 9, gemini: 9, claude: 9 }
-
-  - slug: bank-of-america-travel-rewards
-    highlight: Get 25,000 points after spending $1,000 in the first 3 months. There is no annual fee, with 1.5 points per dollar on all purchases.
-    consensus:
-      score: 15
-      ranks: { openai: 10, gemini: 10, claude: 10 }
+      score: 14
+      ranks: { openai: 11, gemini: 11, claude: 9 }
 
   - slug: atmos-rewards-ascent
-    previous_rank: 12
-    highlight: Earn 70,000 points after spending $2,500 in the first 3 months. The annual fee is $95, with 3 points per dollar on Alaska and Hawaiian Airlines purchases.
+    previous_rank: 11
+    highlight: Get 70,000 points after spending $2,500 in the first 3 months. The annual fee is $95, with 3 points per dollar on Alaska and Hawaiian Airlines purchases.
     consensus:
-      score: 10
-      ranks: { openai: 12, gemini: 12, claude: 11 }
+      score: 13
+      ranks: { openai: 8, gemini: 10, claude: 14 }
 
   - slug: atmos-rewards-summit
-    previous_rank: 11
-    highlight: Receive 80,000 points after spending $4,000 in the first 3 months. The annual fee is $395, with 3 points per dollar on Alaska and Hawaiian Airlines purchases.
+    previous_rank: 12
+    highlight: Earn 80,000 points after spending $4,000 in the first 3 months. The annual fee is $395, with 3 points per dollar on Alaska and Hawaiian Airlines purchases.
     consensus:
-      score: 8
-      ranks: { openai: 11, gemini: 13, claude: 13 }
+      score: 11
+      ranks: { openai: 7, gemini: 14, claude: 13 }
 
   - slug: bilt-palladium
-    highlight: Get 50,000 points after spending $4,000 in the first 3 months. The annual fee is $495, with 4 points per dollar on hotels booked through Bilt Travel.
+    previous_rank: 13
+    highlight: Receive 50,000 points after spending $4,000 in the first 3 months. The annual fee is $495, with 4 points per dollar on hotels booked through Bilt Travel.
     consensus:
-      score: 7
-      ranks: { openai: 13, gemini: 11, claude: 14 }
+      score: 11
+      ranks: { openai: 14, gemini: 9, claude: 11 }
+
+  - slug: bank-of-america-travel-rewards
+    previous_rank: 10
+    highlight: Receive 25,000 points after spending $1,000 in the first 3 months. This card has no annual fee, offering 1.5 points per dollar on all purchases.
+    consensus:
+      score: 10
+      ranks: { openai: 13, gemini: 12, claude: 10 }
 
   - slug: world-of-hyatt-business-credit-card
-    highlight: Earn 70,000 points after spending $7,000 in the first 3 months. The annual fee is $199, with 4 points per dollar at Hyatt hotels.
+    highlight: Get 70,000 points after spending $7,000 in the first 3 months. The annual fee is $199, with 4 points per dollar at Hyatt hotels.
     consensus:
-      score: 5
-      ranks: { openai: 14, gemini: 14, claude: 12 }
+      score: 8
+      ranks: { openai: 12, gemini: 13, claude: 12 }

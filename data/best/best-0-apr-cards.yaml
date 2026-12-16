@@ -1,32 +1,36 @@
 # ============================================================
-# Best 0% APR Credit Cards — Ranking Reasoning (2026-12-02)
-# Consensus of: GPT, Gemini, Claude (borda count)
+# Best 0% APR Credit Cards — Ranking Reasoning (2026-12-16)
+# Consensus of: GPT, Gemini (borda count)
 # ============================================================
 #
-# #1 us-bank-shield (Best Overall)  [GPT #1, Gemini #1, Claude #1]
-#   This card stands out for its long 0% intro APR period and generous rewards
-#   on travel bookings, making it ideal for those looking to finance larger
-#   purchases while earning rewards.
+# #1 us-bank-shield (Best Overall)  [GPT #2, Gemini #1]
+#   With a lengthy 21-month 0% intro APR period and strong travel rewards, the
+#   US Bank Shield stands out as the top choice. Its combination of benefits
+#   and lack of an annual fee makes it an excellent option for those looking
+#   to manage expenses effectively.
 #
-# #2 bankamericard (Best Value)  [GPT #2, Gemini #2, Claude #2]
-#   With a competitive intro APR period and no annual fee, this card is a
-#   solid choice for users seeking to manage their finances without added
-#   costs.
+# #2 bankamericard (Best No-Fee)  [GPT #1, Gemini #2]
+#   The BankAmericard provides a solid 0% intro APR period without any annual
+#   fee, making it an attractive option for those focused on cost-effective
+#   debt management. Its straightforward structure appeals to users looking
+#   for simplicity in their credit card experience.
 #
-# #3 wells-fargo-reflect  [GPT #3, Gemini #3, Claude #3]
-#   This card offers a lengthy 0% intro APR period, making it a practical
-#   option for those looking to pay down existing debt or make significant
-#   purchases without interest.
+# #3 wells-fargo-reflect  [GPT #3, Gemini #3]
+#   With a competitive 21-month 0% intro APR period and no annual fee, the
+#   Wells Fargo Reflect card is a strong contender for those seeking to manage
+#   their finances. Its straightforward terms make it a reliable choice for
+#   consumers.
 #
-# #4 citi-simplicity-card  [GPT #4, Gemini #4, Claude #5]
-#   While it has a shorter intro APR period compared to others, its
-#   straightforward terms and lack of fees make it a reliable choice for users
-#   who prioritize simplicity.
+# #4 citi-simplicity-card  [GPT #4, Gemini #4]
+#   The Citi Simplicity card offers a solid 18-month 0% intro APR period,
+#   making it a practical option for those looking to pay off debt. Its lack
+#   of an annual fee and straightforward terms enhance its appeal.
 #
-# #5 citi-diamond-preferred  [GPT #5, Gemini #5, Claude #4]
-#   This card is particularly beneficial for balance transfers, providing a
-#   longer interest-free period for that purpose, although its shorter
-#   purchase intro period may not appeal to everyone.
+# #5 citi-diamond-preferred  [GPT #5, Gemini #5]
+#   The Citi Diamond Preferred card provides a good balance of 0% intro APR
+#   periods for both purchases and balance transfers, although the shorter
+#   duration for purchases may limit its appeal. Nonetheless, its lack of an
+#   annual fee makes it a viable option for consumers.
 #
 # ============================================================
 
@@ -35,15 +39,15 @@ slug: best-0-apr-cards
 title: Best 0% APR Credit Cards
 description: The best 0% intro APR credit cards for purchases and balance transfers, all with no annual fee.
 date: "2026-03-01"
-updated_at: "2026-12-13"
+updated_at: "2026-12-16"
 seo_title: Best 0% APR Credit Cards of 2026
 seo_description: Compare the best 0% intro APR credit cards of 2026. Up to 24 months of 0% APR on purchases and balance transfers.
 intro: |
-  0% intro APR credit cards provide an excellent opportunity to manage expenses and consolidate debt without accruing interest for an extended period. With no annual fees, these cards enhance financial flexibility and simplify repayment strategies.
+  0% intro APR credit cards are a smart choice for managing expenses and consolidating debt without interest for an extended period. With no annual fees, these cards offer financial flexibility and straightforward repayment options.
 
 panel:
   method: borda
-  generated_at: "2026-12-02"
+  generated_at: "2026-12-16"
   models:
     - key: openai
       label: GPT
@@ -51,40 +55,36 @@ panel:
     - key: gemini
       label: Gemini
       model: gemini-3.5-flash
-    - key: claude
-      label: Claude
-      model: claude-haiku-4-5-20251001
 
 cards:
   - slug: us-bank-shield
     badge: Best Overall
-    highlight: The US Bank Shield offers a 0% intro APR on purchases and balance transfers for 21 months, with no annual fee and 4% back on prepaid travel bookings through the U.S. Bank Travel Rewards Center.
+    highlight: The US Bank Shield offers 0% intro APR on purchases and balance transfers for 21 months, with no annual fee and 4% back on prepaid travel bookings through the U.S. Bank Travel Rewards Center.
     consensus:
-      score: 18
-      ranks: { openai: 1, gemini: 1, claude: 1 }
+      score: 9
+      ranks: { openai: 2, gemini: 1 }
 
   - slug: bankamericard
-    badge: Best Value
-    highlight: The BankAmericard features a 0% intro APR on purchases and balance transfers for 21 months, with no annual fee.
+    badge: Best No-Fee
+    highlight: The BankAmericard features 0% intro APR on purchases and balance transfers for 21 months, with no annual fee.
     consensus:
-      score: 15
-      ranks: { openai: 2, gemini: 2, claude: 2 }
+      score: 9
+      ranks: { openai: 1, gemini: 2 }
 
   - slug: wells-fargo-reflect
-    highlight: The Wells Fargo Reflect provides a 0% intro APR on purchases and balance transfers for 21 months, with no annual fee.
+    highlight: The Wells Fargo Reflect offers 0% intro APR on purchases and balance transfers for 21 months, with no annual fee.
     consensus:
-      score: 12
-      ranks: { openai: 3, gemini: 3, claude: 3 }
+      score: 6
+      ranks: { openai: 3, gemini: 3 }
 
   - slug: citi-simplicity-card
-    highlight: The Citi Simplicity card has a 0% intro APR on purchases and balance transfers for 18 months, with no annual fee.
+    highlight: The Citi Simplicity card provides 0% intro APR on purchases and balance transfers for 18 months, with no annual fee.
     consensus:
-      score: 8
-      ranks: { openai: 4, gemini: 4, claude: 5 }
+      score: 4
+      ranks: { openai: 4, gemini: 4 }
 
   - slug: citi-diamond-preferred
-    highlight: The Citi Diamond Preferred offers a 0% intro APR on purchases for 12 months and balance transfers for 21 months, with no annual fee.
+    highlight: The Citi Diamond Preferred features 0% intro APR on purchases for 12 months and balance transfers for 21 months, with no annual fee.
     consensus:
-      score: 7
-      ranks: { openai: 5, gemini: 5, claude: 4 }
-
+      score: 2
+      ranks: { openai: 5, gemini: 5 }
