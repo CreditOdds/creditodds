@@ -13,17 +13,17 @@ rewards:
   - category: "amazon"
     value: 5
     unit: "percent"
-    note: "Amazon and Whole Foods Market (In-Store Code required) with an eligible Prime membership; no 5% without Prime"
+    note: "Eligible Amazon.com and participating Whole Foods Market purchases with Prime. Whole Foods requires the In-Store Code. Amazon Pay and promotional financing purchases are excluded."
 benefits:
   - name: "0% APR Equal Monthly Payments"
     value: 0
     description: "6 months on Amazon purchases $50–$299.99, 12 months on $300+, 24 months on select purchases"
-  - name: "10%+ back limited-time offers"
+  - name: "Limited-time bonus rewards"
     value: 0
-    description: "Rotating selection of items and categories on Amazon for eligible Prime cardmembers"
-  - name: "Amazon-only acceptance"
+    description: "Eligible Prime cardmembers can earn extra rewards on select items. Check the product page or checkout for the rate."
+  - name: "Limited acceptance"
     value: 0
-    description: "Closed-loop store card usable at Amazon.com, select physical Amazon stores, Whole Foods Market (via in-store code), and merchants accepting Amazon Pay"
+    description: "Closed-loop store card usable at Amazon.com, select physical Amazon stores, Whole Foods Market (via in-store code), and participating Amazon Pay merchants"
 signup_bonus:
   value: 0
   type: "cash"
@@ -32,19 +32,16 @@ signup_bonus:
   note: "Amazon Gift Card instantly added to Amazon wallet upon approval; amount shown after sign-in"
 apr:
   regular:
-    min: 29.49
-    max: 29.49
+    min: 29.74
+    max: 29.74
 apply_link: https://www.amazon.com/Synchrony-Bank-Amazon-com-Store-Card/dp/B008A0GNA8
 foreign_transaction_fee: false
 our_take: >
-  The Amazon Store card pays 5% back at Amazon and Whole Foods Market, but
-  only if you hold an eligible Prime membership; without Prime there is no 5%
-  at all. Its other draw is equal monthly payment financing at 0% APR: 6
-  months on Amazon purchases from $50 to $299.99, 12 months on $300 or more,
-  and 24 months on select purchases. The big limitation is that it is a
-  closed-loop store card, usable only at Amazon, select Amazon stores, Whole
-  Foods Market via in-store code, and merchants accepting Amazon Pay. The
-  regular APR is a steep 29.49%, so carrying a balance outside those financing
-  plans gets expensive fast. It suits Prime members who want a no-fee Amazon
-  card or a structured payment plan, but anyone who qualifies for a
-  general-purpose card should compare it first.
+  Prime members can earn 5% back on eligible Amazon.com purchases and at
+  participating Whole Foods Market stores with the In-Store Code. Without
+  Prime, the main draw is 0% financing on qualifying Amazon.com purchases.
+  You can split $50 to $299.99 into six monthly payments, $300 or more into
+  12 payments, and select purchases into 24 payments. Choosing financing
+  means giving up the rewards on that purchase. The card has no annual fee,
+  but the regular variable APR is 29.74%. If you shop outside Amazon and
+  its participating merchants, you’ll need another way to pay.
