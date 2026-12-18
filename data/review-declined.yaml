@@ -32,6 +32,28 @@
 
 # Reward categories proposed as NEW that we decided not to add.
 rewards_added:
+  - { slug: capital-one-quicksilver-secured, category: entertainment,
+      why: "alias of the entertainment_portal row added in the 2026-12-18 triage (issue #2481)" }
+  - { slug: capital-one-quicksilverone, category: entertainment,
+      why: "alias of the entertainment_portal row added in the 2026-12-18 triage (issue #2481)" }
+  - { slug: apple-card, category: transit,
+      why: "single Apple Pay partner merchant; already covered by the merchant-specific online_shopping row and its note (issue #2481)" }
+  - { slug: apple-card, category: dining,
+      why: "single Apple Pay partner merchant; already covered by the merchant-specific online_shopping row and its note (issue #2481)" }
+  - { slug: apple-card, category: drugstores,
+      why: "single Apple Pay partner merchant; already covered by the merchant-specific online_shopping row and its note (issue #2481)" }
+  - { slug: apple-card, category: gas,
+      why: "single Apple Pay partner merchant; already covered by the merchant-specific online_shopping row and its note (issue #2481)" }
+  - { slug: apple-card, category: ev_charging,
+      why: "single Apple Pay partner merchant; already covered by the merchant-specific online_shopping row and its note (issue #2481)" }
+  - { slug: apple-card, category: home_improvement,
+      why: "single Apple Pay partner merchant; already covered by the merchant-specific online_shopping row and its note (issue #2481)" }
+  - { slug: apple-card, category: car_rentals,
+      why: "single Apple Pay partner merchant; already covered by the merchant-specific online_shopping row and its note (issue #2481)" }
+  - { slug: apple-card, category: travel,
+      why: "single Apple Pay partner merchant; already covered by the merchant-specific online_shopping row and its note (issue #2481)" }
+  - { slug: apple-card, category: select_clothing,
+      why: "single Apple Pay partner merchant; already covered by the merchant-specific online_shopping row and its note (issue #2481)" }
   - { slug: wells-fargo-choice-privileges-mastercard, category: cell_phone_providers,
       why: "same landline/cell phone plan 3x rate the card already models as `phone` (issue #2463)" }
   - { slug: wells-fargo-choice-privileges-select-mastercard, category: cell_phone_providers,
@@ -107,6 +129,10 @@ rewards_added:
 # Every entry below was verified still live on the issuer's page; the
 # detector could not read the earn table (JS-rendered or bot-blocked).
 rewards_removed:
+  - { slug: t-mobile-visa, category: phone,
+      why: "keep: page says 'Earn 5% in rewards on any phone, device, or accessory at T-Mobile'; the row models hardware only (issue #2481)" }
+  - { slug: venmo-credit-card, category: online_shopping,
+      why: "keep: page says '3% cash back when you pay with Venmo'; merchant_specific row (issue #2481)" }
   - { slug: wells-fargo-choice-privileges-mastercard, category: phone }
   - { slug: wells-fargo-choice-privileges-select-mastercard, category: phone }
   - { slug: apple-card, category: online_shopping }
@@ -196,6 +222,14 @@ rewards_removed:
 # number still surfaces. Covers both the review queue (base-rate decreases)
 # and the auto PR path (any other value rewrite).
 rewards_value:
+  - { slug: capital-one-savor, category: entertainment, value: 8,
+      why: "8% is Capital One Entertainment only; general entertainment is 3% per the page (2026-12-18 run, reverted)" }
+  - { slug: capital-one-savorone, category: entertainment, value: 8,
+      why: "8% is Capital One Entertainment only; general entertainment is 3% per the page (2026-12-18 run, reverted)" }
+  - { slug: capital-one-savor-student, category: entertainment, value: 8,
+      why: "8% is Capital One Entertainment only; general entertainment is 3% per the page (2026-12-18 run, reverted)" }
+  - { slug: bilt-obsidian, category: transit, value: 2,
+      why: "page says 'up to 3X Lyft'; the 2X was the adjacent 'Other travel' row (2026-12-18 run, reverted)" }
   - { slug: penfed-power-cash-rewards, category: everything_else, value: 1.5,
       why: "1.5% is the non-member rate; the YAML models the 2% Honors Advantage rate with a note, same as Pathfinder's travel/dining rows. Page re-checked 2026-10-21 (issue #2324)" }
 
