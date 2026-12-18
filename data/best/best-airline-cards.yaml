@@ -1,105 +1,111 @@
 # ============================================================
-# Best Airline Credit Cards — Ranking Reasoning (2026-12-02)
+# Best Airline Credit Cards — Ranking Reasoning (2026-12-16)
 # Consensus of: GPT, Gemini, Claude (borda count)
 # ============================================================
 #
-# #1 southwest-rapid-rewards-priority-credit-card  [GPT #2, Gemini #5, Claude #1]
-#   The Southwest Rapid Rewards Priority card offers a substantial signup
-#   bonus and high earning rates on Southwest purchases, making it a strong
-#   choice for loyal Southwest flyers. Its annual fee is justified by the
-#   valuable travel perks it provides.
+# #1 southwest-rapid-rewards-priority-credit-card (Best Overall)  [GPT #2, Gemini #1, Claude #2]
+#   The Southwest Rapid Rewards Priority card stands out for its high earning
+#   potential on Southwest purchases and a generous signup bonus. With a
+#   strong rewards structure and valuable travel perks, it offers excellent
+#   value for frequent Southwest flyers.
 #
-# #2 jetblue-plus-card (Best Overall)  [GPT #7, Gemini #2, Claude #3]
-#   The JetBlue Plus card stands out with a generous signup bonus and the
-#   highest earning rate on JetBlue purchases. Its low annual fee and
-#   additional travel benefits solidify its position as the best overall
-#   airline credit card.
+# #2 jetblue-plus-card  [GPT #5, Gemini #3, Claude #1]
+#   The JetBlue Plus card is ideal for loyal JetBlue travelers, offering a
+#   high earning rate on JetBlue purchases and a solid signup bonus. Its low
+#   annual fee further enhances its appeal, making it a strong choice for
+#   frequent flyers.
 #
-# #3 united-explorer  [GPT #5, Gemini #1, Claude #10]
-#   The United Explorer card offers a competitive signup bonus and solid
-#   earning rates on United purchases, appealing to frequent United travelers.
-#   Its annual fee is reasonable considering the travel perks included.
+# #3 united-explorer  [GPT #6, Gemini #2, Claude #3]
+#   The United Explorer card provides a balanced rewards structure with a
+#   focus on United Airlines purchases. Its competitive signup bonus and
+#   travel benefits make it a solid option for those who frequently fly with
+#   United.
 #
-# #4 delta-skymiles-reserve-american-express-card (Best Premium)  [GPT #1, Gemini #15, Claude #2]
+# #4 united-quest  [GPT #3, Gemini #7, Claude #6]
+#   The United Quest card offers a robust earning rate on United purchases and
+#   a substantial signup bonus. Although it has a higher annual fee, the
+#   additional travel perks justify the cost for dedicated United travelers.
+#
+# #5 southwest-rapid-rewards-premier-credit-card  [GPT #10, Gemini #4, Claude #4]
+#   The Southwest Rapid Rewards Premier card provides a strong signup bonus
+#   and good earning potential on Southwest purchases. Its lower annual fee
+#   compared to the Priority card makes it an attractive option for occasional
+#   Southwest flyers.
+#
+# #6 citi-aadvantage-platinum-select-world-elite-m  [GPT #9, Gemini #5, Claude #8]
+#   The Citi AAdvantage Platinum Select card is a solid choice for American
+#   Airlines travelers, offering a competitive signup bonus and decent earning
+#   rates. Its low annual fee makes it accessible for those looking to earn
+#   miles without a high cost.
+#
+# #7 delta-skymiles-platinum-american-express-card  [GPT #7, Gemini #8, Claude #7]
+#   The Delta SkyMiles Platinum card offers a generous signup bonus and strong
+#   earning potential on Delta purchases. While the annual fee is higher, the
+#   card's travel benefits make it worthwhile for frequent Delta flyers.
+#
+# #8 delta-skymiles-reserve-american-express-card (Best Premium)  [GPT #1, Gemini #13, Claude #15]
 #   The Delta SkyMiles Reserve card is designed for premium travelers,
-#   offering a high signup bonus and exclusive benefits. Although it has a
-#   higher annual fee, the rewards and perks justify the cost for frequent
-#   Delta flyers.
+#   offering a high signup bonus and exclusive benefits. Its higher annual fee
+#   is offset by the extensive perks, making it ideal for those who fly Delta
+#   frequently.
 #
-# #5 united-quest  [GPT #3, Gemini #8, Claude #7]
-#   The United Quest card provides a strong signup bonus and excellent earning
-#   rates on United purchases. Its annual fee is balanced by the valuable
-#   travel benefits, making it a solid option for United loyalists.
+# #9 southwest-rapid-rewards-plus-credit-card  [GPT #11, Gemini #9, Claude #9]
+#   The Southwest Rapid Rewards Plus card is a good entry-level option for
+#   Southwest travelers, providing a solid signup bonus and decent earning
+#   rates. Its no-frills approach and lower annual fee make it appealing for
+#   occasional flyers.
 #
-# #6 delta-skymiles-platinum-american-express-card  [GPT #4, Gemini #9, Claude #6]
-#   The Delta SkyMiles Platinum card offers a competitive signup bonus and
-#   solid earning potential on Delta purchases. Its annual fee is reasonable
-#   given the travel benefits it provides.
+# #10 delta-skymiles-gold-american-express-card  [GPT #14, Gemini #6, Claude #11]
+#   The Delta SkyMiles Gold card offers a competitive signup bonus and
+#   reasonable earning rates on Delta purchases. Its moderate annual fee makes
+#   it a practical choice for those who fly Delta a few times a year.
 #
-# #7 southwest-rapid-rewards-premier-credit-card  [GPT #6, Gemini #10, Claude #8]
-#   The Southwest Rapid Rewards Premier card offers a generous signup bonus
-#   and good earning rates on Southwest purchases. Its lower annual fee
-#   compared to the Priority version makes it an attractive option for
-#   occasional travelers.
+# #11 united-club-infinite  [GPT #4, Gemini #15, Claude #14]
+#   The United Club Infinite card is tailored for frequent United travelers,
+#   offering a high earning rate and a substantial signup bonus. However, its
+#   steep annual fee may deter casual flyers.
 #
-# #8 citi-aadvantage-platinum-select-world-elite-m  [GPT #9, Gemini #3, Claude #13]
-#   The Citi AAdvantage Platinum Select card provides a solid signup bonus and
+# #12 jetblue-card  [GPT #12, Gemini #17, Claude #5]
+#   The JetBlue card is a no-annual-fee option that provides a decent signup
+#   bonus and good earning potential on JetBlue purchases. This makes it an
+#   attractive choice for occasional travelers looking to earn rewards without
+#   upfront costs.
+#
+# #13 citi-aadvantage-executive-world-elite-masterc (Best Premium)  [GPT #8, Gemini #14, Claude #16]
+#   The Citi AAdvantage Executive card is designed for premium travelers,
+#   offering a high earning rate and a substantial signup bonus. The annual
+#   fee is high, but the extensive travel benefits make it worthwhile for
+#   frequent American Airlines flyers.
+#
+# #14 british-airways-visa-signature-card  [GPT #18, Gemini #10, Claude #10]
+#   The British Airways Visa Signature card provides a solid signup bonus and
+#   good earning potential on British Airways purchases. Its reasonable annual
+#   fee makes it a viable option for those who travel internationally with
+#   British Airways.
+#
+# #15 citi-aadvantage-globe  [GPT #13, Gemini #12, Claude #13]
+#   The Citi AAdvantage Globe card offers a competitive signup bonus and
 #   decent earning rates on American Airlines purchases. Its annual fee is
-#   competitive, making it a good choice for American Airlines loyalists.
+#   moderate, making it a suitable choice for travelers who fly American
+#   Airlines occasionally.
 #
-# #9 british-airways-visa-signature-card  [GPT #10, Gemini #7, Claude #11]
-#   The British Airways Visa Signature card offers a substantial signup bonus
-#   and strong earning rates on British Airways purchases. Its annual fee is
-#   reasonable, appealing to those who frequently fly with British Airways.
+# #16 united-gateway  [GPT #16, Gemini #11, Claude #12]
+#   The United Gateway card is a no-annual-fee option that provides a good
+#   signup bonus and earning potential on United purchases. This makes it an
+#   appealing choice for occasional travelers looking to earn rewards without
+#   upfront costs.
 #
-# #10 citi-aadvantage-executive-world-elite-masterc (Best Premium)  [GPT #8, Gemini #16, Claude #5]
-#   The Citi AAdvantage Executive card is tailored for premium travelers,
-#   offering a high signup bonus and exceptional earning rates. While the
-#   annual fee is steep, the exclusive benefits and rewards make it worthwhile
-#   for frequent flyers.
+# #17 american-airlines-aadvantage-mileu-mastercard  [GPT #15, Gemini #16, Claude #17]
+#   The American Airlines AAdvantage MileUp Mastercard is a no-annual-fee card
+#   that offers a reasonable signup bonus and good earning potential on
+#   American Airlines purchases. Its accessibility makes it a practical choice
+#   for casual travelers.
 #
-# #11 united-club-infinite (Best Premium)  [GPT #12, Gemini #17, Claude #4]
-#   The United Club Infinite card is designed for high spenders, offering a
-#   generous signup bonus and top-tier earning rates on United purchases. Its
-#   premium annual fee is offset by extensive travel benefits, making it ideal
-#   for frequent United travelers.
-#
-# #12 southwest-rapid-rewards-plus-credit-card  [GPT #13, Gemini #6, Claude #14]
-#   The Southwest Rapid Rewards Plus card provides a solid signup bonus and
-#   decent earning rates on Southwest purchases. Its low annual fee makes it a
-#   good entry-level option for occasional travelers.
-#
-# #13 delta-skymiles-gold-american-express-card  [GPT #18, Gemini #4, Claude #12]
-#   The Delta SkyMiles Gold card offers a competitive signup bonus and solid
-#   earning potential on Delta purchases. Its annual fee is reasonable, making
-#   it a good choice for Delta loyalists.
-#
-# #14 citi-aadvantage-globe  [GPT #11, Gemini #14, Claude #9]
-#   The Citi AAdvantage Globe card provides a solid signup bonus and decent
-#   earning rates on American Airlines purchases. Its annual fee is
-#   competitive, appealing to those who frequently fly with American Airlines.
-#
-# #15 jetblue-card  [GPT #14, Gemini #12, Claude #15]
-#   The JetBlue card is a no-fee option that offers a modest signup bonus and
-#   decent earning rates on JetBlue purchases. It is a good choice for
-#   occasional travelers looking to earn rewards without an annual fee.
-#
-# #16 united-gateway  [GPT #15, Gemini #11, Claude #17]
-#   The United Gateway card is a no-fee option that provides a solid signup
-#   bonus and earning rates on United purchases. It is an attractive choice
-#   for those who want to earn rewards without the burden of an annual fee.
-#
-# #17 american-airlines-aadvantage-mileu-mastercard  [GPT #16, Gemini #13, Claude #18]
-#   The American Airlines AAdvantage MileUp card is a no-fee option that
-#   offers a modest signup bonus and decent earning rates on American Airlines
-#   purchases. It is suitable for occasional travelers looking to earn rewards
-#   without an annual fee.
-#
-# #18 delta-skymiles-blue-american-express-card  [GPT #17, Gemini #18, Claude #16]
-#   The Delta SkyMiles Blue card is a no-fee option that provides a modest
-#   signup bonus and decent earning rates on Delta purchases. It is a good
-#   choice for occasional travelers looking to earn rewards without an annual
-#   fee.
+# #18 delta-skymiles-blue-american-express-card  [GPT #17, Gemini #18, Claude #18]
+#   The Delta SkyMiles Blue card is a no-annual-fee option that provides a
+#   decent signup bonus and earning potential on Delta purchases. This makes
+#   it an attractive choice for occasional travelers looking to earn rewards
+#   without upfront costs.
 #
 # ============================================================
 
@@ -108,15 +114,15 @@ slug: best-airline-cards
 title: Best Airline Credit Cards
 description: The top co-branded airline credit cards ranked by signup bonuses, earning rates, and travel perks.
 date: "2026-03-01"
-updated_at: "2026-12-13"
+updated_at: "2026-12-16"
 seo_title: Best Airline Credit Cards of 2026
 seo_description: Compare the best airline credit cards of 2026. Delta, United, American, Southwest, JetBlue, and more — ranked by value.
 intro: |
-  Airline credit cards provide tailored rewards for frequent travelers, featuring attractive signup bonuses and earning rates that cater to specific airlines. With various travel perks, these cards can significantly enhance your flying experience.
+  Airline credit cards are designed to maximize rewards for travelers, offering substantial signup bonuses, competitive earning rates, and valuable travel perks. These cards can significantly enhance your travel experience by providing benefits tailored to specific airlines.
 
 panel:
   method: borda
-  generated_at: "2026-12-02"
+  generated_at: "2026-12-16"
   models:
     - key: openai
       label: GPT
@@ -130,130 +136,123 @@ panel:
 
 cards:
   - slug: southwest-rapid-rewards-priority-credit-card
-    previous_rank: 5
-    highlight: Earn 90,000 points after spending $3,000 in the first 3 months with a $229 annual fee. Enjoy 4 points per dollar on Southwest Airlines purchases.
+    badge: Best Overall
+    highlight: Earn 90,000 points after spending $3,000 in the first 3 months. Enjoy 4 points per dollar on Southwest Airlines purchases and a $229 annual fee.
     consensus:
-      score: 49
-      ranks: { openai: 2, gemini: 5, claude: 1 }
+      score: 52
+      ranks: { openai: 2, gemini: 1, claude: 2 }
 
   - slug: jetblue-plus-card
-    badge: Best Overall
-    previous_rank: 1
-    highlight: Receive 60,000 points after spending $1,000 in the first 3 months with a $99 annual fee. Earn 6 points per dollar on JetBlue purchases.
+    highlight: Receive 60,000 points after spending $1,000 in the first 3 months. Earn 6 points per dollar on JetBlue purchases with a $99 annual fee.
     consensus:
-      score: 45
-      ranks: { openai: 7, gemini: 2, claude: 3 }
+      score: 48
+      ranks: { openai: 5, gemini: 3, claude: 1 }
 
   - slug: united-explorer
-    previous_rank: 2
-    highlight: Get 70,000 miles after spending $3,000 in the first 3 months with a $150 annual fee. Earn 3 miles per dollar on eligible United purchases.
+    highlight: Get 70,000 miles after spending $3,000 in the first 3 months. Earn 3 miles per dollar on eligible United purchases with a $150 annual fee.
+    consensus:
+      score: 46
+      ranks: { openai: 6, gemini: 2, claude: 3 }
+
+  - slug: united-quest
+    previous_rank: 5
+    highlight: Earn 80,000 miles after spending $4,000 in the first 3 months. Enjoy 4 miles per dollar on United purchases with a $350 annual fee.
     consensus:
       score: 41
-      ranks: { openai: 5, gemini: 1, claude: 10 }
+      ranks: { openai: 3, gemini: 7, claude: 6 }
+
+  - slug: southwest-rapid-rewards-premier-credit-card
+    previous_rank: 7
+    highlight: Receive 85,000 points after spending $2,000 in the first 3 months. Earn 3 points per dollar on Southwest purchases with a $149 annual fee.
+    consensus:
+      score: 39
+      ranks: { openai: 10, gemini: 4, claude: 4 }
+
+  - slug: citi-aadvantage-platinum-select-world-elite-m
+    previous_rank: 8
+    highlight: Get 80,000 miles after spending $3,500 in the first 4 months. Earn 2 miles per dollar on eligible American Airlines purchases with a $99 annual fee.
+    consensus:
+      score: 35
+      ranks: { openai: 9, gemini: 5, claude: 8 }
+
+  - slug: delta-skymiles-platinum-american-express-card
+    previous_rank: 6
+    highlight: Earn 90,000 miles after spending $3,000 in the first 6 months. Enjoy 3 miles per dollar on Delta purchases with a $350 annual fee.
+    consensus:
+      score: 35
+      ranks: { openai: 7, gemini: 8, claude: 7 }
 
   - slug: delta-skymiles-reserve-american-express-card
     badge: Best Premium
-    previous_rank: 17
-    highlight: Earn 125,000 miles after spending $5,000 in the first 6 months with a $650 annual fee. Earn 3 miles per dollar on Delta purchases.
+    previous_rank: 4
+    highlight: Receive 125,000 miles after spending $5,000 in the first 6 months. Earn 3 miles per dollar on Delta purchases with a $650 annual fee.
     consensus:
-      score: 39
-      ranks: { openai: 1, gemini: 15, claude: 2 }
+      score: 28
+      ranks: { openai: 1, gemini: 13, claude: 15 }
 
-  - slug: united-quest
-    previous_rank: 6
-    highlight: Receive 80,000 miles after spending $4,000 in the first 3 months with a $350 annual fee. Earn 4 miles per dollar on United purchases.
+  - slug: southwest-rapid-rewards-plus-credit-card
+    previous_rank: 12
+    highlight: Get 80,000 points after spending $1,000 in the first 3 months. Earn 2 points per dollar on Southwest purchases with a $99 annual fee.
     consensus:
-      score: 39
-      ranks: { openai: 3, gemini: 8, claude: 7 }
+      score: 28
+      ranks: { openai: 11, gemini: 9, claude: 9 }
 
-  - slug: delta-skymiles-platinum-american-express-card
-    previous_rank: 7
-    highlight: Get 90,000 miles after spending $3,000 in the first 6 months with a $350 annual fee. Earn 3 miles per dollar on Delta purchases.
+  - slug: delta-skymiles-gold-american-express-card
+    previous_rank: 13
+    highlight: Earn 80,000 miles after spending $2,000 in the first 6 months. Enjoy 2 miles per dollar on Delta purchases with a $150 annual fee.
     consensus:
-      score: 38
-      ranks: { openai: 4, gemini: 9, claude: 6 }
+      score: 26
+      ranks: { openai: 14, gemini: 6, claude: 11 }
 
-  - slug: southwest-rapid-rewards-premier-credit-card
-    previous_rank: 9
-    highlight: Earn 85,000 points after spending $2,000 in the first 3 months with a $149 annual fee. Earn 3 points per dollar on Southwest Airlines purchases.
+  - slug: united-club-infinite
+    highlight: Receive 80,000 miles after spending $5,000 in the first 3 months. Earn 5 miles per dollar on United purchases with a $695 annual fee.
     consensus:
-      score: 33
-      ranks: { openai: 6, gemini: 10, claude: 8 }
+      score: 24
+      ranks: { openai: 4, gemini: 15, claude: 14 }
 
-  - slug: citi-aadvantage-platinum-select-world-elite-m
-    previous_rank: 3
-    highlight: Receive 80,000 miles after spending $3,500 in the first 4 months with a $99 annual fee. Earn 2 miles per dollar on eligible American Airlines purchases.
+  - slug: jetblue-card
+    previous_rank: 15
+    highlight: Get 10,000 points after spending $1,000 in the first 3 months. Earn 3 points per dollar on JetBlue purchases with no annual fee.
     consensus:
-      score: 32
-      ranks: { openai: 9, gemini: 3, claude: 13 }
-
-  - slug: british-airways-visa-signature-card
-    previous_rank: 8
-    highlight: Earn 75,000 miles after spending $5,000 in the first 3 months with a $95 annual fee. Earn 3 miles per dollar on British Airways purchases.
-    consensus:
-      score: 29
-      ranks: { openai: 10, gemini: 7, claude: 11 }
+      score: 23
+      ranks: { openai: 12, gemini: 17, claude: 5 }
 
   - slug: citi-aadvantage-executive-world-elite-masterc
     badge: Best Premium
-    previous_rank: 12
-    highlight: Get 80,000 miles after spending $8,000 in the first 3 months with a $695 annual fee. Earn 4 miles per dollar on eligible American Airlines purchases.
-    consensus:
-      score: 28
-      ranks: { openai: 8, gemini: 16, claude: 5 }
-
-  - slug: united-club-infinite
-    badge: Best Premium
-    previous_rank: 13
-    highlight: Earn 80,000 miles after spending $5,000 in the first 3 months with a $695 annual fee. Earn 5 miles per dollar on United purchases.
-    consensus:
-      score: 24
-      ranks: { openai: 12, gemini: 17, claude: 4 }
-
-  - slug: southwest-rapid-rewards-plus-credit-card
     previous_rank: 10
-    highlight: Receive 80,000 points after spending $1,000 in the first 3 months with a $99 annual fee. Earn 2 points per dollar on Southwest Airlines purchases.
+    highlight: Earn 80,000 miles after spending $8,000 in the first 3 months. Enjoy 4 miles per dollar on eligible American Airlines purchases with a $695 annual fee.
     consensus:
-      score: 24
-      ranks: { openai: 13, gemini: 6, claude: 14 }
+      score: 19
+      ranks: { openai: 8, gemini: 14, claude: 16 }
 
-  - slug: delta-skymiles-gold-american-express-card
-    previous_rank: 4
-    highlight: Get 80,000 miles after spending $2,000 in the first 6 months with a $150 annual fee. Earn 2 miles per dollar on Delta purchases.
+  - slug: british-airways-visa-signature-card
+    previous_rank: 9
+    highlight: Get 75,000 miles after spending $5,000 in the first 3 months. Earn 3 miles per dollar on British Airways purchases with a $95 annual fee.
     consensus:
-      score: 23
-      ranks: { openai: 18, gemini: 4, claude: 12 }
+      score: 19
+      ranks: { openai: 18, gemini: 10, claude: 10 }
 
   - slug: citi-aadvantage-globe
-    previous_rank: 11
-    highlight: Earn 60,000 miles after spending $4,000 in the first 3 months with a $350 annual fee. Earn 3 miles per dollar on eligible American Airlines purchases.
-    consensus:
-      score: 23
-      ranks: { openai: 11, gemini: 14, claude: 9 }
-
-  - slug: jetblue-card
     previous_rank: 14
-    highlight: Receive 10,000 points after spending $1,000 in the first 3 months with no annual fee. Earn 3 points per dollar on JetBlue purchases.
+    highlight: Earn 60,000 miles after spending $4,000 in the first 3 months. Enjoy 3 miles per dollar on eligible American Airlines purchases with a $350 annual fee.
     consensus:
-      score: 16
-      ranks: { openai: 14, gemini: 12, claude: 15 }
+      score: 19
+      ranks: { openai: 13, gemini: 12, claude: 13 }
 
   - slug: united-gateway
-    previous_rank: 15
-    highlight: Earn 30,000 miles after spending $1,000 in the first 3 months with no annual fee. Earn 2 miles per dollar on eligible United purchases.
+    highlight: Get 30,000 miles after spending $1,000 in the first 3 months. Earn 2 miles per dollar on eligible United purchases with no annual fee.
     consensus:
-      score: 14
-      ranks: { openai: 15, gemini: 11, claude: 17 }
+      score: 18
+      ranks: { openai: 16, gemini: 11, claude: 12 }
 
   - slug: american-airlines-aadvantage-mileu-mastercard
-    previous_rank: 16
-    highlight: Get 15,000 miles after spending $500 in the first 3 months with no annual fee. Earn 2 miles per dollar on eligible American Airlines purchases.
+    highlight: Earn 15,000 miles after spending $500 in the first 3 months. Enjoy 2 miles per dollar on eligible American Airlines purchases with no annual fee.
     consensus:
-      score: 10
-      ranks: { openai: 16, gemini: 13, claude: 18 }
+      score: 9
+      ranks: { openai: 15, gemini: 16, claude: 17 }
 
   - slug: delta-skymiles-blue-american-express-card
-    highlight: Receive 10,000 miles after spending $1,000 in the first 6 months with no annual fee. Earn 2 miles per dollar on Delta purchases.
+    highlight: Get 10,000 miles after spending $1,000 in the first 6 months. Earn 2 miles per dollar on Delta purchases with no annual fee.
     consensus:
-      score: 6
-      ranks: { openai: 17, gemini: 18, claude: 16 }
+      score: 4
+      ranks: { openai: 17, gemini: 18, claude: 18 }
