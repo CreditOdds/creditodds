@@ -71,7 +71,7 @@
 #   attractive choice for occasional travelers looking to earn rewards without
 #   upfront costs.
 #
-# #13 citi-aadvantage-executive-world-elite-masterc (Best Premium)  [GPT #8, Gemini #14, Claude #16]
+# #13 citi-aadvantage-executive-world-elite-masterc  [GPT #8, Gemini #14, Claude #16]
 #   The Citi AAdvantage Executive card is designed for premium travelers,
 #   offering a high earning rate and a substantial signup bonus. The annual
 #   fee is high, but the extensive travel benefits make it worthwhile for
@@ -114,11 +114,11 @@ slug: best-airline-cards
 title: Best Airline Credit Cards
 description: The top co-branded airline credit cards ranked by signup bonuses, earning rates, and travel perks.
 date: "2026-03-01"
-updated_at: "2026-12-16"
+updated_at: "2026-12-18"
 seo_title: Best Airline Credit Cards of 2026
 seo_description: Compare the best airline credit cards of 2026. Delta, United, American, Southwest, JetBlue, and more — ranked by value.
 intro: |
-  Airline credit cards are designed to maximize rewards for travelers, offering substantial signup bonuses, competitive earning rates, and valuable travel perks. These cards can significantly enhance your travel experience by providing benefits tailored to specific airlines.
+  Start with the airline you fly most. Compare the cost of checked bags, seat selection and lounge visits you would otherwise pay for against the annual fee. The welcome bonus matters most in the first year.
 
 panel:
   method: borda
@@ -137,7 +137,7 @@ panel:
 cards:
   - slug: southwest-rapid-rewards-priority-credit-card
     badge: Best Overall
-    highlight: Earn 90,000 points after spending $3,000 in the first 3 months. Enjoy 4 points per dollar on Southwest Airlines purchases and a $229 annual fee.
+    highlight: Earn 60,000 points after spending $2,000 in the first 3 months. Enjoy 4 points per dollar on Southwest Airlines purchases. The annual fee is $229.
     consensus:
       score: 52
       ranks: { openai: 2, gemini: 1, claude: 2 }
@@ -156,28 +156,28 @@ cards:
 
   - slug: united-quest
     previous_rank: 5
-    highlight: Earn 80,000 miles after spending $4,000 in the first 3 months. Enjoy 4 miles per dollar on United purchases with a $350 annual fee.
+    highlight: Earn 80,000 miles after spending $4,000 in the first 3 months. Earn 4 miles per dollar on United purchases with a $350 annual fee.
     consensus:
       score: 41
       ranks: { openai: 3, gemini: 7, claude: 6 }
 
   - slug: southwest-rapid-rewards-premier-credit-card
     previous_rank: 7
-    highlight: Receive 85,000 points after spending $2,000 in the first 3 months. Earn 3 points per dollar on Southwest purchases with a $149 annual fee.
+    highlight: Receive 55,000 points after spending $1,500 in the first 3 months. Earn 3 points per dollar on Southwest purchases with a $149 annual fee.
     consensus:
       score: 39
       ranks: { openai: 10, gemini: 4, claude: 4 }
 
   - slug: citi-aadvantage-platinum-select-world-elite-m
     previous_rank: 8
-    highlight: Get 80,000 miles after spending $3,500 in the first 4 months. Earn 2 miles per dollar on eligible American Airlines purchases with a $99 annual fee.
+    highlight: Get 80,000 miles after spending $3,500 in the first 4 months. Earn 2 miles per dollar on eligible American Airlines purchases. The annual fee is $0 for the first 12 months, then $99.
     consensus:
       score: 35
       ranks: { openai: 9, gemini: 5, claude: 8 }
 
   - slug: delta-skymiles-platinum-american-express-card
     previous_rank: 6
-    highlight: Earn 90,000 miles after spending $3,000 in the first 6 months. Enjoy 3 miles per dollar on Delta purchases with a $350 annual fee.
+    highlight: Earn up to 90,000 miles after spending $3,000 in the first 6 months. Earn 3 miles per dollar on Delta purchases with a $350 annual fee.
     consensus:
       score: 35
       ranks: { openai: 7, gemini: 8, claude: 7 }
@@ -185,21 +185,21 @@ cards:
   - slug: delta-skymiles-reserve-american-express-card
     badge: Best Premium
     previous_rank: 4
-    highlight: Receive 125,000 miles after spending $5,000 in the first 6 months. Earn 3 miles per dollar on Delta purchases with a $650 annual fee.
+    highlight: Earn up to 125,000 miles after spending $5,000 in the first 6 months. Earn 3 miles per dollar on Delta purchases with a $650 annual fee.
     consensus:
       score: 28
       ranks: { openai: 1, gemini: 13, claude: 15 }
 
   - slug: southwest-rapid-rewards-plus-credit-card
     previous_rank: 12
-    highlight: Get 80,000 points after spending $1,000 in the first 3 months. Earn 2 points per dollar on Southwest purchases with a $99 annual fee.
+    highlight: Get 50,000 points after spending $1,000 in the first 3 months. Earn 2 points per dollar on Southwest purchases with a $99 annual fee.
     consensus:
       score: 28
       ranks: { openai: 11, gemini: 9, claude: 9 }
 
   - slug: delta-skymiles-gold-american-express-card
     previous_rank: 13
-    highlight: Earn 80,000 miles after spending $2,000 in the first 6 months. Enjoy 2 miles per dollar on Delta purchases with a $150 annual fee.
+    highlight: Earn up to 80,000 miles after spending $2,000 in the first 6 months. Earn 2 miles per dollar on Delta purchases with a $150 annual fee.
     consensus:
       score: 26
       ranks: { openai: 14, gemini: 6, claude: 11 }
@@ -218,23 +218,22 @@ cards:
       ranks: { openai: 12, gemini: 17, claude: 5 }
 
   - slug: citi-aadvantage-executive-world-elite-masterc
-    badge: Best Premium
     previous_rank: 10
-    highlight: Earn 80,000 miles after spending $8,000 in the first 3 months. Enjoy 4 miles per dollar on eligible American Airlines purchases with a $695 annual fee.
+    highlight: Earn 80,000 miles after spending $8,000 in the first 3 months. Earn 4 miles per dollar on eligible American Airlines purchases with a $695 annual fee.
     consensus:
       score: 19
       ranks: { openai: 8, gemini: 14, claude: 16 }
 
   - slug: british-airways-visa-signature-card
     previous_rank: 9
-    highlight: Get 75,000 miles after spending $5,000 in the first 3 months. Earn 3 miles per dollar on British Airways purchases with a $95 annual fee.
+    highlight: Get 75,000 Avios after spending $5,000 in the first 3 months. Earn 3 Avios per dollar on British Airways purchases with a $95 annual fee.
     consensus:
       score: 19
       ranks: { openai: 18, gemini: 10, claude: 10 }
 
   - slug: citi-aadvantage-globe
     previous_rank: 14
-    highlight: Earn 60,000 miles after spending $4,000 in the first 3 months. Enjoy 3 miles per dollar on eligible American Airlines purchases with a $350 annual fee.
+    highlight: Earn 60,000 miles after spending $4,000 in the first 3 months. Earn 3 miles per dollar on eligible American Airlines purchases with a $350 annual fee.
     consensus:
       score: 19
       ranks: { openai: 13, gemini: 12, claude: 13 }
@@ -246,7 +245,7 @@ cards:
       ranks: { openai: 16, gemini: 11, claude: 12 }
 
   - slug: american-airlines-aadvantage-mileu-mastercard
-    highlight: Earn 15,000 miles after spending $500 in the first 3 months. Enjoy 2 miles per dollar on eligible American Airlines purchases with no annual fee.
+    highlight: Earn 15,000 miles after spending $500 in the first 3 months. Earn 2 miles per dollar on eligible American Airlines purchases with no annual fee.
     consensus:
       score: 9
       ranks: { openai: 15, gemini: 16, claude: 17 }

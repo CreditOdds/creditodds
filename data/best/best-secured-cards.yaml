@@ -42,11 +42,11 @@ slug: best-secured-cards
 title: Best Secured Credit Cards
 description: The best secured credit cards for building or rebuilding credit, all with no annual fee.
 date: "2026-03-01"
-updated_at: "2026-12-16"
+updated_at: "2026-12-18"
 seo_title: Best Secured Credit Cards of 2026
 seo_description: Compare the best secured credit cards of 2026 for building credit. All have $0 annual fees and report to all three bureaus.
 intro: |
-  Secured credit cards are vital for individuals aiming to establish or improve their credit scores. Our top picks feature no annual fees, report to all three major credit bureaus, and offer competitive rewards to support your financial journey.
+  Each of these secured cards requires a deposit and has no annual fee. Compare the deposit you can afford, the rewards you can use and the terms for getting your deposit back.
 
 panel:
   method: borda
@@ -65,19 +65,19 @@ panel:
 cards:
   - slug: discover-it-secured-credit-card
     badge: Best Overall
-    highlight: The Discover it Secured card offers 5% cash back on rotating categories up to $1,500 each quarter, and 1% on all other purchases, with no annual fee.
+    highlight: Activate each quarter to earn 5% cash back on up to $1,500 in rotating categories. Earn 1% above the cap and on other purchases. There is no annual fee.
     consensus:
       score: 16
       ranks: { openai: 1, gemini: 3, claude: 1 }
 
   - slug: bank-of-america-cash-rewards-secured
-    highlight: The Bank of America Cash Rewards Secured card provides 3% cash back in a choice category, 2% at grocery stores, and 1% on all other purchases, all with no annual fee.
+    highlight: Earn 3% in your chosen category and 2% at grocery stores and wholesale clubs on a combined $2,500 each quarter. Earn 1% after that and on other purchases. There is no annual fee.
     consensus:
       score: 15
       ranks: { openai: 2, gemini: 2, claude: 2 }
 
   - slug: capital-one-quicksilver-secured
-    highlight: The Capital One Quicksilver Secured Cash Rewards card earns 5% cash back on hotels and rental cars booked through Capital One Travel, and 1.5% on all other purchases, with no annual fee.
+    highlight: Earn 1.5% cash back with no annual fee. Hotels and rental cars booked through Capital One Travel and eligible Capital One Entertainment purchases earn 5%.
     consensus:
       score: 14
       ranks: { openai: 3, gemini: 1, claude: 3 }

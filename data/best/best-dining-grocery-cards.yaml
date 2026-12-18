@@ -6,7 +6,7 @@
 # #1 blue-cash-preferred-card (Best Overall)  [GPT #1, Gemini #3, Claude #1]
 #   The Blue Cash Preferred card stands out for its high rewards rate on
 #   grocery purchases, making it ideal for families and frequent shoppers. Its
-#   substantial signup bonus and 0% intro APR for 18 months on purchases and
+#   substantial signup bonus and 0% intro APR for up to 18 months on purchases and
 #   balance transfers further enhance its value.
 #
 # #2 american-express-gold-card (Best Premium)  [GPT #2, Gemini #1, Claude #4]
@@ -29,14 +29,13 @@
 #
 # #5 capital-one-savorone  [GPT #5, Gemini #2, Claude #5]
 #   The Capital One SavorOne Cash Rewards card is ideal for those who prefer
-#   simplicity in earning rewards. Its lack of an annual fee combined with
-#   consistent rewards across popular spending categories makes it a practical
-#   choice for everyday use.
+#   simplicity in earning rewards. The $39 annual fee reduces the value of
+#   its rewards for people who spend less in these categories.
 #
 # #6 blue-cash-everyday-card (Best No-Fee)  [GPT #7, Gemini #5, Claude #7]
 #   The Blue Cash Everyday card is an excellent option for those looking for a
 #   no-annual-fee card with solid rewards on grocery purchases. Its attractive
-#   signup bonus and 0% intro APR for 18 months make it a compelling choice
+#   signup bonus and 0% intro APR for up to 18 months make it a compelling choice
 #   for budget-conscious consumers.
 #
 # #7 us-bank-altitude-go-visa-signature  [GPT #6, Gemini #7, Claude #6]
@@ -81,11 +80,11 @@ slug: best-dining-grocery-cards
 title: Best Credit Cards for Dining and Groceries
 description: The top credit cards for earning rewards on restaurants and grocery store purchases, from premium to no-annual-fee options.
 date: "2026-03-01"
-updated_at: "2026-12-16"
+updated_at: "2026-12-18"
 seo_title: Best Credit Cards for Dining and Groceries of 2026
 seo_description: Compare the best dining and grocery credit cards of 2026. Earn 3-4x points or up to 6% cash back on food spending.
 intro: |
-  Choosing the right credit card for dining and grocery purchases can maximize your rewards and savings. This ranking showcases a variety of options, from premium cards with extensive perks to no-annual-fee alternatives that still offer valuable rewards.
+  Where you buy food matters. Some cards pay extra only at U.S. supermarkets or on online grocery orders. Compare those rules and spending limits with what you spend at restaurants and grocery stores.
 
 panel:
   method: borda
@@ -104,14 +103,14 @@ panel:
 cards:
   - slug: blue-cash-preferred-card
     badge: Best Overall
-    highlight: Earn 6% at U.S. supermarkets on up to $6,000 a year, then 1%, plus 6% on select U.S. streaming subscriptions. Enjoy a $300 cash signup bonus after spending $3,000 in the first 6 months and a $95 annual fee.
+    highlight: Earn 6% at U.S. supermarkets on up to $6,000 a year, then 1%, plus 6% on select U.S. streaming subscriptions. Earn up to $300 after spending $3,000 in the first 6 months. The annual fee is $95.
     consensus:
       score: 34
       ranks: { openai: 1, gemini: 3, claude: 1 }
 
   - slug: american-express-gold-card
     badge: Best Premium
-    highlight: Earn 4 points per dollar at restaurants and U.S. supermarkets on up to $25,000 a year, then 1 point, with a $325 annual fee. Get 100,000 points after spending $8,000 in the first 6 months.
+    highlight: Earn 4 points per dollar on up to $50,000 at restaurants and $25,000 at U.S. supermarkets per calendar year, then 1 point per dollar. The welcome offer is up to 100,000 points after $8,000 in the first 6 months. The annual fee is $325.
     consensus:
       score: 32
       ranks: { openai: 2, gemini: 1, claude: 4 }
@@ -119,7 +118,7 @@ cards:
   - slug: chase-sapphire-preferred
     badge: Best for Travel Rewards
     previous_rank: 4
-    highlight: Earn 3 points per dollar on dining and 3 points on online grocery purchases, with a $95 annual fee. Receive 75,000 points after spending $5,000 in the first 3 months.
+    highlight: Earn 3 points per dollar on dining and 3 points on eligible online grocery purchases, with a $95 annual fee. Receive 75,000 points after spending $5,000 in the first 3 months.
     consensus:
       score: 28
       ranks: { openai: 3, gemini: 6, claude: 2 }
@@ -133,7 +132,7 @@ cards:
       ranks: { openai: 4, gemini: 4, claude: 3 }
 
   - slug: capital-one-savorone
-    highlight: Earn 3% on dining, groceries, and entertainment, with no annual fee. This card offers a straightforward rewards structure without complicated categories.
+    highlight: Earn 3% cash back on dining, entertainment, eligible streaming services and grocery store purchases. The annual fee is $39.
     consensus:
       score: 27
       ranks: { openai: 5, gemini: 2, claude: 5 }
@@ -154,7 +153,7 @@ cards:
       ranks: { openai: 6, gemini: 7, claude: 6 }
 
   - slug: chase-freedom-flex
-    highlight: Earn 5% on rotating categories, including grocery stores in Q4 2026, with no annual fee. Get a $200 cash bonus after spending $500 in the first 3 months.
+    highlight: Earn 3% on dining and 5% on up to $1,500 in combined quarterly bonus categories after activation. Q4 2026 includes grocery stores excluding Walmart and Target. Earn $200 after spending $500 in the first 3 months. No annual fee.
     consensus:
       score: 15
       ranks: { openai: 8, gemini: 8, claude: 8 }
@@ -166,20 +165,20 @@ cards:
       ranks: { openai: 10, gemini: 9, claude: 9 }
 
   - slug: chase-freedom-unlimited
-    highlight: Earn 3% on dining and 5% on travel purchases, with no annual fee. Get a $200 cash bonus after spending $500 in the first 3 months.
+    highlight: Earn 3% on dining and 5% on travel booked through Chase Travel, with no annual fee. Get a $200 cash bonus after spending $500 in the first 3 months.
     consensus:
       score: 10
       ranks: { openai: 9, gemini: 10, claude: 10 }
 
   - slug: chase-sapphire-reserve
     badge: Best for Luxury Travelers
-    highlight: Earn 3 points per dollar on dining and 8 points on travel purchases, with a $795 annual fee. Get 100,000 points after spending $6,000 in the first 3 months.
+    highlight: Earn 3 points per dollar on dining and 8 points on travel booked through Chase Travel, with a $795 annual fee. Get 100,000 points after spending $6,000 in the first 3 months.
     consensus:
       score: 5
       ranks: { openai: 11, gemini: 11, claude: 12 }
 
   - slug: delta-skymiles-gold-american-express-card
-    highlight: Earn 2 miles per dollar on dining and groceries, with a $150 annual fee. Get 80,000 miles after spending $2,000 in the first 6 months.
+    highlight: Earn 2 miles per dollar at restaurants and U.S. supermarkets. The annual fee is $150. Earn up to 80,000 miles after spending $2,000 in the first 6 months.
     consensus:
       score: 4
       ranks: { openai: 12, gemini: 12, claude: 11 }

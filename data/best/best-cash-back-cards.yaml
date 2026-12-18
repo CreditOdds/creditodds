@@ -75,11 +75,11 @@ slug: best-cash-back-cards
 title: Best Cash Back Credit Cards
 description: The top cash back credit cards ranked by earning rates, bonus categories, and signup offers — all with no annual fee unless noted.
 date: "2026-03-01"
-updated_at: "2026-12-16"
+updated_at: "2026-12-18"
 seo_title: Best Cash Back Credit Cards of 2026
 seo_description: Compare the best cash back credit cards of 2026. Flat-rate 2% cards, 5% rotating categories, and the best signup bonuses.
 intro: |
-  Cash back credit cards provide a straightforward way to earn rewards on everyday purchases. Our rankings showcase the best options based on lucrative signup bonuses, competitive earning rates, and overall value, helping you maximize your cash back rewards.
+  A flat rate keeps things simple. If most of your spending falls into a few categories, compare what you could earn there after accounting for spending caps, activation requirements and annual fees.
 
 panel:
   method: borda
@@ -98,13 +98,13 @@ panel:
 cards:
   - slug: chase-freedom-flex
     badge: Best Overall
-    highlight: Earn a $200 cash bonus after spending $500 in the first 3 months. Enjoy 5% cash back on rotating categories up to $1,500 quarterly, plus 3% on dining and drugstores.
+    highlight: Earn a $200 cash bonus after spending $500 in the first 3 months. Enjoy 5% cash back on up to $1,500 in rotating categories each quarter after activation, plus 3% on dining and drugstores.
     consensus:
       score: 32
       ranks: { openai: 1, gemini: 2, claude: 1 }
 
   - slug: citi-double-cash
-    highlight: Receive a $200 cash bonus after spending $500 in the first 3 months. Earn 2% cash back on all purchases, 1% when you buy and an additional 1% when you pay.
+    highlight: Receive a $200 cash bonus after spending $750 in the first 3 months. Earn 2% cash back on all purchases, 1% when you buy and an additional 1% when you pay.
     consensus:
       score: 31
       ranks: { openai: 2, gemini: 1, claude: 2 }
@@ -123,7 +123,7 @@ cards:
 
   - slug: discover-it-cash-back
     previous_rank: 7
-    highlight: Receive a $200 cash bonus after spending $500 in the first 3 months. Earn 5% cash back on rotating categories up to $1,500 quarterly, then 1% on all other purchases.
+    highlight: Apply through Discover’s card page for a $200 statement credit after $500 in purchases in the first 3 months. Activate each quarter to earn 5% back on up to $1,500 in rotating categories, then 1%.
     consensus:
       score: 19
       ranks: { openai: 4, gemini: 8, claude: 5 }
@@ -143,7 +143,7 @@ cards:
       ranks: { openai: 7, gemini: 7, claude: 6 }
 
   - slug: amazon-prime-rewards-visa-signature-card
-    highlight: Receive a $200 cash bonus with no spending requirement. Earn 5% cash back on Amazon and Whole Foods Market purchases for Prime members.
+    highlight: Eligible Prime members get a $200 Amazon Gift Card upon approval and earn 5% back on eligible Amazon.com and Whole Foods Market purchases.
     consensus:
       score: 14
       ranks: { openai: 5, gemini: 9, claude: 8 }
@@ -155,7 +155,7 @@ cards:
       ranks: { openai: 9, gemini: 6, claude: 9 }
 
   - slug: capital-one-savorone
-    highlight: Earn 3% cash back on dining, entertainment, and groceries, plus 5% on hotels and car rentals booked through Capital One. Annual fee of $39.
+    highlight: Earn 3% cash back on dining, entertainment, eligible streaming services and grocery store purchases. The annual fee is $39.
     consensus:
       score: 5
       ranks: { openai: 10, gemini: 11, claude: 10 }

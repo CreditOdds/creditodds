@@ -90,11 +90,11 @@ slug: best-travel-cards
 title: Best Travel Credit Cards
 description: The top travel credit cards ranked by rewards, travel perks, and overall value — from premium to no-annual-fee options.
 date: "2026-03-01"
-updated_at: "2026-12-16"
+updated_at: "2026-12-18"
 seo_title: Best Travel Credit Cards of 2026
 seo_description: Compare the best travel credit cards of 2026. From Chase Sapphire Reserve to no-fee options — ranked by rewards and perks.
 intro: |
-  The best travel credit cards offer a blend of generous rewards and valuable travel benefits, making them ideal for both frequent travelers and those planning occasional getaways. Our rankings evaluate factors such as signup bonuses, ongoing rewards rates, annual fees, and redemption flexibility to help you choose the perfect card for your travel needs.
+  Compare what you earn on direct bookings with what you earn through the card issuer’s travel portal. Annual credits and lounge access can help cover a higher fee if they fit the way you travel.
 
 panel:
   method: borda
@@ -121,7 +121,7 @@ cards:
   - slug: capital-one-venture-x
     badge: Best Premium
     previous_rank: 3
-    highlight: Receive 75,000 miles after spending $4,000 in the first 3 months. The annual fee is $395, offering 10 points per dollar on hotels booked through the Capital One portal and 5 points on flights.
+    highlight: Receive 75,000 miles after spending $4,000 in the first 3 months. The annual fee is $395, offering 10 miles per dollar on hotels booked through the Capital One portal and 5 miles on flights booked through Capital One Travel.
     consensus:
       score: 39
       ranks: { openai: 2, gemini: 2, claude: 2 }
@@ -141,7 +141,7 @@ cards:
       ranks: { openai: 6, gemini: 3, claude: 4 }
 
   - slug: american-express-gold-card
-    highlight: Receive 100,000 points after spending $8,000 in the first 6 months. The annual fee is $325, with 4 points per dollar on dining and groceries, capped at $50,000 annually.
+    highlight: Earn 4 points per dollar on up to $50,000 at restaurants and $25,000 at U.S. supermarkets per calendar year, then 1 point per dollar. The welcome offer is up to 100,000 points after $8,000 in the first 6 months. The annual fee is $325.
     consensus:
       score: 30
       ranks: { openai: 5, gemini: 4, claude: 6 }
@@ -155,7 +155,7 @@ cards:
 
   - slug: capital-one-venture-rewards
     previous_rank: 8
-    highlight: Earn 75,000 miles after spending $4,000 in the first 3 months. The annual fee is $95, with 5 points per dollar on hotels booked through the Capital One portal.
+    highlight: Earn 75,000 miles after spending $4,000 in the first 3 months. The annual fee is $95, with 5 miles per dollar on hotels booked through the Capital One portal.
     consensus:
       score: 22
       ranks: { openai: 9, gemini: 7, claude: 7 }
