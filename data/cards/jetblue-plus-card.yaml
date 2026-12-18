@@ -10,8 +10,7 @@ foreign_transaction_fee: false
 network: "mastercard"
 reward_type: "points"
 our_take: >
-  The JetBlue Plus tops our list of the best airline credit cards, and the
-  reason is simple value: a 60,000-point bonus after only $1,000 in spend over
+  The JetBlue Plus offers a 60,000-point bonus after only $1,000 in spend over
   3 months, 6x on JetBlue purchases, and a free first checked bag for you and
   up to 3 companions when you book with the card. Add 5,000 anniversary points
   each year and 10% of your points back after redeeming for JetBlue-operated

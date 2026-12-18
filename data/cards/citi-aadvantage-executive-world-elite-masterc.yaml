@@ -106,9 +106,8 @@ foreign_transaction_fee: false
 network: "mastercard"
 our_take: >
   The Citi AAdvantage Executive World Legend Mastercard is built around full
-  Admirals Club lounge access for you and your authorized users, and it earns
-  our Best Premium badge on the Best Airline Credit Cards list. The catch is
-  cost: the annual fee recently rose from $595 to $695, so it only makes sense
+  Admirals Club lounge access for you and your authorized users.
+  The annual fee rose from $595 to $695, so it only makes sense
   if you fly American often. It earns 4 miles per dollar on eligible American
   Airlines purchases (5 after $150,000 in a calendar year), 12 on eligible
   AAdvantage Hotels and Cars bookings, and 1 on everything else, plus a 10,000
