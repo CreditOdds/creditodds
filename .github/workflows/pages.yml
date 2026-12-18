@@ -3,6 +3,7 @@ name: Publish CreditOdds Pages
 on:
   push:
     branches: [hosting/cloudflare-pages-pilot]
+    paths: ['apps/web-next/**', 'package-lock.json']
   workflow_dispatch: {}
 
 permissions:

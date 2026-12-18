@@ -1,11 +1,11 @@
 name: Deploy Frontend
 
-# Fires the AWS Amplify build webhook for pushes to main that are NOT
+# Publishes the frontend for pushes to main that are NOT
 # data-only changes.
 #
 # Card / best / article / news data live in S3, not the repo build. Their
 # build-*.yml workflows rebuild the JSON, sync it to S3, and then fire the
-# same Amplify webhook themselves — so those four data directories are
+# same Pages workflow and optional Amplify webhook themselves — so those four data directories are
 # excluded here to avoid building twice for one merge.
 #
 # Amplify's native auto-build on push is disabled (enableAutoBuild=false),
@@ -28,10 +28,21 @@ on:
   workflow_dispatch: {}
 
 jobs:
-  trigger-amplify:
+  publish-frontend:
+    permissions:
+      contents: read
+      actions: write
     runs-on: ubuntu-latest
     steps:
+      - name: Publish Cloudflare Pages
+        continue-on-error: ${{ vars.CREDITODDS_PAGES_ONLY != 'true' }}
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main
+
       - name: Trigger Amplify build
+        if: vars.CREDITODDS_PAGES_ONLY != 'true'
         env:
           AMPLIFY_WEBHOOK_URL: ${{ secrets.AMPLIFY_WEBHOOK_URL }}
         run: |
