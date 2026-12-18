@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:31:01.439Z",
+  "updated_at": "2026-12-18T21:57:52.299Z",
   "cards": {
     "aaa-daily-advantage-visa-signature": {
       "consecutive_skips": 0,
@@ -34,11 +34,8 @@
       "browser_first": "2026-11-23T13:10:44.141Z"
     },
     "amazon-store-card": {
-      "consecutive_skips": 5,
-      "last_ok": "2026-12-07T13:45:34.525Z",
-      "last_skip": "2026-12-18T14:31:01.439Z",
-      "last_reason": "Amazon \"Continue shopping\" bot interstitial on plain fetch (151 chars); verify the page by hand in an ordinary browser",
-      "known_block": false
+      "consecutive_skips": 0,
+      "last_ok": "2026-12-18T21:57:52.299Z"
     },
     "american-airlines-aadvantage-mileu-mastercard": {
       "consecutive_skips": 0,
