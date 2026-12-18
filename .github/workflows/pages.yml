@@ -19,11 +19,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.ref }}
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
           cache: npm
@@ -45,6 +45,7 @@ jobs:
           cp -R apps/web-next/.next/static/. apps/web-next/out/_next/static/
           find apps/web-next/out -name '*.map' -delete
           node apps/web-next/scripts/pages.mjs
+          printf '\nhttps://preview.creditodds.com/*\n  X-Robots-Tag: noindex\n' >> apps/web-next/out/_headers
       - run: npm install --prefix "$RUNNER_TEMP/pages-cli" --no-audit --no-fund wrangler@4.81.1
       - name: Publish only the static export and two API routes
         env:
