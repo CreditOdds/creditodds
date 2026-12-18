@@ -1,0 +1,58 @@
+name: Publish CreditOdds Pages
+
+on:
+  push:
+    branches: [hosting/cloudflare-pages-pilot]
+    paths: ['apps/web-next/**', 'package-lock.json']
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'CreditOdds/creditodds' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/hosting/cloudflare-pages-pilot')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Build the existing static frontend
+        env:
+          PUBLIC_CONFIG: ${{ secrets.PAGES_PUBLIC_ENV_JSON }}
+          NODE_OPTIONS: --max-old-space-size=6144
+        run: |
+          node <<'JS'
+          const config = JSON.parse(process.env.PUBLIC_CONFIG);
+          if (!config.NEXT_PUBLIC_API_BASE_URL || !config.NEXT_PUBLIC_FIREBASE_API_KEY ||
+              Object.keys(config).some(k => !/^NEXT_PUBLIC_[A-Z0-9_]+$/.test(k))) throw Error('Invalid public config');
+          delete process.env.PUBLIC_CONFIG;
+          require('child_process').execFileSync('npm', ['run', 'build:web-next'], {
+            stdio: 'inherit', env: { ...process.env, ...config }
+          });
+          JS
+          cp -R apps/web-next/.next/static/. apps/web-next/out/_next/static/
+          find apps/web-next/out -name '*.map' -delete
+          node apps/web-next/scripts/pages.mjs
+          printf '\nhttps://preview.creditodds.com/*\n  X-Robots-Tag: noindex\n' >> apps/web-next/out/_headers
+      - run: npm install --prefix "$RUNNER_TEMP/pages-cli" --no-audit --no-fund wrangler@4.81.1
+      - name: Publish only the static export and two API routes
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          branch=pilot
+          if [[ "$GITHUB_REF" == refs/heads/main ]]; then branch=main; fi
+          "$RUNNER_TEMP/pages-cli/node_modules/.bin/wrangler" pages deploy apps/web-next/out \
+            --project-name creditodds --branch "$branch" --commit-hash "$(git rev-parse HEAD)" --commit-dirty=true

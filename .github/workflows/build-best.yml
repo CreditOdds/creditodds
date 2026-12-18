@@ -9,6 +9,7 @@ on:
   workflow_dispatch:  # Allow manual trigger
 
 permissions:
+  actions: write
   id-token: write
   contents: read
 
@@ -57,7 +58,15 @@ jobs:
           echo "Waiting 30 seconds for CloudFront cache invalidation..."
           sleep 30
 
+      - name: Publish Cloudflare Pages
+        continue-on-error: ${{ vars.CREDITODDS_PAGES_ONLY != 'true' }}
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main
+
       - name: Trigger Amplify rebuild
+        if: vars.CREDITODDS_PAGES_ONLY != 'true'
         env:
           AMPLIFY_WEBHOOK_URL: ${{ secrets.AMPLIFY_WEBHOOK_URL }}
         run: |
