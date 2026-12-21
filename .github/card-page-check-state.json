@@ -1,993 +1,998 @@
 {
-  "updated_at": "2026-12-18T21:57:52.299Z",
+  "updated_at": "2026-12-21T21:26:42.710Z",
   "cards": {
     "aaa-daily-advantage-visa-signature": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-18T13:10:49.870Z"
     },
     "aaa-travel-advantage-visa-signature": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-18T13:10:58.890Z"
     },
     "aer-lingus-visa-signature-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "air-france-klm-visa-signature": {
-      "consecutive_skips": 20,
+      "consecutive_skips": 21,
       "last_ok": "2026-11-04T14:06:09.934Z",
-      "last_skip": "2026-12-18T14:31:01.439Z",
+      "last_skip": "2026-12-21T21:26:42.710Z",
       "last_reason": "known block: bankofamerica.com product pages are a client-rendered shell on plain fetch and answer headless Chromium with an Akamai \"Access Denied\" 403 (since 2026-11-06); verify the page by hand in an ordinary browser",
       "known_block": true,
       "browser_first": "2026-11-04T13:16:11.530Z"
     },
     "amazon-business-world-elite-mastercard": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-05T14:12:48.582Z"
     },
     "amazon-prime-rewards-visa-signature-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-11-23T13:10:44.141Z"
     },
     "amazon-store-card": {
-      "consecutive_skips": 0,
-      "last_ok": "2026-12-18T21:57:52.299Z"
+      "consecutive_skips": 1,
+      "last_ok": "2026-12-18T21:57:52.299Z",
+      "last_skip": "2026-12-21T21:26:42.710Z",
+      "last_reason": "Amazon \"Continue shopping\" bot interstitial on plain fetch (151 chars); verify the page by hand in an ordinary browser",
+      "known_block": false
     },
     "american-airlines-aadvantage-mileu-mastercard": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:42:44.771Z"
     },
     "american-express-business-gold-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-18T13:16:00.590Z"
     },
     "american-express-gold-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:43:11.860Z"
     },
     "amtrak-guest-rewards-mastercard": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "amtrak-guest-rewards-preferred-mastercard": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "apple-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-18T13:16:21.774Z"
     },
     "atlas-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-18T13:16:45.697Z"
     },
     "atmos-rewards-ascent": {
-      "consecutive_skips": 20,
+      "consecutive_skips": 21,
       "last_ok": "2026-11-04T14:06:09.934Z",
-      "last_skip": "2026-12-18T14:31:01.439Z",
+      "last_skip": "2026-12-21T21:26:42.710Z",
       "last_reason": "known block: bankofamerica.com product pages are a client-rendered shell on plain fetch and answer headless Chromium with an Akamai \"Access Denied\" 403 (since 2026-11-06); verify the page by hand in an ordinary browser",
       "known_block": true,
       "browser_first": "2026-10-15T16:18:52.739Z"
     },
     "atmos-rewards-business": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "atmos-rewards-summit": {
-      "consecutive_skips": 20,
+      "consecutive_skips": 21,
       "last_ok": "2026-11-04T14:06:09.934Z",
-      "last_skip": "2026-12-18T14:31:01.439Z",
+      "last_skip": "2026-12-21T21:26:42.710Z",
       "last_reason": "known block: bankofamerica.com product pages are a client-rendered shell on plain fetch and answer headless Chromium with an Akamai \"Access Denied\" 403 (since 2026-11-06); verify the page by hand in an ordinary browser",
       "known_block": true,
       "browser_first": "2026-10-15T16:19:02.969Z"
     },
     "att-points-plus-from-citi": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:43:44.682Z"
     },
     "bank-of-america-cash-rewards-secured": {
-      "consecutive_skips": 20,
+      "consecutive_skips": 21,
       "last_ok": "2026-11-04T14:06:09.934Z",
-      "last_skip": "2026-12-18T14:31:01.439Z",
+      "last_skip": "2026-12-21T21:26:42.710Z",
       "last_reason": "known block: bankofamerica.com product pages are a client-rendered shell on plain fetch and answer headless Chromium with an Akamai \"Access Denied\" 403 (since 2026-11-06); verify the page by hand in an ordinary browser",
       "known_block": true,
       "browser_first": "2026-10-15T16:19:24.577Z"
     },
     "bank-of-america-customized-cash-rewards": {
-      "consecutive_skips": 20,
+      "consecutive_skips": 21,
       "last_ok": "2026-11-04T14:06:09.934Z",
-      "last_skip": "2026-12-18T14:31:01.439Z",
+      "last_skip": "2026-12-21T21:26:42.710Z",
       "last_reason": "known block: bankofamerica.com product pages are a client-rendered shell on plain fetch and answer headless Chromium with an Akamai \"Access Denied\" 403 (since 2026-11-06); verify the page by hand in an ordinary browser",
       "known_block": true,
       "browser_first": "2026-10-15T16:19:35.026Z"
     },
     "bank-of-america-premium-rewards": {
-      "consecutive_skips": 20,
+      "consecutive_skips": 21,
       "last_ok": "2026-11-04T14:06:09.934Z",
-      "last_skip": "2026-12-18T14:31:01.439Z",
+      "last_skip": "2026-12-21T21:26:42.710Z",
       "last_reason": "known block: bankofamerica.com product pages are a client-rendered shell on plain fetch and answer headless Chromium with an Akamai \"Access Denied\" 403 (since 2026-11-06); verify the page by hand in an ordinary browser",
       "known_block": true,
       "browser_first": "2026-10-15T16:19:45.384Z"
     },
     "bank-of-america-premium-rewards-elite": {
-      "consecutive_skips": 20,
+      "consecutive_skips": 21,
       "last_ok": "2026-11-04T14:06:09.934Z",
-      "last_skip": "2026-12-18T14:31:01.439Z",
+      "last_skip": "2026-12-21T21:26:42.710Z",
       "last_reason": "known block: bankofamerica.com product pages are a client-rendered shell on plain fetch and answer headless Chromium with an Akamai \"Access Denied\" 403 (since 2026-11-06); verify the page by hand in an ordinary browser",
       "known_block": true,
       "browser_first": "2026-10-15T16:19:56.186Z"
     },
     "bank-of-america-travel-rewards": {
-      "consecutive_skips": 20,
+      "consecutive_skips": 21,
       "last_ok": "2026-11-04T14:06:09.934Z",
-      "last_skip": "2026-12-18T14:31:01.439Z",
+      "last_skip": "2026-12-21T21:26:42.710Z",
       "last_reason": "known block: bankofamerica.com product pages are a client-rendered shell on plain fetch and answer headless Chromium with an Akamai \"Access Denied\" 403 (since 2026-11-06); verify the page by hand in an ordinary browser",
       "known_block": true,
       "browser_first": "2026-10-15T16:20:06.746Z"
     },
     "bank-of-america-unlimited-cash-rewards": {
-      "consecutive_skips": 20,
+      "consecutive_skips": 21,
       "last_ok": "2026-11-04T14:06:09.934Z",
-      "last_skip": "2026-12-18T14:31:01.439Z",
+      "last_skip": "2026-12-21T21:26:42.710Z",
       "last_reason": "known block: bankofamerica.com product pages are a client-rendered shell on plain fetch and answer headless Chromium with an Akamai \"Access Denied\" 403 (since 2026-11-06); verify the page by hand in an ordinary browser",
       "known_block": true,
       "browser_first": "2026-10-15T16:20:17.237Z"
     },
     "bankamericard": {
-      "consecutive_skips": 20,
+      "consecutive_skips": 21,
       "last_ok": "2026-11-04T14:06:09.934Z",
-      "last_skip": "2026-12-18T14:31:01.439Z",
+      "last_skip": "2026-12-21T21:26:42.710Z",
       "last_reason": "known block: bankofamerica.com product pages are a client-rendered shell on plain fetch and answer headless Chromium with an Akamai \"Access Denied\" 403 (since 2026-11-06); verify the page by hand in an ordinary browser",
       "known_block": true,
       "browser_first": "2026-10-15T16:20:27.360Z"
     },
     "bilt-blue": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "bilt-obsidian": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "bilt-palladium": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "blue-business-cash-card-from-american-express": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:08:43.942Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T20:59:15.203Z"
     },
     "blue-business-plus-credit-card-from-american-express": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-18T13:17:30.366Z"
     },
     "blue-cash-everyday-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:08:59.186Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T20:59:43.109Z"
     },
     "blue-cash-preferred-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:44:45.842Z"
     },
     "british-airways-visa-signature-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "capital-one-platinum": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-18T13:20:56.409Z"
     },
     "capital-one-platinum-secured": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:45:03.390Z"
     },
     "capital-one-quicksilver": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:09:28.179Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:00:19.778Z"
     },
     "capital-one-quicksilver-secured": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:45:20.185Z"
     },
     "capital-one-quicksilverone": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:45:29.134Z"
     },
     "capital-one-savor": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-11-30T14:41:38.707Z"
     },
     "capital-one-savor-student": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-11-30T14:41:47.910Z"
     },
     "capital-one-savorone": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-18T14:27:21.894Z"
     },
     "capital-one-spark-cash-plus": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-04T13:27:46.253Z"
     },
     "capital-one-spark-classic": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-04T13:27:55.652Z"
     },
     "capital-one-venture-business": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-18T13:29:23.047Z"
     },
     "capital-one-venture-rewards": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-11-30T14:42:37.044Z"
     },
     "capital-one-venture-x": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-18T13:29:59.038Z"
     },
     "capital-one-venture-x-business": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-04T13:28:35.145Z"
     },
     "capital-one-ventureone-business": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-04T13:28:44.509Z"
     },
     "capital-one-ventureone-rewards": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T13:39:02.079Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:02:05.370Z"
     },
     "carnival-rewards-mastercard": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-05T14:13:00.924Z"
     },
     "chase-aeroplan": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "chase-freedom-flex": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T13:59:13.868Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "chase-freedom-student": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:09:45.437Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:02:36.855Z"
     },
     "chase-freedom-unlimited": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "chase-ink-business-cash": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "chase-ink-business-preferred": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "chase-ink-business-premier": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "chase-ink-business-unlimited": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "chase-ritz-carlton": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-14T14:16:38.719Z"
     },
     "chase-sapphire-preferred": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "chase-sapphire-reserve": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "chase-sapphire-reserve-business": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "chase-slate-edge": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T14:13:26.554Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:03:21.803Z"
     },
     "citi-aadvantage-executive-world-elite-masterc": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-11-30T14:45:00.040Z"
     },
     "citi-aadvantage-globe": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:49:15.344Z"
     },
     "citi-aadvantage-platinum-select-world-elite-m": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:49:29.868Z"
     },
     "citi-diamond-preferred": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T14:14:20.463Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:04:14.052Z"
     },
     "citi-double-cash": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-14T14:10:22.195Z"
     },
     "citi-secured-mastercard": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T14:15:07.188Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:04:41.175Z"
     },
     "citi-simplicity-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-18T14:28:02.545Z"
     },
     "citi-strata": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:50:40.478Z"
     },
     "citi-strata-elite": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:50:54.979Z"
     },
     "citi-strata-premier": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:51:09.357Z"
     },
     "citibusiness-aadvantage-platinum-select-maste": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:51:23.926Z"
     },
     "costco-anywhere-visa-business-card-by-citi": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T14:16:41.836Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:06:02.672Z"
     },
     "costco-anywhere-visa-card-by-citi": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T14:16:56.615Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:06:16.416Z"
     },
     "delta-skymiles-blue-american-express-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:52:05.002Z"
     },
     "delta-skymiles-gold-american-express-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:52:19.899Z"
     },
     "delta-skymiles-gold-business-american-express-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T14:17:40.794Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:06:57.441Z"
     },
     "delta-skymiles-platinum-american-express-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:52:49.383Z"
     },
     "delta-skymiles-platinum-business-american-express-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-04T13:34:16.586Z"
     },
     "delta-skymiles-reserve-american-express-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:10:29.013Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:07:39.999Z"
     },
     "delta-skymiles-reserve-business-american-express-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-04T13:34:45.205Z"
     },
     "discover-it-cash-back": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:10:41.633Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:08:05.648Z"
     },
     "discover-it-for-students-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T14:28:49.350Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:08:19.534Z"
     },
     "discover-it-miles": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T14:29:03.654Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:08:33.330Z"
     },
     "discover-it-secured-credit-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:54:28.088Z"
     },
     "discover-it-student-chrome-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T14:29:31.826Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:09:00.982Z"
     },
     "disney-inspire-visa": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "disney-premier-visa-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "disney-visa-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "doordash-rewards-mastercard": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:41:26.928Z"
     },
     "etihad-guest-premier-visa-signature": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-14T14:08:58.011Z"
     },
     "etihad-guest-visa-signature": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-14T14:35:53.198Z"
     },
     "fetch-go-american-express": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-09T15:55:26.440Z"
     },
     "fidelity-rewards-visa-signature": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "fifth-third-truly-simple": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-14T14:09:43.461Z"
     },
     "fnbo-complete-rewards-visa-signature": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-09T16:12:31.726Z"
     },
     "ford-rewards-visa-signature": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-14T14:09:55.118Z"
     },
     "gap-encore-mastercard": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-05T14:14:51.156Z"
     },
     "gemini-credit": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T14:30:19.709Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:11:22.249Z"
     },
     "graphite-business-cash-unlimited": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "heb-visa-signature": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-04T13:36:52.590Z"
     },
     "hilton-honors-american-express-aspire-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "hilton-honors-american-express-business-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-04T13:37:07.371Z"
     },
     "hilton-honors-american-express-surpass-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T14:32:33.755Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:11:55.563Z"
     },
     "hilton-honors-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:57:36.185Z"
     },
     "iberia-visa-signature-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "ihg-one-rewards-premier-select": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "ihg-rewards-club-premier-credit-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "ihg-rewards-club-traveler-credit-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "ihg-rewards-premier-business": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "instacart-mastercard": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:41:43.567Z"
     },
     "intuit-business": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "jetblue-business-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "jetblue-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "jetblue-plus-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "jetblue-premier-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "kroger-rewards-mastercard": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-14T14:10:08.465Z"
     },
     "marriott-bonvoy-bevy-american-express": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T14:34:06.875Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:13:10.224Z"
     },
     "marriott-bonvoy-bold-credit-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "marriott-bonvoy-boundless-credit-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "marriott-bonvoy-brilliant-american-express": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:58:40.052Z"
     },
     "marriott-bonvoy-business-american-express": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-04T13:38:36.685Z"
     },
     "my-best-buy-visa": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-04T13:38:48.797Z"
     },
     "myacademy-rewards-mastercard": {
-      "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "consecutive_skips": 1,
+      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_skip": "2026-12-21T21:26:42.710Z",
+      "last_reason": "no extraction returned for this card",
+      "known_block": false
     },
     "navy-federal-cash-rewards": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:11:33.792Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:14:33.960Z"
     },
     "navy-federal-cash-rewards-plus": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T14:42:55.846Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:14:47.548Z"
     },
     "navy-federal-cash-rewards-secured": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:11:48.143Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:15:01.479Z"
     },
     "navy-federal-flagship-premier": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-14T14:26:51.198Z"
     },
     "navy-federal-go-biz-rewards": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:12:02.333Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:15:29.041Z"
     },
     "navy-federal-go-rewards": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T14:57:49.921Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:15:42.808Z"
     },
     "navy-federal-more-rewards-american-express": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T14:58:03.980Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:15:56.696Z"
     },
     "navy-federal-platinum": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T14:58:21.095Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:16:10.662Z"
     },
     "nfl-extra-points-american-express-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "nhl-discover-it": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T14:58:34.074Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:16:23.800Z"
     },
     "paypal-cashback-mastercard": {
-      "consecutive_skips": 20,
+      "consecutive_skips": 21,
       "last_ok": "2026-11-04T14:06:09.934Z",
-      "last_skip": "2026-12-18T14:31:01.439Z",
+      "last_skip": "2026-12-21T21:26:42.710Z",
       "last_reason": "known block: paypal.com answers both plain fetch and headless Chromium with HTTP 403 (since 2026-11-06); verify the page by hand in an ordinary browser",
       "known_block": true,
       "browser_first": "2026-10-18T13:00:54.485Z"
     },
     "penfed-pathfinder-rewards": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-05T14:16:02.562Z"
     },
     "penfed-power-cash-rewards": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-05T14:16:16.598Z"
     },
     "playstation-visa": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T14:59:49.469Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:17:01.397Z"
     },
     "pnc-cash-rewards": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-05T14:16:29.300Z"
     },
     "pnc-cash-unlimited": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-05T14:16:44.082Z"
     },
     "pnc-secured": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-05T14:16:58.530Z"
     },
     "pnc-spend-wise": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-05T14:17:14.946Z"
     },
     "prime-business-world-elite-mastercard": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-05T14:15:49.903Z"
     },
     "princess-cruises-rewards-visa-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T15:05:44.481Z"
     },
     "rakuten-american-express": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T15:05:49.228Z"
     },
     "rei-co-op-mastercard": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:02:15.456Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:18:30.921Z"
     },
     "robinhood-gold-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:02:26.779Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:18:42.249Z"
     },
     "robinhood-platinum": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:02:40.188Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:18:55.608Z"
     },
     "royal-one-plus-visa-signature": {
-      "consecutive_skips": 7,
+      "consecutive_skips": 8,
       "last_ok": null,
-      "last_skip": "2026-12-18T14:31:01.439Z",
+      "last_skip": "2026-12-21T21:26:42.710Z",
       "last_reason": "known block: bankofamerica.com product pages are a client-rendered shell on plain fetch and answer headless Chromium with an Akamai \"Access Denied\" 403 (since 2026-11-06); verify the page by hand in an ordinary browser",
       "known_block": true
     },
     "royal-one-visa-signature": {
-      "consecutive_skips": 7,
+      "consecutive_skips": 8,
       "last_ok": null,
-      "last_skip": "2026-12-18T14:31:01.439Z",
+      "last_skip": "2026-12-21T21:26:42.710Z",
       "last_reason": "known block: bankofamerica.com product pages are a client-rendered shell on plain fetch and answer headless Chromium with an Akamai \"Access Denied\" 403 (since 2026-11-06); verify the page by hand in an ordinary browser",
       "known_block": true
     },
     "safeway-foru-american-express": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-14T14:30:22.229Z"
     },
     "sams-club-mastercard": {
-      "consecutive_skips": 101,
+      "consecutive_skips": 102,
       "last_ok": null,
-      "last_skip": "2026-12-18T14:31:01.439Z",
+      "last_skip": "2026-12-21T21:26:42.710Z",
       "last_reason": "known block: samsclub.com serves a JS-only shell to automated clients and answers direct GraphQL calls with a bot interstitial; headed mode does not help (navigator.webdriver is true either way)",
       "known_block": true
     },
     "samsung-galaxy-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "southwest-rapid-rewards-performance-business-credit-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "southwest-rapid-rewards-plus-credit-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "southwest-rapid-rewards-premier-business-credit-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "southwest-rapid-rewards-premier-credit-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "southwest-rapid-rewards-priority-credit-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "t-mobile-visa": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-16T14:41:50.132Z"
     },
     "target-circle-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-04T13:42:13.520Z"
     },
     "td-double-up": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "the-business-platinum-card-from-american-express": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:03:20.476Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:19:43.922Z"
     },
     "the-platinum-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:03:35.245Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:19:58.506Z"
     },
     "truist-business": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "truist-business-cash-rewards": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "truist-business-premium": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "truist-business-travel-rewards": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "truist-enjoy-beyond": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "truist-enjoy-cash-1-5": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-14T14:31:22.753Z"
     },
     "truist-enjoy-cash-3-2-1": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-14T14:31:31.886Z"
     },
     "truist-enjoy-cash-secured": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-14T14:31:45.450Z"
     },
     "truist-enjoy-travel": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "truist-future": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
+      "last_ok": "2026-12-21T21:26:42.710Z",
       "browser_first": "2026-12-14T14:32:01.036Z"
     },
     "united-business": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "united-club-business": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "united-club-infinite": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "united-explorer": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "united-gateway": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "united-quest": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "us-bank-altitude-connect": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:04:53.440Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:21:26.040Z"
     },
     "us-bank-altitude-go-visa-signature": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:05:07.769Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:21:39.882Z"
     },
     "us-bank-business-essentials": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "us-bank-business-essentials-plus": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "us-bank-cash-plus-visa-signature": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "us-bank-secured": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:05:40.259Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:21:59.976Z"
     },
     "us-bank-shield": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:05:54.296Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:22:13.770Z"
     },
     "us-bank-smartly-visa-signature": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:06:08.263Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:22:27.315Z"
     },
     "venmo-credit-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:06:12.942Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:22:31.957Z"
     },
     "wells-fargo-active-cash": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:06:26.298Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:22:45.087Z"
     },
     "wells-fargo-autograph": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:06:34.999Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:22:59.949Z"
     },
     "wells-fargo-autograph-journey": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:06:49.896Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:23:14.755Z"
     },
     "wells-fargo-choice-privileges-mastercard": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:06:59.237Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:23:24.205Z"
     },
     "wells-fargo-choice-privileges-select-mastercard": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:07:08.441Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:23:33.169Z"
     },
     "wells-fargo-reflect": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:07:17.519Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:23:48.512Z"
     },
     "wells-fargo-signify-business-cash": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z",
-      "browser_first": "2026-11-18T15:07:32.684Z"
+      "last_ok": "2026-12-21T21:26:42.710Z",
+      "browser_first": "2026-12-21T21:24:03.966Z"
     },
     "world-of-hyatt-business-credit-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "world-of-hyatt-credit-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "wyndham-rewards-earner-business-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "wyndham-rewards-earner-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "wyndham-rewards-earner-plus-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     },
     "wyndham-rewards-earner-premier-card": {
       "consecutive_skips": 0,
-      "last_ok": "2026-12-18T14:31:01.439Z"
+      "last_ok": "2026-12-21T21:26:42.710Z"
     }
   }
 }
