@@ -127,6 +127,12 @@ benefits:
     frequency: "one_time"
     category: "travel"
     enrollment_required: true
+  - name: "SIXT Platinum Status"
+    value: 0
+    description: "Complimentary SIXT Platinum status plus 10% off rentals."
+    frequency: "ongoing"
+    category: "car_rental"
+    enrollment_required: false
 tags:
   - premium
   - travel
