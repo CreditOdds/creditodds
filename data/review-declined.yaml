@@ -129,6 +129,10 @@ rewards_added:
 # Every entry below was verified still live on the issuer's page; the
 # detector could not read the earn table (JS-rendered or bot-blocked).
 rewards_removed:
+  - { slug: citibusiness-aadvantage-platinum-select-maste, category: tv_internet_streaming,
+      why: "keep: page says 'Earn 2 AAdvantage miles for your business on every $1 spent at telecommunications merchants and cable and satellite providers' (issue #2496)" }
+  - { slug: truist-business-travel-rewards, category: car_rentals,
+      why: "keep: page says 'Earn 2 miles per dollar spent on airfare, hotels and car rentals' (issue #2496)" }
   - { slug: t-mobile-visa, category: phone,
       why: "keep: page says 'Earn 5% in rewards on any phone, device, or accessory at T-Mobile'; the row models hardware only (issue #2481)" }
   - { slug: venmo-credit-card, category: online_shopping,
@@ -235,6 +239,8 @@ rewards_value:
 
 # Benefit names declined on a specific card.
 benefits:
+  - { slug: fifth-third-truly-simple, name: "Instacart Benefits",
+      why: "Mastercard-wide Instacart offer ($10 off 2nd monthly order + 3 months Instacart+), not a Fifth Third perk; small-value network benefit (sweep 2026-12-25)" }
   - { slug: capital-one-savor, name: "50% Off Handcrafted Beverages",
       why: "Capital One Cafe drink discount: location-limited, below the small-benefits threshold (sweep 2026-12-05)" }
   - { slug: capital-one-savorone, name: "50% Off Handcrafted Beverages",
