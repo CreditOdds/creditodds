@@ -2,7 +2,7 @@
 
 The CreditOdds queue script can create a 1080 × 1350 JPEG and a separate caption for Instagram. It uses the OpenAI editorial illustration from `article_images/` or the original `news_images/` hero. It renders the headline and three takeaways with Sharp. It does not call the image model again.
 
-The extra text request uses the title, summary and first 24,000 characters of the article content or news body. The caption includes the same three bullets between two explanatory paragraphs. The script checks copy length, reported dollar amounts and percentages, and the existing summary attribution rules. These checks do not verify every claim. Inspect dry runs before rolling out prompt changes.
+The extra text request uses the title, summary and first 24,000 characters of the article content or news body. The caption includes the same three bullets between two explanatory paragraphs and ends with “Link in bio.” The service leaves Instagram comments and the profile link alone. The script checks copy length, reported dollar amounts and percentages, and the existing summary attribution rules. These checks do not verify every claim. Inspect dry runs before rolling out prompt changes.
 
 ## Preview
 

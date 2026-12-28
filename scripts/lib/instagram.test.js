@@ -32,7 +32,8 @@ test('copy uses source body, retries invalid JSON and formats the same bullets i
   assert.equal(calls, 2);
   assert.deepEqual(result.bullets, copy.bullets);
   assert.match(result.caption, /\n\n• The annual fee rises to \$100\.\n• Rewards/);
-  assert.ok(result.caption.includes(copy.context));
+  assert.ok(result.caption.endsWith(copy.context + '\n\nLink in bio.'));
+  assert.doesNotMatch(result.caption, /CreditOdds\.com|https?:\/\//i);
 });
 
 test('invalid copy is rejected without truncating material facts', () => {
@@ -96,7 +97,7 @@ test('queue keeps one post and separates Instagram from regular media and copy',
   assert.equal((await sharp(Buffer.from(posts[0].instagram_image_base64, 'base64')).metadata()).format, 'jpeg');
   await main({ ...options, type: 'news' });
   assert.deepEqual(assets.slice(2), ['/news_images/sample.png']);
-  assert.ok(posts[1].instagram_text);
+  assert.ok(posts[1].instagram_text.endsWith('\n\nLink in bio.'));
   failHero = true;
   await main(options);
   assert.equal(posts[2].instagram_text, undefined);

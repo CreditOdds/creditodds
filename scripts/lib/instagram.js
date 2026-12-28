@@ -36,7 +36,7 @@ function formatCopy(data, source) {
     clean(data.intro, 1200),
     bullets.map(b => `• ${b}`).join('\n'),
     clean(data.context, 1200),
-    'Full story at CreditOdds.com',
+    'Link in bio.',
   ].join('\n\n');
   if (caption.length > 2200) throw new Error('Caption exceeds 2200 characters');
 
