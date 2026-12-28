@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:58:33.962Z",
+  "generated_at": "2026-12-28T21:18:27.861Z",
   "count": 1128,
   "stores": [
     {
@@ -13,11 +13,7 @@
         "online_shopping"
       ],
       "website": "https://www.1800contacts.com",
-      "intro": "1-800 Contacts is the largest direct-to-consumer retailer of contact lenses in the\nUnited States, shipping name-brand lenses from Acuvue, Bausch + Lomb, Alcon, and\nCooperVision straight to customers who upload a valid prescription. It also runs a\ntelehealth-style online eye exam and prescription renewal service in some states.\nThere is no 1-800 Contacts co-brand credit card, so the purchase simply codes as\nonline shopping. A flat-rate cashback card or one with an online shopping bonus\ncategory is the most reliable way to earn on orders, and FSA or HSA cards are\ncommonly accepted since lenses are an eligible medical expense.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.52869.1000000002&trid=1552713.158602&foc=16&fot=9999&fos=6",
-        "network": "flexoffers"
-      }
+      "intro": "1-800 Contacts is the largest direct-to-consumer retailer of contact lenses in the\nUnited States, shipping name-brand lenses from Acuvue, Bausch + Lomb, Alcon, and\nCooperVision straight to customers who upload a valid prescription. It also runs a\ntelehealth-style online eye exam and prescription renewal service in some states.\nThere is no 1-800 Contacts co-brand credit card, so the purchase simply codes as\nonline shopping. A flat-rate cashback card or one with an online shopping bonus\ncategory is the most reliable way to earn on orders, and FSA or HSA cards are\ncommonly accepted since lenses are an eligible medical expense.\n"
     },
     {
       "name": "1-800-Flowers",
@@ -41,9 +37,8 @@
       "website": "https://www.1800packrat.com",
       "intro": "1-800-PACK-RAT delivers portable storage containers to a customer's driveway for\ndo-it-yourself packing, then either picks the unit up for offsite storage or hauls\nit to a new address, competing with PODS and U-Haul in the moving and storage space.\nIt is owned by U-Haul's parent company but operates under its own brand and pricing.\nThere is no PACK-RAT credit card, and orders typically code as general online\nshopping or a moving service rather than a dedicated storage category, so a flat-rate\ncashback card or one with a broad online purchases bonus is the practical choice\nwhen booking a container rental online.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.15653.2015612&trid=1552713.243983&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "up to 50% off with code SPRING50"
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.15653&trid=1552713.243983&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.1800packrat.com",
+        "network": "flexoffers"
       }
     },
     {
@@ -61,9 +56,8 @@
       "website": "https://www.1800petmeds.com",
       "intro": "1-800-PetMeds is one of the oldest direct-to-consumer pet pharmacies in the country,\nshipping prescription medications, flea and tick preventives, and general pet health\nand wellness products for dogs and cats without requiring a trip to the vet or a\nlocal pharmacy counter. It works with a customer's veterinarian to verify prescriptions\nbefore fulfilling orders. There is no PetMeds co-brand card, so a card that bonuses\npet supplies purchases, or failing that a flat-rate cashback card, is the best way\nto earn on recurring medication and wellness orders.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.9643.322259&trid=1552713.187444&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.9643&trid=1552713.187444&foc=17&fot=9999&fos=6&url=https%3A%2F%2F1800petmeds.com",
         "network": "flexoffers",
-        "offer": "40% off your first order with code NEW40",
         "banner": {
           "image": "https://www.pjatr.com/b/4-438850-47736-219166",
           "width": 300,
@@ -159,7 +153,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=1.36145.1010001182&trid=1552713.190539&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "15% off your first purchase"
+        "offer": "15% off your first purchase with email signup"
       }
     },
     {
@@ -393,9 +387,8 @@
       "website": "https://www.aeropostale.com",
       "intro": "Aeropostale is a teen-focused mall apparel brand selling casual basics, hoodies, and logo tees. Buying online runs through as online shopping or general retail, where a portal or rotating-category bonus can help, while in-store swipes usually fall to your flat-rate card since clothing rarely earns a standalone bonus.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.5423.277877&trid=1552713.190392&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "free shipping over $50"
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.5423&trid=1552713.190392&foc=17&fot=9999&fos=6&url=https%3A%2F%2Faeropostale.com",
+        "network": "flexoffers"
       }
     },
     {
@@ -410,7 +403,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.9946&trid=1552713.175791&foc=17&fot=9999&fos=6&url=",
         "network": "flexoffers",
-        "offer": "free shipping",
+        "offer": "free shipping on orders over $75",
         "banner": {
           "image": "https://www.pntrac.com/b/4-474496-47736-272782",
           "width": 300,
@@ -432,9 +425,8 @@
       "website": "https://www.aesop.com",
       "intro": "Aesop is an Australian skincare, haircare, and fragrance brand known for its\nminimalist amber-glass packaging and botanically formulated products, sold\nthrough standalone boutiques, department store counters, and its own website.\nL'Oreal acquired the brand in 2023. There is no Aesop credit card, so purchases\ncode as general online shopping or beauty retail depending on the merchant\ncategory assigned by the card network. A flat-rate cashback card or one that\nbonuses online shopping is the straightforward way to earn on an order.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.9664.622458&trid=1552713.234849&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.9664&trid=1552713.234849&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.aesop.com%2F",
         "network": "flexoffers",
-        "offer": "15% off",
         "banner": {
           "image": "https://www.pntra.com/b/4-429953-47736-220465",
           "width": 300,
@@ -522,7 +514,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.15608.2071037&trid=1552713.235201&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "15% off your first order"
+        "offer": "15% off your first eSIM with code NEWTOAIRALO15"
       }
     },
     {
@@ -634,8 +626,7 @@
       "intro": "Alibaba.com is the world's largest business-to-business wholesale marketplace, where small businesses source inventory, packaging, and custom manufacturing directly from suppliers, mostly overseas. It is the wholesale sibling of AliExpress: order minimums are higher, unit prices far lower, and payments run through Alibaba's Trade Assurance escrow, coding as an online marketplace purchase.\n\nSourcing runs are business spend, so business cards shine here: Amex Blue Business Plus earns 2x on everything, and Chase Ink Business Unlimited pays a flat 1.5 percent. Watch for foreign-transaction fees on cards that charge them, since some supplier payments settle abroad.\n",
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156100.274315&trid=1552713.207736&foc=17&fot=9999&fos=6&url=",
-        "network": "flexoffers",
-        "offer": "$20 off"
+        "network": "flexoffers"
       }
     },
     {
@@ -731,13 +722,8 @@
       "website": "https://www.aloyoga.com",
       "intro": "Alo Yoga is a Los Angeles activewear brand built around yoga and studio-inspired\nleggings, tops, and outerwear, and it has expanded into a broader lifestyle brand\nwith its own cafes and wellness clubs in some cities. It sells through standalone\nstores, select department stores, and its own website. There is no Alo Yoga credit\ncard, so purchases code as apparel or general online shopping. A card that bonuses\nonline shopping, or a flat-rate cashback card, is the straightforward way to earn\non an order.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.9050.342887&trid=1552713.199850&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "banner": {
-          "image": "https://www.pjtra.com/b/4-330063-47736-170958",
-          "width": 300,
-          "height": 250
-        }
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.1000009050&trid=1552713.199850&foc=17&fot=9999&fos=6&url=https%3A%2F%2Faloyoga.com",
+        "network": "flexoffers"
       }
     },
     {
@@ -891,7 +877,7 @@
       "website": "https://www.americanstandard-us.com",
       "intro": "American Standard is a longstanding U.S. maker of bathroom and kitchen fixtures,\nincluding toilets, sinks, faucets, and bathtubs, sold directly online as well as\nthrough home improvement retailers and plumbing supply stores. The brand has been\na fixture of American plumbing since the early 1900s. There is no American\nStandard credit card, so a purchase codes as home improvement or general online\nshopping. A card that bonuses home improvement spending, or a flat-rate cashback\ncard, is the practical way to earn on fixtures ordered for a renovation.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156139.52732.4611686018427605197&trid=1552713.245525&foc=16&fot=9999&fos=6",
+        "url": "https://americanstandardus.fxo.co/g/1552713/245525/4611686018427605197/DxCPTgc",
         "network": "flexoffers"
       }
     },
@@ -983,7 +969,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=1.52750.1000000259&trid=1552713.243843&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "up to 40% off"
+        "offer": "up to 40% off kits and sets"
       }
     },
     {
@@ -1036,7 +1022,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=1.43469.1000000368&trid=1552713.201036&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "up to 50% off"
+        "offer": "up to 50% off corporate purchases"
       }
     },
     {
@@ -1172,17 +1158,7 @@
         "select_clothing"
       ],
       "website": "https://www.ariat.com",
-      "intro": "Ariat makes western and English riding boots, work boots, and equestrian-inspired\napparel, built around performance footwear technology adapted from athletic shoes\nand marketed to riders, ranchers, and outdoor workers. It sells through its own\nwebsite, specialty western and tack stores, and farm supply retailers. There is\nno Ariat credit card, so a direct purchase codes as apparel or general online\nshopping. A card that bonuses online shopping or clothing purchases, or a\nflat-rate cashback card, is the practical way to earn on a purchase.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.10644.696794&trid=1552713.240088&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "10% off your first purchase",
-        "banner": {
-          "image": "https://a.impactradius-go.com/display-ad/10644-905347",
-          "width": 300,
-          "height": 250
-        }
-      }
+      "intro": "Ariat makes western and English riding boots, work boots, and equestrian-inspired\napparel, built around performance footwear technology adapted from athletic shoes\nand marketed to riders, ranchers, and outdoor workers. It sells through its own\nwebsite, specialty western and tack stores, and farm supply retailers. There is\nno Ariat credit card, so a direct purchase codes as apparel or general online\nshopping. A card that bonuses online shopping or clothing purchases, or a\nflat-rate cashback card, is the practical way to earn on a purchase.\n"
     },
     {
       "name": "Art.com",
@@ -1248,7 +1224,7 @@
       "website": "https://www.ashimaryhair.com",
       "intro": "Ashimary Hair is a hair brand selling human-hair wigs, bundles, and lace-front extensions\ndirect at ashimaryhair.com. There is no Ashimary Hair co-brand credit card, so purchases\nearn the most on a card with a strong online shopping multiplier or a dependable flat-rate\ncashback card.\n",
       "affiliate": {
-        "url": "https://www.kqzyfj.com/click-101737824-17357701",
+        "url": "https://www.jdoqocy.com/click-101737824-15820774?url=https%3A%2F%2Fwww.ashimaryhair.com%2F",
         "network": "cj"
       }
     },
@@ -1278,12 +1254,7 @@
         "select_clothing"
       ],
       "website": "https://www.asics.com",
-      "intro": "ASICS is a Japanese athletic footwear and apparel maker best known for its running\nshoe lines like the Gel-Kayano and Nimbus, and it has a loyal following among\nserious runners and gym-goers in addition to broad casual sneaker demand. The\ncompany also owns the Onitsuka Tiger fashion sneaker label. There is no ASICS\nco-brand credit card, so a purchase from asics.com codes as apparel, sporting\ngoods, or general online shopping depending on the card issuer's merchant coding.\nA flat-rate cashback card or one that bonuses online shopping is the safest bet.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.40996.1000000724&trid=1552713.180034&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "30% off"
-      }
+      "intro": "ASICS is a Japanese athletic footwear and apparel maker best known for its running\nshoe lines like the Gel-Kayano and Nimbus, and it has a loyal following among\nserious runners and gym-goers in addition to broad casual sneaker demand. The\ncompany also owns the Onitsuka Tiger fashion sneaker label. There is no ASICS\nco-brand credit card, so a purchase from asics.com codes as apparel, sporting\ngoods, or general online shopping depending on the card issuer's merchant coding.\nA flat-rate cashback card or one that bonuses online shopping is the safest bet.\n"
     },
     {
       "name": "ASOS",
@@ -1303,9 +1274,8 @@
       "website": "https://www.aspendental.com",
       "intro": "Aspen Dental is a network of over 1,100 independently owned dental practices across the\nUnited States, offering general dentistry, dentures, and emergency care with same-day\nappointments at many locations. Each office is run by a local dentist, though the brand\nprovides shared branding and back-office support across the network. There's no Aspen\nDental co-brand credit card, so for the office visit or treatment charge itself, a general\nflat-rate cashback card or a card that earns bonus rewards on general or drugstore-adjacent\npurchases is the more useful strategy, since dental care doesn't map cleanly to a bonus\ncategory most issuers track.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.20979.3298152&trid=1552713.239908&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.20979&trid=1552713.239908&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.aspendental.com%2F",
         "network": "flexoffers",
-        "offer": "20% off",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/20979-3743195",
           "width": 728,
@@ -1419,7 +1389,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=1.42643.1000000306&trid=1552713.193704&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "up to 18% off"
+        "offer": "up to 18% off with work email signup"
       }
     },
     {
@@ -1460,7 +1430,6 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.8547.483063&trid=1552713.190782&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "25% off with code A25OFF1000",
         "banner": {
           "image": "https://www.pntrs.com/b/4-440633-47736-153328",
           "width": 300,
@@ -1482,9 +1451,8 @@
       "website": "https://www.avis.com",
       "intro": "Avis is one of the three large U.S. car-rental brands, sister company to Budget under\nAvis Budget Group. Rentals code as car rentals on every card we track. Several\npremium cards confer Avis President's Club status (Amex Platinum, Capital One Venture\nX) which adds a guaranteed upgrade plus free additional driver. Booking via a card's\ntravel portal earns the portal bonus rate but may forfeit Avis Preferred earnings\nand direct-booking promo codes.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.110000459.1011178499&trid=1552713.235866&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.110000459&trid=1552713.235866&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.avis.com%2Fen%2Fhome",
         "network": "flexoffers",
-        "offer": "the free upgrade offer",
         "banner": {
           "image": "https://console.partnerize.com/upload/5c867a962a91aavis_web_300250_logo_pos.png",
           "width": 300,
@@ -1531,9 +1499,8 @@
       "website": "https://www.babylist.com",
       "intro": "Babylist is an online baby registry and marketplace that lets expecting parents build a\nsingle universal registry pulling in products from any retailer, alongside its own\nBabylist Shop for gear, nursery items, and essentials. The platform has become one of the\nmost widely used registry tools in the U.S., expanding into health content and a Health\nbrand for insurance-covered breast pumps. There's no Babylist co-brand credit card, so\npurchases through the Babylist Shop are best routed through a general online shopping\nrewards card or a flat-rate cashback card.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.13580.1458037&trid=1552713.237794&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.13580&trid=1552713.237794&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.babylist.com%2F",
         "network": "flexoffers",
-        "offer": "10% off",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/13580-2963771",
           "width": 468,
@@ -1553,7 +1520,8 @@
       "intro": "Banana Republic is the upscale apparel brand within Gap Inc, positioned above Gap and\nOld Navy with workwear, suiting, and elevated basics across roughly 400 stores plus a\ngrowing factory outlet network. The in-house Banana Republic Rewards Mastercard from\nBarclays earns accelerated points across all Gap Inc banners, while general-purpose\ncards typically code purchases as department store in-mall and online shopping for\nbananarepublic.gap.com orders.\n",
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.10152.821953&trid=1552713.196751&foc=16&fot=9999&fos=6",
-        "network": "flexoffers"
+        "network": "flexoffers",
+        "cta": "Shop Banana Republic Factory"
       }
     },
     {
@@ -1711,8 +1679,7 @@
       "intro": "Beautyrest is a longstanding mattress brand under Serta Simmons Bedding, known for\npocketed-coil innerspring designs and, more recently, cooling and hybrid mattress lines\nsold online and through furniture and mattress retailers nationwide. It's one of the\noldest mattress brands in the U.S. market, with roots dating back over a century. There's\nno Beautyrest co-brand credit card, so a furniture store bonus category card is the\nstrongest fit for a mattress purchase, with a general online shopping or flat-rate\ncashback card as the alternative when buying direct from beautyrest.com.\n",
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.10598.1938255&trid=1552713.248817&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "50% off"
+        "network": "flexoffers"
       }
     },
     {
@@ -1764,7 +1731,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=1.24765.169441110001948&trid=1552713.169943&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "15% off"
+        "offer": "15% off when you join the loyalty program"
       }
     },
     {
@@ -1866,11 +1833,7 @@
         "department_stores"
       ],
       "website": "https://www.betseyjohnson.com",
-      "intro": "Betsey Johnson is the famously whimsical fashion brand known for party dresses, novelty heels and handbags, and maximalist jewelry. Direct orders from betseyjohnson.com code as online apparel retail, while the brand also sells widely through department stores like Macy's and Bloomingdale's.\n\nApparel spend has good category coverage: U.S. Bank Cash+ offers a select clothing stores option that can pay 5 percent when the charge classifies as apparel, Bank of America Customized Cash set to online shopping earns 3 percent direct, and buying through a department store instead can tap department-store bonus categories.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.37850&trid=1552713.159569&foc=17&fot=9999&fos=6&url=",
-        "network": "flexoffers"
-      }
+      "intro": "Betsey Johnson is the famously whimsical fashion brand known for party dresses, novelty heels and handbags, and maximalist jewelry. Direct orders from betseyjohnson.com code as online apparel retail, while the brand also sells widely through department stores like Macy's and Bloomingdale's.\n\nApparel spend has good category coverage: U.S. Bank Cash+ offers a select clothing stores option that can pay 5 percent when the charge classifies as apparel, Bank of America Customized Cash set to online shopping earns 3 percent direct, and buying through a department store instead can tap department-store bonus categories.\n"
     },
     {
       "name": "Better World Books",
@@ -2392,12 +2355,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.110005992&trid=1552713.228055&foc=17&fot=9999&fos=6&url=",
         "network": "flexoffers",
-        "offer": "free shipping",
-        "banner": {
-          "image": "https://media.pepperjamnetwork.com/banners/9844/460099_1632415633",
-          "width": 300,
-          "height": 250
-        }
+        "offer": "free shipping"
       }
     },
     {
@@ -2540,7 +2498,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.18734&trid=1552713.216081&foc=17&fot=9999&fos=6&url=",
         "network": "flexoffers",
-        "offer": "free shipping on orders $200"
+        "offer": "free shipping on orders of $200 or more"
       }
     },
     {
@@ -2585,7 +2543,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.110100467.1100135418&trid=1552713.235827&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "up to 35% off",
+        "offer": "up to 35% off with Pay Now",
         "banner": {
           "image": "https://console.partnerize.com/upload/5cbf6fd0ac930BU_web_rgb_rev_stacked_300_250.jpg",
           "width": 300,
@@ -2606,7 +2564,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.101100538.1011107121&trid=1552713.235867&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "20% off with code 20DIS",
+        "offer": "20% off base rates with code 20DIS",
         "banner": {
           "image": "https://console.partnerize.com/upload/5bc4f3beb2b6110675886-1525797142000.jpg",
           "width": 300,
@@ -2677,7 +2635,7 @@
       "website": "https://www.bulletproof.com",
       "intro": "Bulletproof is the brand that popularized butter coffee, selling its coffee beans, MCT and Brain Octane oils, collagen protein, and supplements direct from bulletproof.com, mostly on subscribe-and-save reorders. Direct orders code as online retail rather than groceries, even though it is pantry spend.\n\nFor recurring subscriptions, a steady rate wins: Bank of America Customized Cash set to online shopping earns 3 percent every month, and a Freedom Flex online-retail quarter is the moment to prepay or stock up at 5 percent. Buying Bulletproof products at a grocery store instead unlocks Amex Blue Cash Preferred's 6 percent.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.54192&trid=1552713.250009&foc=17&fot=9999&fos=6&url=",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.57691&trid=1552713.250009&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.bulletproof.com%2F",
         "network": "flexoffers"
       }
     },
@@ -2790,12 +2748,7 @@
         "travel"
       ],
       "website": "https://www.caesars.com",
-      "intro": "Caesars Rewards is the loyalty program spanning Caesars Entertainment's casino resorts,\nincluding Caesars Palace, Harrah's, Horseshoe, and Paris Las Vegas properties across the\nUS. Unlike most brands, Caesars does have a co-brand credit card lineup: the no-annual-fee\nCaesars Rewards Visa and the premium Caesars Rewards Prestige Visa Signature, both issued\nby Comenity/Bread Financial, which earn bonus Reward Credits on stays, dining, and\nentertainment at Caesars properties. Shoppers without one of those cards can still lean\non a general hotel or travel rewards card when booking a room.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156178.6145.3660150&trid=1552713.194743&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "33% off"
-      }
+      "intro": "Caesars Rewards is the loyalty program spanning Caesars Entertainment's casino resorts,\nincluding Caesars Palace, Harrah's, Horseshoe, and Paris Las Vegas properties across the\nUS. Unlike most brands, Caesars does have a co-brand credit card lineup: the no-annual-fee\nCaesars Rewards Visa and the premium Caesars Rewards Prestige Visa Signature, both issued\nby Comenity/Bread Financial, which earn bonus Reward Credits on stays, dining, and\nentertainment at Caesars properties. Shoppers without one of those cards can still lean\non a general hotel or travel rewards card when booking a room.\n"
     },
     {
       "name": "Café Appliances",
@@ -2851,9 +2804,8 @@
       "parent_company": "Calzedonia Group",
       "intro": "Calzedonia is an Italian hosiery and swimwear retailer, part of the Calzedonia Group that\nalso owns Intimissimi and Tezenis, known for tights, leggings, and beachwear sold through\nboutiques across Europe and a US e-commerce site. It has no co-brand credit card, so\nshoppers ordering online should use a select-clothing or general online shopping rewards\ncard rather than looking for a store-specific option.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.43180.1000000423&trid=1552713.199589&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "50% off select styles"
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.43180&trid=1552713.199589&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fcalzedonia.com",
+        "network": "flexoffers"
       }
     },
     {
@@ -2908,16 +2860,7 @@
         "online_shopping"
       ],
       "website": "https://www.care.com",
-      "intro": "Care.com is an online marketplace connecting families with babysitters, nannies, senior\ncaregivers, pet sitters, and housekeepers, plus background-check and payroll tools for\nmanaging caregivers directly. It carries no co-brand credit card, so members paying\nmembership fees or premium background checks through the site should use a general online\nshopping or flat-rate cashback rewards card.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.12834.976006&trid=1552713.158931&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "banner": {
-          "image": "https://a.impactradius-go.com/display-ad/12834-998306",
-          "width": 300,
-          "height": 250
-        }
-      }
+      "intro": "Care.com is an online marketplace connecting families with babysitters, nannies, senior\ncaregivers, pet sitters, and housekeepers, plus background-check and payroll tools for\nmanaging caregivers directly. It carries no co-brand credit card, so members paying\nmembership fees or premium background checks through the site should use a general online\nshopping or flat-rate cashback rewards card.\n"
     },
     {
       "name": "Carhartt",
@@ -2931,7 +2874,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.16441.1470306&trid=1552713.172497&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "free US ground shipping",
+        "offer": "free US ground shipping for Groundbreakers members",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/16441-1470083",
           "width": 300,
@@ -3099,7 +3042,7 @@
       "website": "https://www.celebritycruises.com",
       "intro": "Celebrity Cruises positions itself in the premium contemporary segment under the Royal Caribbean Group umbrella. Fares paid directly usually code as travel and earn on cards with a travel category bonus, though cruise lines can code unpredictably. To be safe, lean on a card that explicitly counts cruises as travel or a strong flat-rate everyday card.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.50028&trid=1552713.230239&foc=17&fot=9999&fos=6&url=",
+        "url": "https://celebritycruises.fxo.co/g/1552713/230239/1000000514/DxCPTgc",
         "network": "flexoffers"
       }
     },
@@ -3365,16 +3308,7 @@
         "select_clothing"
       ],
       "website": "https://www.chubbiesshorts.com",
-      "intro": "Chubbies built a cult following on 5.5-inch-inseam weekend shorts and has since expanded into swim trunks, polos, and loungewear with the same retro-Americana streak. Orders from chubbiesshorts.com code as online apparel retail, with the brand's Fourth of July-adjacent drops driving most of its hype cycles.\n\nApparel categories cover it well: U.S. Bank Cash+ with select clothing stores chosen can pay 5 percent when the charge classifies as apparel, Bank of America Customized Cash set to online shopping earns 3 percent, and rotating-category quarters covering online retail occasionally beat both.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.16759&trid=1552713.249484&foc=17&fot=9999&fos=6&url=",
-        "network": "flexoffers",
-        "banner": {
-          "image": "https://a.impactradius-go.com/display-ad/16759-2006654",
-          "width": 300,
-          "height": 250
-        }
-      }
+      "intro": "Chubbies built a cult following on 5.5-inch-inseam weekend shorts and has since expanded into swim trunks, polos, and loungewear with the same retro-Americana streak. Orders from chubbiesshorts.com code as online apparel retail, with the brand's Fourth of July-adjacent drops driving most of its hype cycles.\n\nApparel categories cover it well: U.S. Bank Cash+ with select clothing stores chosen can pay 5 percent when the charge classifies as apparel, Bank of America Customized Cash set to online shopping earns 3 percent, and rotating-category quarters covering online retail occasionally beat both.\n"
     },
     {
       "name": "Church's Chicken",
@@ -3434,12 +3368,7 @@
         "department_stores"
       ],
       "website": "https://www.clarks.com",
-      "intro": "Clarks is a heritage British shoemaker known for Desert Boots and cushioned comfort footwear. Online orders code as online shopping or general retail and can earn through a portal, but in-person purchases usually default to flat-rate since footwear rarely qualifies for a bonus rate.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156178.124082.3714472&trid=1552713.159764&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "15% off when you sign up"
-      }
+      "intro": "Clarks is a heritage British shoemaker known for Desert Boots and cushioned comfort footwear. Online orders code as online shopping or general retail and can earn through a portal, but in-person purchases usually default to flat-rate since footwear rarely qualifies for a bonus rate.\n"
     },
     {
       "name": "Clé de Peau Beauté",
@@ -3467,7 +3396,7 @@
       "website": "https://www.clearme.com",
       "intro": "CLEAR Plus is the biometric identity lane at 50-plus US airports that lets members verify with eyes or fingerprints and skip to the front of security, stacking with TSA PreCheck rather than replacing it. The annual membership bills from clearme.com and codes as a travel purchase on most networks.\n\nBefore paying full freight, check your wallet: Amex Platinum and Amex Green carry statement credits that cover most or all of a CLEAR Plus membership, and several airline and hotel programs discount it. Paying out of pocket, a travel-category card like Chase Sapphire Preferred at 2x is the sensible vehicle.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.23636&trid=1552713.245749&foc=17&fot=9999&fos=6&url=",
+        "url": "https://clearme.fxo.co/g/1552713/245749/3219023/DxCPTgc",
         "network": "flexoffers",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/23636-2796426",
@@ -3490,12 +3419,7 @@
       "intro": "Click & Grow is a maker of self-watering indoor smart gardens and plant pods for growing\nherbs and greens at home, sold at clickandgrow.com. There is no Click & Grow co-brand credit\ncard, so purchases earn the most on a card with a strong online shopping multiplier or a\ndependable flat-rate cashback card.\n",
       "affiliate": {
         "url": "https://www.dpbolvw.net/click-101737824-11792320",
-        "network": "cj",
-        "banner": {
-          "image": "https://www.ftjcfx.com/image-101737824-11797179",
-          "width": 300,
-          "height": 250
-        }
+        "network": "cj"
       }
     },
     {
@@ -3509,7 +3433,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=1.24775.1010002498&trid=1552713.193625&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "6 free samples"
+        "offer": "one free sample per $15 spent, up to six"
       }
     },
     {
@@ -3562,9 +3486,8 @@
       "website": "https://www.colehaan.com",
       "intro": "Cole Haan is an American footwear and accessories brand known for dress shoes, loafers,\nand its Grand series that blends dress styling with sneaker-like comfort technology, sold\nthrough its own stores, outlets, and site. It has no co-brand credit card, so a\nselect-clothing or general online shopping rewards card is the better fit for a Cole Haan\npurchase rather than a store-specific option.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.45770.1000000714&trid=1552713.196522&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "up to 60% off sale items"
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.45770&trid=1552713.196522&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fcolehaan.com",
+        "network": "flexoffers"
       }
     },
     {
@@ -3588,16 +3511,7 @@
         "online_shopping"
       ],
       "website": "https://www.cometeer.com",
-      "intro": "Cometeer is a direct-to-consumer coffee subscription that ships flash-frozen pucks of\nconcentrated coffee brewed from beans sourced through well-known roasters, meant to be\nthawed or blended with hot or cold water at home. There is no Cometeer co-brand credit\ncard, so a dining rewards card that covers coffee and beverage purchases, or a general\nonline shopping card, is the right way to earn on a subscription order.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.15716.1950739&trid=1552713.228152&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "banner": {
-          "image": "https://a.impactradius-go.com/display-ad/15716-1974162",
-          "width": 300,
-          "height": 250
-        }
-      }
+      "intro": "Cometeer is a direct-to-consumer coffee subscription that ships flash-frozen pucks of\nconcentrated coffee brewed from beans sourced through well-known roasters, meant to be\nthawed or blended with hot or cold water at home. There is no Cometeer co-brand credit\ncard, so a dining rewards card that covers coffee and beverage purchases, or a general\nonline shopping card, is the right way to earn on a subscription order.\n"
     },
     {
       "name": "Coofandy",
@@ -3679,7 +3593,7 @@
       "website": "https://www.corsair.com",
       "intro": "Corsair is a major PC gaming hardware maker known for mechanical keyboards, mice,\nheadsets, power supplies, memory, cases, and liquid coolers, sold directly and through\nretailers like Best Buy and Amazon. There is no Corsair-branded credit card, so buyers\nupgrading a gaming rig through corsair.com should reach for an electronics category card\nor a general online shopping rewards card instead of looking for a store-specific option.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.8513.2643428&trid=1552713.233391&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.8513&trid=1552713.233391&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.corsair.com%2F",
         "network": "flexoffers",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/8513-1955024",
@@ -3705,7 +3619,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=1.42840.1000000776&trid=1552713.227732&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "10% off your first order"
+        "offer": "10% off your first order when you sign up for updates"
       }
     },
     {
@@ -3718,9 +3632,8 @@
       "website": "https://www.cosori.com",
       "intro": "Cosori is a consumer kitchen appliance brand best known for its air fryers, along with\nblenders, kettles, and other small countertop appliances, sold heavily through Amazon as\nwell as its own site. It carries no co-brand credit card, so an electronics category card\nor a general online shopping rewards card is the right choice for a Cosori purchase.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.41709.3818110&trid=1552713.245911&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.41709&trid=1552713.245911&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fcosori.com",
         "network": "flexoffers",
-        "offer": "10% off sitewide",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/41709-3745595",
           "width": 300,
@@ -3773,7 +3686,7 @@
       "website": "https://www.cox.com",
       "intro": "Cox Communications is one of the largest privately held broadband providers in the US, bundling internet, cable TV, and home phone. Recurring Cox bills code as a cable or internet purchase, so they only earn elevated rewards on a card carrying an internet or cable category bonus. Without one, route the autopay to your best flat-rate card and pocket the points monthly.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.101100508.1011106275&trid=1552713.203132&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.101100508&trid=1552713.203132&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.cox.com%2Fresidential%2Fhome.html",
         "network": "flexoffers"
       }
     },
@@ -3827,7 +3740,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.8119.2132677&trid=1552713.156899&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "15% off with Crocs Club",
+        "offer": "15% off your first purchase when you join Crocs Club",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/8119-471622",
           "width": 300,
@@ -4031,12 +3944,7 @@
         "select_clothing"
       ],
       "website": "https://www.davidsbridal.com",
-      "intro": "David's Bridal is one of the largest wedding retailers in the United States, selling\nbridal gowns, bridesmaid dresses, prom wear, and wedding accessories through hundreds of\nstores and its online catalog. The chain has gone through multiple bankruptcy\nreorganizations in recent years but continues operating as a go-to option for\nbudget-conscious wedding parties. There's no David's Bridal co-brand credit card, so\nshoppers outfitting a wedding party should reach for a card that earns well on clothing\nor general online shopping purchases, since a single order can easily run into four\nfigures once alterations and accessories are included.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.52798.1000000070&trid=1552713.235285&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "10% off"
-      }
+      "intro": "David's Bridal is one of the largest wedding retailers in the United States, selling\nbridal gowns, bridesmaid dresses, prom wear, and wedding accessories through hundreds of\nstores and its online catalog. The chain has gone through multiple bankruptcy\nreorganizations in recent years but continues operating as a go-to option for\nbudget-conscious wedding parties. There's no David's Bridal co-brand credit card, so\nshoppers outfitting a wedding party should reach for a card that earns well on clothing\nor general online shopping purchases, since a single order can easily run into four\nfigures once alterations and accessories are included.\n"
     },
     {
       "name": "Daz 3D",
@@ -4217,7 +4125,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=1.40620.1000000137&trid=1552713.226144&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "up to 30% off"
+        "offer": "up to 30% off value kits"
       }
     },
     {
@@ -4253,7 +4161,8 @@
       "intro": "DEWALT is one of the largest power tool and outdoor equipment brands sold in the United\nStates, covering cordless drills, saws, batteries, and job site accessories aimed at both\ntradespeople and serious DIYers. It's owned by Stanley Black & Decker and sold through big\nbox retailers like Home Depot and Lowe's as well as its own online store. There's no DEWALT\nco-brand credit card, so shoppers buying direct at dewalt.com are best served by a card\nthat earns a strong rate on home improvement purchases or a flat-rate cashback card, since\nDEWALT itself doesn't run its own rewards program on card spend.\n",
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156099.27569.1152773&trid=1552713.237589&foc=16&fot=9999&fos=6",
-        "network": "flexoffers"
+        "network": "flexoffers",
+        "cta": "Shop DEWALT coolers"
       }
     },
     {
@@ -4364,7 +4273,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.9933.288188&trid=1552713.211526&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "40% off your next order"
+        "offer": "40% off your next order with text signup"
       }
     },
     {
@@ -4389,11 +4298,7 @@
       ],
       "website": "https://www.dinnerly.com",
       "parent_company": "Marley Spoon",
-      "intro": "Dinnerly is a budget-focused meal kit delivery service operated by Marley Spoon, positioned\nas a lower-cost alternative to HelloFresh or Blue Apron by trimming packaging and recipe\ncomplexity to keep per-serving prices down. Subscribers pick weekly recipes online and\nreceive pre-portioned ingredients by mail. There's no Dinnerly co-brand credit card, so the\nweekly or monthly charge is best routed through a card that earns a bonus on dining or\nonline grocery-adjacent purchases, since meal kit charges typically code closer to food\ndelivery than standard retail.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156178.10033&trid=1552713.195361&foc=17&fot=9999&fos=6&url=",
-        "network": "flexoffers"
-      }
+      "intro": "Dinnerly is a budget-focused meal kit delivery service operated by Marley Spoon, positioned\nas a lower-cost alternative to HelloFresh or Blue Apron by trimming packaging and recipe\ncomplexity to keep per-serving prices down. Subscribers pick weekly recipes online and\nreceive pre-portioned ingredients by mail. There's no Dinnerly co-brand credit card, so the\nweekly or monthly charge is best routed through a card that earns a bonus on dining or\nonline grocery-adjacent purchases, since meal kit charges typically code closer to food\ndelivery than standard retail.\n"
     },
     {
       "name": "DirectDeals",
@@ -4564,9 +4469,8 @@
       "website": "https://www.dooney.com",
       "intro": "Dooney & Bourke is an American leather goods maker founded in 1975, known for handbags,\nwallets, and accessories sold through its own stores and website as well as department\nstores like Macy's and Nordstrom, and outlet locations. The brand sits in the accessible\nluxury tier, priced above mass-market handbag brands but below European designer houses.\nThere's no Dooney & Bourke co-brand credit card, so a direct purchase is best charged to a\ncard that earns well on online shopping, while purchases made through a department store\ncan also benefit from that retailer's own category bonus.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.6652.625287&trid=1552713.162489&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "up to 70% off clearance"
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.6652&trid=1552713.162489&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fdooney.com",
+        "network": "flexoffers"
       }
     },
     {
@@ -4702,9 +4606,8 @@
       "parent_company": "Shiseido",
       "intro": "Drunk Elephant is a skincare brand built around a \"clean\" formulation philosophy that\navoids ingredients like essential oils, silicones, and certain fragrances, popular with a\nyounger, social-media-driven audience. It's owned by Shiseido but sells direct through its\nown website as well as Sephora and Ulta. There's no Drunk Elephant co-brand credit card, so\na purchase made directly on the brand's site is best charged to a card that earns well on\nonline shopping, while a Sephora or Ulta purchase can instead take advantage of that\nretailer's own beauty rewards program.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.10029.623157&trid=1552713.232403&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "30% off"
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.10029&trid=1552713.232403&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.drunkelephant.com%2F",
+        "network": "flexoffers"
       }
     },
     {
@@ -4855,7 +4758,7 @@
       "website": "https://www.elfcosmetics.com",
       "intro": "e.l.f. Cosmetics built a following on affordable, cruelty-free makeup, and orders at elfcosmetics.com typically code as online shopping or general retail. With most items priced in the single digits, the brand leans heavily on volume and its own loyalty program. Since beauty has no rewards multiplier, a card rewarding online spend or a solid flat rate gives the best return.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.39724.1000001482&trid=1552713.157129&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.39724&trid=1552713.157129&foc=17&fot=9999&fos=6&url=https%3A%2F%2Felfcosmetics.com",
         "network": "flexoffers"
       }
     },
@@ -4948,9 +4851,8 @@
       "website": "https://www.ecco.com",
       "intro": "ECCO is a Danish footwear company known for comfort-engineered leather shoes and boots,\nmanufactured largely through its own tanneries rather than outsourced production, which is\nunusual for a shoe brand at its scale. It sells through its own retail stores, ecco.com,\nand department stores and shoe retailers worldwide. There's no ECCO co-brand credit card,\nso a direct purchase from ecco.com is best charged to a card that earns a bonus on\nfootwear or general online shopping purchases, or a flat-rate cashback card for simplicity.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.39558.1000002653&trid=1552713.180375&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "20% off $250+ with code ECCODEAL"
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.39558&trid=1552713.180375&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fus.ecco.com",
+        "network": "flexoffers"
       }
     },
     {
@@ -5050,9 +4952,8 @@
       "website": "https://www.eileenfisher.com",
       "intro": "Eileen Fisher is an American women's clothing brand known for minimalist, relaxed-fit\npieces made from natural fibers like organic cotton, linen, and wool, sold through its own\nboutiques, website, and select department stores. The company has also built a reputation\naround sustainability, including a take-back and resale program for used garments. There's\nno Eileen Fisher co-brand credit card, so a purchase direct from eileenfisher.com is best\ncharged to a card that earns well on clothing or general online shopping purchases.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.42820.1000000372&trid=1552713.213376&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "15% off your first purchase"
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.42820&trid=1552713.213376&foc=17&fot=9999&fos=6&url=https%3A%2F%2Feileenfisher.com",
+        "network": "flexoffers"
       }
     },
     {
@@ -5184,7 +5085,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=1.36314.1010001823&trid=1552713.186487&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "15% off"
+        "offer": "15% off one online order when you join E-List"
       }
     },
     {
@@ -5291,8 +5192,7 @@
       "intro": "EveryPlate markets itself as a budget-friendly meal-kit service, also under the HelloFresh umbrella, with low per-serving pricing. Orders bill online and tend to code as online shopping or general merchandise instead of groceries, so the best approach is a card that rewards online or flat-rate spending rather than supermarket purchases.\n",
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.41438.3275790&trid=1552713.249102&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "$2.99 per meal on your first box"
+        "network": "flexoffers"
       }
     },
     {
@@ -5343,13 +5243,8 @@
       "website": "https://www.extendedstayamerica.com",
       "intro": "Extended Stay America operates more than 600 budget long-stay hotels across the US, each\nroom equipped with a full kitchen, dishware, and weekly housekeeping options, targeting\nbusiness travelers, contractors, and relocating families who need stays of a week or longer.\nThe chain also runs Extended Stay America Suites and Extended Stay America Premier Suites.\nESA charges code as lodging/hotels on every credit card. Hotel-bonus cards earn full rate:\nChase Sapphire Reserve at 4x direct, Capital One Venture X at 2x base, Amex Platinum at 5x prepaid.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.4500.287312&trid=1552713.160228&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "banner": {
-          "image": "https://a.impactradius-go.com/display-ad/4500-1954166",
-          "width": 300,
-          "height": 250
-        }
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.4500&trid=1552713.160228&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fextendedstayamerica.com",
+        "network": "flexoffers"
       }
     },
     {
@@ -5418,8 +5313,7 @@
       "intro": "Factor sells fully prepared, ready-to-heat meals on a weekly subscription and is part of the HelloFresh family. Despite the food angle, these orders bill online and usually code as online shopping or general merchandise rather than groceries, so a card with an online or everyday-spending bonus tends to earn the most.\n",
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.41435.3278839&trid=1552713.227764&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "up to $130 off plus free breakfast for a year"
+        "network": "flexoffers"
       }
     },
     {
@@ -5509,11 +5403,7 @@
         "online_shopping"
       ],
       "website": "https://felixgray.com",
-      "intro": "Felix Gray sells blue-light-filtering computer glasses, prescription eyewear, and sleep glasses direct from felixgray.com, positioning itself as the screen-time eyewear brand for office workers. Orders code as online retail, and prescription pairs are FSA and HSA eligible.\n\nBefore reaching for rewards, spend FSA or HSA dollars here if you have them, since pre-tax beats any cashback. Paying out of pocket, Bank of America Customized Cash set to online shopping earns 3 percent, and a Freedom Flex online-retail quarter covers a two-pair order at 5 percent.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.41566&trid=1552713.232890&foc=17&fot=9999&fos=6&url=",
-        "network": "flexoffers"
-      }
+      "intro": "Felix Gray sells blue-light-filtering computer glasses, prescription eyewear, and sleep glasses direct from felixgray.com, positioning itself as the screen-time eyewear brand for office workers. Orders code as online retail, and prescription pairs are FSA and HSA eligible.\n\nBefore reaching for rewards, spend FSA or HSA dollars here if you have them, since pre-tax beats any cashback. Paying out of pocket, Bank of America Customized Cash set to online shopping earns 3 percent, and a Freedom Flex online-retail quarter covers a two-pair order at 5 percent.\n"
     },
     {
       "name": "Fender",
@@ -5645,7 +5535,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=1.41223.1000001291&trid=1552713.179233&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "15% off"
+        "offer": "15% off when you buy two outlet items"
       }
     },
     {
@@ -5795,12 +5685,7 @@
       "intro": "Food Lion is a Southeastern U.S. grocery chain with about 1,100 stores, owned by\nAhold Delhaize. Codes cleanly as groceries on every card we track. Strongest\npairings are Blue Cash Preferred (6% on U.S. supermarkets), the Capital One SavorOne\n(3% groceries), and U.S. Bank Shopper Cash Rewards if Food Lion is one of the two\nselected retailers. The MVP loyalty program runs separate digital coupons that\nstack on top of any card's bonus rate.\n",
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.10965&trid=1552713.226393&foc=17&fot=9999&fos=6&url=",
-        "network": "flexoffers",
-        "banner": {
-          "image": "https://a.impactradius-go.com/display-ad/10965-3289535",
-          "width": 300,
-          "height": 250
-        }
+        "network": "flexoffers"
       }
     },
     {
@@ -6077,7 +5962,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.101105919.1011116822&trid=1552713.226358&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "10% off"
+        "offer": "10% off with newsletter signup"
       }
     },
     {
@@ -6179,7 +6064,7 @@
       "website": "https://www.gazelle.com",
       "intro": "Gazelle is an online marketplace for buying and selling certified pre-owned smartphones,\ntablets, and other consumer electronics, positioning itself as a trusted alternative to\ntrading a device in at a carrier store or selling peer-to-peer. Shoppers can buy refurbished\niPhones and other devices, or sell and trade in their own used electronics for cash. There\nis no Gazelle co-brand credit card, so a purchase there is best matched to a card that\nbonuses electronics or online shopping, or a flat-rate cashback card for simplicity on a\nrefurbished-device purchase.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.17233.3877131&trid=1552713.202442&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.17233&trid=1552713.202442&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.gazelle.com%2F",
         "network": "flexoffers",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/17233-1478694",
@@ -6306,9 +6191,8 @@
       "website": "https://www.gilt.com",
       "intro": "Gilt is a flash-sale e-commerce site that built its name on time-limited discounts on\ndesigner clothing, accessories, and home goods, with a companion Gilt City arm that sold\nlocal deals on dining, spa, and entertainment experiences in major metro areas. It was one\nof the pioneers of the members-only flash-sale model in the 2010s before being absorbed\ninto Rue La La's parent company. There is no Gilt co-brand credit card, so shoppers there\nshould rely on a card that bonuses online shopping or department-store purchases, or a\nflat-rate cashback card.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.1000009372.1100147967&trid=1552713.158309&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.1000009372&trid=1552713.158309&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.gilt.com%2F",
         "network": "flexoffers",
-        "offer": "80% off",
         "banner": {
           "image": "https://media.pepperjamnetwork.com/banners/9372/376202_1548451733",
           "width": 300,
@@ -6413,7 +6297,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.10802.731100&trid=1552713.237685&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "up to 90% off",
+        "offer": "up to 90% off international flights",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/10802-1571745",
           "width": 300,
@@ -6431,9 +6315,8 @@
       "website": "https://www.goldbelly.com",
       "intro": "Goldbelly is an online marketplace that ships iconic regional foods nationwide, from\nChicago deep-dish pizza to Katz's Deli pastrami and small-batch bakery goods, letting\nshoppers order famous local restaurants and shops as packaged gifts or personal orders.\nIt functions as a food gifting and delivery platform rather than a single restaurant.\nThere is no Goldbelly co-brand credit card, so an order there is best matched to a card\nthat bonuses dining or online shopping purchases, or a flat-rate cashback card if neither\ncategory is a strong fit on the cardholder's cards.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.13451.3881759&trid=1552713.215607&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "30% off"
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.13451&trid=1552713.215607&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fgoldbelly.com",
+        "network": "flexoffers"
       }
     },
     {
@@ -6500,7 +6383,6 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.12845.2840658&trid=1552713.224344&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "60% off",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/12845-2013038",
           "width": 300,
@@ -6603,7 +6485,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.8442.2825761&trid=1552713.201205&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "20% off your first order with code WELCOME",
+        "offer": "20% off your first $75+ order with code WELCOME",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/8442-2980098",
           "width": 300,
@@ -6669,9 +6551,8 @@
       "website": "https://www.gymboree.com",
       "intro": "Gymboree is a children's clothing brand known for colorful, play-focused apparel for\nbabies and kids, sold primarily through gymboree.com after the retailer's brick and\nmortar stores wound down and its assets were relaunched under new ownership. There is\nno Gymboree co-brand credit card, so the best approach is a card that earns bonus\nrewards on general online shopping or department-store-style purchases, since kids'\napparel does not have its own dedicated card category. A flat-rate cashback card also\nworks well for occasional purchases like these.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.10756.2013600&trid=1552713.214444&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "80% off clearance"
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.10756&trid=1552713.214444&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fgymboree.com",
+        "network": "flexoffers"
       }
     },
     {
@@ -6727,7 +6608,12 @@
         "online_shopping"
       ],
       "website": "https://www.hrblock.com",
-      "intro": "H&R Block prepares taxes for millions of Americans through its do-it-yourself online software, virtual pro help, and thousands of walk-in offices. Whether you buy the online edition or pay an office invoice, the charge codes as tax-preparation services, a category no consumer card bonuses.\n\nTwo angles still pay: the charge is modest but annual, so a flat 2 percent card is the frictionless default, and the IRS-adjacent timing makes it easy signup-bonus spend in the spring. One caution: paying the taxes themselves by card through a processor adds a fee near 2 percent; run the math before chasing rewards on the tax bill itself.\n"
+      "intro": "H&R Block prepares taxes for millions of Americans through its do-it-yourself online software, virtual pro help, and thousands of walk-in offices. Whether you buy the online edition or pay an office invoice, the charge codes as tax-preparation services, a category no consumer card bonuses.\n\nTwo angles still pay: the charge is modest but annual, so a flat 2 percent card is the frictionless default, and the IRS-adjacent timing makes it easy signup-bonus spend in the spring. One caution: paying the taxes themselves by card through a processor adds a fee near 2 percent; run the math before chasing rewards on the tax bill itself.\n",
+      "affiliate": {
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.5683&trid=1552713.156923&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.hrblock.com%2F",
+        "network": "flexoffers",
+        "cta": "Explore H&R Block tax software"
+      }
     },
     {
       "name": "Half Price Books",
@@ -6928,8 +6814,7 @@
       "intro": "HelloFresh is the largest meal-kit delivery service in the United States, shipping pre-portioned\ningredients and recipe cards weekly to subscribers across most ZIP codes. The HelloFresh\ngroup also operates Factor (prepared meals), Green Chef, and EveryPlate. HelloFresh charges\ntypically code as online retail or grocery delivery, not dining or in-store groceries, which\naffects which cards earn bonus. Online-shopping bonuses (Chase Freedom Flex rotating quarters,\nDiscover it 5% categories) and flat-rate cards (Citi Double Cash 2%) are usually the best fit.\n",
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.41352.3278751&trid=1552713.160089&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "10 free meals"
+        "network": "flexoffers"
       }
     },
     {
@@ -7160,7 +7045,7 @@
       "website": "https://www.homary.com",
       "intro": "Homary is an online home retailer selling modern furniture, lighting, and kitchen\nand bath fixtures shipped direct to consumers at homary.com. Orders code as\nfurniture or online shopping on the cards we track. There is no Homary co-brand\ncredit card, so the best fit is a card with a furniture or online shopping bonus,\nand because dining sets and sofas are big-ticket, a single order can go a long way\ntoward a signup bonus on a flat-rate cashback card.\n",
       "affiliate": {
-        "url": "https://www.kqzyfj.com/click-101737824-17138394",
+        "url": "https://www.tkqlhce.com/click-101737824-15736219?url=https%3A%2F%2Fwww.homary.com%2F",
         "network": "cj"
       }
     },
@@ -7198,7 +7083,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.11735.1101069&trid=1552713.239601&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "10% off"
+        "offer": "10% off your next purchase with email signup"
       }
     },
     {
@@ -7353,7 +7238,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=1.39079.1000000422&trid=1552713.160207&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "up to 60% off sale items"
+        "offer": "up to 60% off women's sale styles"
       }
     },
     {
@@ -7363,12 +7248,7 @@
         "streaming"
       ],
       "website": "https://www.hulu.com",
-      "intro": "Hulu is a U.S. streaming-video service offering on-demand library content and a\nlive-TV bundle, owned by Disney. Monthly subscriptions code as streaming on\nevery card we track. Streaming-bonus cards (Blue Cash Preferred 6%, U.S. Bank\nCash+ 5% on selected categories) are the strongest pairings. Hulu (with-ads)\nis also bundled with Disney+ and ESPN+ as the Disney Bundle for the lowest\nper-service cost.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.42392.1000001517&trid=1552713.191558&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "the free trial"
-      }
+      "intro": "Hulu is a U.S. streaming-video service offering on-demand library content and a\nlive-TV bundle, owned by Disney. Monthly subscriptions code as streaming on\nevery card we track. Streaming-bonus cards (Blue Cash Preferred 6%, U.S. Bank\nCash+ 5% on selected categories) are the strongest pairings. Hulu (with-ads)\nis also bundled with Disney+ and ESPN+ as the Disney Bundle for the lowest\nper-service cost.\n"
     },
     {
       "name": "Hungryroot",
@@ -7612,8 +7492,7 @@
       "intro": "Innisfree is a South Korean skincare and cosmetics brand known for products built\naround natural ingredients sourced from Jeju Island, owned by Korean beauty\nconglomerate Amorepacific and sold direct at innisfree.com along with select retail\nand marketplace partners. There is no Innisfree co-brand credit card, so an order is\nbest charged to a card that earns bonus rewards on general online shopping, or a\nflat-rate cashback card if you prefer not to track categories.\n",
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=1.48045.1000000392&trid=1552713.239749&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "25% off"
+        "network": "flexoffers"
       }
     },
     {
@@ -7689,16 +7568,7 @@
         "online_shopping"
       ],
       "website": "https://www.ipsy.com",
-      "intro": "IPSY is a beauty subscription service that ships members a monthly bag of curated\nmakeup, skincare, and hair sample and full-size products chosen from partner brands,\nalongside an online marketplace for full-size purchases. There is no IPSY co-brand\ncredit card, so a subscription charge or marketplace order is best charged to a card\nthat earns bonus rewards on general online shopping, or a flat-rate cashback card if\nyou prefer not to track categories.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.10459.2078428&trid=1552713.226275&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "banner": {
-          "image": "https://a.impactradius-go.com/display-ad/10459-2222503",
-          "width": 300,
-          "height": 250
-        }
-      }
+      "intro": "IPSY is a beauty subscription service that ships members a monthly bag of curated\nmakeup, skincare, and hair sample and full-size products chosen from partner brands,\nalongside an online marketplace for full-size purchases. There is no IPSY co-brand\ncredit card, so a subscription charge or marketplace order is best charged to a card\nthat earns bonus rewards on general online shopping, or a flat-rate cashback card if\nyou prefer not to track categories.\n"
     },
     {
       "name": "Isotoner",
@@ -7725,11 +7595,7 @@
         "travel"
       ],
       "website": "https://www.ita-airways.com",
-      "intro": "ITA Airways is Italy's flag carrier, formed in 2021 to take over international and\ndomestic routes previously flown by Alitalia, operating out of Rome Fiumicino with\nservice to destinations across Europe, North America, South America, and Asia. There\nis no ITA Airways co-brand credit card issued in the U.S., so booking a flight is best\ndone with a general travel rewards card that earns bonus points on airfare, or a\npremium travel card if you want airport lounge access and trip protections on an\ninternational itinerary.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156178.49569.4611686018427603255&trid=1552713.239112&foc=16&fot=9999&fos=6",
-        "network": "flexoffers"
-      }
+      "intro": "ITA Airways is Italy's flag carrier, formed in 2021 to take over international and\ndomestic routes previously flown by Alitalia, operating out of Rome Fiumicino with\nservice to destinations across Europe, North America, South America, and Asia. There\nis no ITA Airways co-brand credit card issued in the U.S., so booking a flight is best\ndone with a general travel rewards card that earns bonus points on airfare, or a\npremium travel card if you want airport lounge access and trip protections on an\ninternational itinerary.\n"
     },
     {
       "name": "Italist",
@@ -7791,7 +7657,11 @@
         "online_shopping"
       ],
       "website": "https://www.jackery.com",
-      "intro": "Jackery is a fast-growing maker of portable power stations and solar generators, sold mostly\ndirect-to-consumer at jackery.com alongside Amazon and select electronics retailers. There\nis no Jackery co-brand credit card, and because a power station is an infrequent,\nhigher-dollar purchase, shoppers typically come out ahead with a card that pays a bonus on\nonline shopping or a flat-rate cashback card for the one big order.\n"
+      "intro": "Jackery is a fast-growing maker of portable power stations and solar generators, sold mostly\ndirect-to-consumer at jackery.com alongside Amazon and select electronics retailers. There\nis no Jackery co-brand credit card, and because a power station is an infrequent,\nhigher-dollar purchase, shoppers typically come out ahead with a card that pays a bonus on\nonline shopping or a flat-rate cashback card for the one big order.\n",
+      "affiliate": {
+        "url": "https://www.tkqlhce.com/click-101737824-17216968?url=https%3A%2F%2Fwww.jackery.com%2F",
+        "network": "cj"
+      }
     },
     {
       "name": "Jamba",
@@ -7995,7 +7865,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=1.38419.1000000980&trid=1552713.162278&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "20% off select styles"
+        "offer": "20% off two or more men's apparel styles"
       }
     },
     {
@@ -8077,7 +7947,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=1.1697.1010005031&trid=1552713.200470&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "25% off with code FRESHSTART25"
+        "offer": "25% off pre-college courses with code FRESHSTART25"
       }
     },
     {
@@ -8111,12 +7981,7 @@
       ],
       "website": "https://www.keds.com",
       "parent_company": "Wolverine World Wide",
-      "intro": "Keds is a classic American sneaker brand dating to 1916, known for its simple\ncanvas slip-on and lace-up shoes marketed mainly to women and long associated with\npreppy, casual style. It is owned by Wolverine World Wide, which also owns brands\nlike Merrell and Sperry, and Keds carries no co-brand credit card of its own.\nShoppers stocking up on canvas sneakers here should default to a card that bonuses\nclothing or general online shopping purchases, since there is no shoe-specific\nrewards category to target.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.110006127.1100126495&trid=1552713.160396&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "up to 70% off sale styles"
-      }
+      "intro": "Keds is a classic American sneaker brand dating to 1916, known for its simple\ncanvas slip-on and lace-up shoes marketed mainly to women and long associated with\npreppy, casual style. It is owned by Wolverine World Wide, which also owns brands\nlike Merrell and Sperry, and Keds carries no co-brand credit card of its own.\nShoppers stocking up on canvas sneakers here should default to a card that bonuses\nclothing or general online shopping purchases, since there is no shoe-specific\nrewards category to target.\n"
     },
     {
       "name": "KEEN",
@@ -8165,11 +8030,7 @@
         "online_shopping"
       ],
       "website": "https://www.kendrascott.com",
-      "intro": "Kendra Scott is an Austin-founded jewelry and accessories brand known for its\ncolorful stone-inlaid earrings, necklaces, and its in-store \"Color Bar\" customization\nconcept, sold through mall boutiques and its own website as well as select\ndepartment stores. The brand is privately held and has no co-brand credit card, so\nthere is no store-specific bonus category to chase. A card that earns elevated\nrewards on general online shopping or department-store purchases, or a flat-rate\ncashback card, is the best fit for jewelry and gift purchases here.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.50471&trid=1552713.199434&foc=17&fot=9999&fos=6&url=",
-        "network": "flexoffers"
-      }
+      "intro": "Kendra Scott is an Austin-founded jewelry and accessories brand known for its\ncolorful stone-inlaid earrings, necklaces, and its in-store \"Color Bar\" customization\nconcept, sold through mall boutiques and its own website as well as select\ndepartment stores. The brand is privately held and has no co-brand credit card, so\nthere is no store-specific bonus category to chase. A card that earns elevated\nrewards on general online shopping or department-store purchases, or a flat-rate\ncashback card, is the best fit for jewelry and gift purchases here.\n"
     },
     {
       "name": "Keurig",
@@ -8183,8 +8044,7 @@
       "intro": "Keurig is the single-serve coffee brewer company behind the K-Cup pod system,\nselling brewing machines and a wide range of licensed coffee, tea, and cocoa pods\ndirectly through its own site as well as major retailers. It's part of Keurig Dr\nPepper and has no co-brand credit card. Since purchases here are typically small\nappliances or grocery-adjacent coffee pods rather than a distinct bonus category, a\ngeneral online shopping card or a flat-rate cashback card is the most reliable way to\nearn rewards on Keurig orders.\n",
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=1.39219.1000002801&trid=1552713.170716&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "50% off"
+        "network": "flexoffers"
       }
     },
     {
@@ -8421,7 +8281,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=1.46759.1000000061&trid=1552713.224336&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "15% off your first order"
+        "offer": "15% off your first $40+ order with email and text signup"
       }
     },
     {
@@ -8446,9 +8306,8 @@
       "website": "https://usa.loccitane.com",
       "intro": "L'Occitane en Provence stocks hand creams, shea butter, and fragrances, and orders at usa.loccitane.com normally code as online shopping or general retail. The French brand runs hundreds of US boutiques plus its site, but beauty has no dedicated rewards tier. Lean on a card with strong online-shopping or flat-rate earning rather than expecting a category multiplier here.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.110106629.1100204342&trid=1552713.159479&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.110106629&trid=1552713.159479&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fusa.loccitane.com%2F",
         "network": "flexoffers",
-        "offer": "$20 off your first order",
         "banner": {
           "image": "https://console.partnerize.com/upload/5aec3f79e5fc199574aae8970d16ee02300x250png",
           "width": 300,
@@ -8568,12 +8427,7 @@
       "intro": "LATAM Airlines is the largest airline group in Latin America, formed from the\nmerger of Chile's LAN Airlines and Brazil's TAM, and it operates an extensive\nnetwork across South America along with routes to North America, Europe, and\nOceania. It is a member of the oneworld alliance, which lets its LATAM Pass loyalty\nprogram interact with partners like American Airlines. LATAM has no U.S. co-brand\ncredit card, so flyers should rely on a general travel or airline-category rewards\ncard, or transferable points from a flexible travel card, to offset fares booked\ndirectly with LATAM.\n",
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.25131.3887134&trid=1552713.237808&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "banner": {
-          "image": "https://a.impactradius-go.com/display-ad/25131-3872894",
-          "width": 300,
-          "height": 250
-        }
+        "network": "flexoffers"
       }
     },
     {
@@ -8747,12 +8601,7 @@
       "intro": "Levoit is a home appliance brand under VeSync that specializes in air purifiers,\nhumidifiers, and small kitchen appliances aimed at the smart-home and wellness\nmarket, sold mainly through its own site and online marketplaces. The brand has no\nco-brand credit card. Purchases here fit best under a card that bonuses electronics\nor general online shopping spend, or a flat-rate cashback card, since Levoit doesn't\nfall into a home improvement or grocery category despite being a household product.\n",
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.41708&trid=1552713.235505&foc=17&fot=9999&fos=6&url=",
-        "network": "flexoffers",
-        "banner": {
-          "image": "https://a.impactradius-go.com/display-ad/41708-3919182",
-          "width": 300,
-          "height": 250
-        }
+        "network": "flexoffers"
       }
     },
     {
@@ -8790,7 +8639,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.14635.1948131&trid=1552713.158389&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "25% off",
+        "offer": "25% off two or more solid sweats",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/14635-1162360",
           "width": 300,
@@ -8853,7 +8702,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.13609.1958902&trid=1552713.242792&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "30% off"
+        "offer": "30% off with a subscription"
       }
     },
     {
@@ -8923,13 +8772,8 @@
       "website": "https://www.llflooring.com",
       "intro": "LL Flooring, formerly known as Lumber Liquidators, is a flooring specialty retailer\nwith over 400 U.S. stores selling hardwood, bamboo, vinyl plank, laminate, and tile\nflooring along with installation supplies. The chain typically codes as home\nimprovement on most credit card networks, which makes it eligible for cards that\ncarry a home improvement bonus category.\n\nCards like the U.S. Bank Cash+ and Bank of America Customized Cash can route LL\nFlooring purchases into a selectable bonus, while the Chase Freedom Flex sometimes\nfeatures home improvement in its 5 percent rotating quarters. Whole-house flooring\nprojects are large enough to clear most credit card signup bonus minimums in a\nsingle transaction.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.11231.2158448&trid=1552713.244085&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "banner": {
-          "image": "https://a.impactradius-go.com/display-ad/11231-1189892",
-          "width": 300,
-          "height": 250
-        }
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.11231&trid=1552713.244085&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.llflooring.com",
+        "network": "flexoffers"
       }
     },
     {
@@ -9075,14 +8919,8 @@
       "website": "https://www.luckybrand.com",
       "intro": "Lucky Brand is a California-born denim and casual apparel label known for its\nvintage-inspired jeans, along with tees, jackets, and accessories. The brand sells\nthrough its own stores and site as well as inside major department stores like\nMacy's and Dillard's, so purchases can land in either the online-shopping or\ndepartment-store bucket depending on where you check out. There is no Lucky\nBrand co-brand credit card, so shoppers are better served leaning on a card that\nrewards online retail or department-store spending, or a general flat-rate\ncashback card for everyday simplicity.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.9596.504271&trid=1552713.187771&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "up to 75% off",
-        "banner": {
-          "image": "https://www.pntrs.com/b/4-421949-47736-213681",
-          "width": 336,
-          "height": 280
-        }
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.9596&trid=1552713.187771&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fluckybrand.com",
+        "network": "flexoffers"
       }
     },
     {
@@ -9810,16 +9648,7 @@
         "online_shopping"
       ],
       "website": "https://milkbarstore.com",
-      "intro": "Milk Bar is the dessert brand founded by pastry chef Christina Tosi, known for\nCrack Pie, Compost Cookies, and layered \"truffle\" cakes sold through a chain of\ncafe locations and nationwide shipping of frozen treats. It grew out of the\nMomofuku restaurant group before becoming an independent company. There is no\nMilk Bar co-brand credit card, so a dining-category card fits an in-store\npurchase while a card with online-shopping rewards suits a shipped order, or a\nflat-rate cashback card for a simpler option.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.9484.411983&trid=1552713.211101&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "banner": {
-          "image": "https://www.pjtra.com/b/4-396839-47736-197840",
-          "width": 300,
-          "height": 250
-        }
-      }
+      "intro": "Milk Bar is the dessert brand founded by pastry chef Christina Tosi, known for\nCrack Pie, Compost Cookies, and layered \"truffle\" cakes sold through a chain of\ncafe locations and nationwide shipping of frozen treats. It grew out of the\nMomofuku restaurant group before becoming an independent company. There is no\nMilk Bar co-brand credit card, so a dining-category card fits an in-store\npurchase while a card with online-shopping rewards suits a shipped order, or a\nflat-rate cashback card for a simpler option.\n"
     },
     {
       "name": "Milk Makeup",
@@ -9833,9 +9662,8 @@
       "website": "https://www.milkmakeup.com",
       "intro": "Milk Makeup is a cosmetics brand known for multi-use, skin-forward products\nlike its cream sticks and Hydro Grip primer, marketed toward a younger,\nlow-maintenance beauty audience. The brand originated inside the Milk Studios\nphotography and events company before spinning out and is now owned by e.l.f.\nBeauty. There is no Milk Makeup co-brand credit card, so a card that rewards\nonline shopping is the better fit for a direct purchase, or a flat-rate\ncashback card for everyday simplicity.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.21499.1993215&trid=1552713.199552&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.21499&trid=1552713.199552&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fmilkmakeup.com",
         "network": "flexoffers",
-        "offer": "up to 98% off",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/21499-1827774",
           "width": 300,
@@ -9879,7 +9707,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.19909.3746698&trid=1552713.200435&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "25% off with code ENGAGED25",
+        "offer": "25% off save the dates with code ENGAGED25",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/19909-1747095",
           "width": 300,
@@ -9902,7 +9730,6 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.12419.2170579&trid=1552713.236533&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "up to 30% off",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/12419-1249988",
           "width": 300,
@@ -10109,7 +9936,7 @@
       "website": "https://www.mustelausa.com",
       "intro": "Mustela is a French baby-skincare brand whose gentle cleansers, diaper creams, and maternity oils have been pediatrician-office staples for decades. US orders ship from mustelausa.com and code as online retail, though the same products sit on drugstore and Target shelves.\n\nBaby-care restocking is steady repeat spend: direct orders fit a Bank of America Customized Cash set to online shopping at 3 percent, while buying the same products at a drugstore instead lets a Chase Freedom Flex drugstore quarter or an everyday drugstore category card do better.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.37322&trid=1552713.249810&foc=17&fot=9999&fos=6&url=",
+        "url": "https://babobotanicals.fxo.co/g/1552713/249810/3150089/DxCPTgc",
         "network": "flexoffers"
       }
     },
@@ -10208,7 +10035,7 @@
       "website": "https://www.nationalcar.com",
       "intro": "National is the upmarket Enterprise sister brand, beloved by frequent business\ntravelers for its Emerald Aisle \"pick any car\" benefit. Rentals code as car rentals\non every card we track. Several premium cards confer Emerald Club Executive (Amex\nPlatinum, Capital One Venture X) which adds Executive Aisle access — a wider\nselection of higher-tier vehicles. National rarely publishes deep promo codes, so\npaying with a 3x-on-travel card often beats hunting for portal discounts.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.4723.333534&trid=1552713.192325&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.4723&trid=1552713.192325&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.nationalcar.com",
         "network": "flexoffers"
       }
     },
@@ -10262,7 +10089,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.5361.260311&trid=1552713.161992&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "15% off"
+        "offer": "the 15% student discount"
       }
     },
     {
@@ -10279,12 +10106,7 @@
       "intro": "NBA League Pass is the league's own direct-to-consumer streaming subscription, giving\nfans access to live and on-demand out-of-market NBA games outside of national broadcast\nwindows. It's sold directly by the NBA rather than bundled through a traditional cable\npackage, and billed as a recurring subscription much like other streaming services.\nThere's no NBA-branded credit card tied specifically to League Pass, so a card that\nearns bonus rewards on streaming subscriptions, or a general entertainment-category\ncard, is the best fit for this recurring charge rather than a sports-specific product.\n",
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.16284.2176785&trid=1552713.240613&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "banner": {
-          "image": "https://a.impactradius-go.com/display-ad/16284-3283865",
-          "width": 300,
-          "height": 250
-        }
+        "network": "flexoffers"
       }
     },
     {
@@ -10383,7 +10205,7 @@
       "website": "https://plus.nfl.com",
       "intro": "NFL+ is the NFL's direct-to-consumer streaming subscription, offering live local and\nprimetime game streams on mobile, NFL Network programming, and on-demand replays and\ncoaches film for subscribers, sold and billed directly by the league rather than through\na cable provider. There is no NFL+-specific credit card, though league-branded cards\nexist tied to some team partnerships. For the subscription charge itself, a card that\nearns extra rewards on streaming services, or a solid flat-rate cashback card, is the\npractical way to earn on an NFL+ subscription.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.5298.618531&trid=1552713.160987&foc=16&fot=9999&fos=6",
+        "url": "https://nfl.fxo.co/g/1552713/160987/4611686018427607052/DxCPTgc",
         "network": "flexoffers"
       }
     },
@@ -10640,7 +10462,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.12980.1270029&trid=1552713.226085&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "32% off with code SODALOVE"
+        "offer": "15% off your first order with code SODALOVE"
       }
     },
     {
@@ -10704,9 +10526,8 @@
       "website": "https://www.omahasteaks.com",
       "intro": "Omaha Steaks is a family-owned, direct-to-consumer purveyor of steaks, seafood, and other\nfrozen meats and prepared foods, shipped nationwide from its Nebraska base and popular\nboth for personal restocking and as a gift item. Orders are placed and shipped directly\nthrough omahasteaks.com rather than through a grocery store, so they often code as\nonline retail or dining rather than groceries. There's no Omaha Steaks credit card, so a\ndining-category card, or a general online-shopping or flat-rate cashback card, is the\nbest way to earn on an order.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.147.4611686018427592559&trid=1552713.185&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "50% off sitewide"
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.147&trid=1552713.185&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fomahasteaks.com",
+        "network": "flexoffers"
       }
     },
     {
@@ -10737,7 +10558,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.10043.582414&trid=1552713.233565&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "20% off",
+        "offer": "20% off with email and text signup",
         "banner": {
           "image": "https://www.pntra.com/b/4-500989-47736-307731",
           "width": 336,
@@ -10757,7 +10578,7 @@
       "website": "https://www.onetravel.com",
       "intro": "OneTravel is an online travel agency that lets shoppers search and book flights, hotels,\ncar rentals, and vacation packages across multiple airlines and hotel chains from a\nsingle site, similar to other discount OTAs. Because it's a booking aggregator rather\nthan a single airline or hotel brand, purchases typically post under a general travel\nmerchant category. There's no OneTravel credit card, so a broad travel-rewards card that\nearns bonus points on travel-category purchases, or a flat-rate cashback card, is the\nbest way to earn when booking through OneTravel.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.35420.1010000558&trid=1552713.157114&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.35420&trid=1552713.157114&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fonetravel.com",
         "network": "flexoffers"
       }
     },
@@ -11288,16 +11109,7 @@
         "online_shopping"
       ],
       "website": "https://www.personalabs.com",
-      "intro": "Personalabs is a direct-to-consumer lab-testing service that lets people order their own\nblood and health tests online without a doctor visit at personalabs.com. There is no\nPersonalabs co-brand credit card, so purchases earn the most on a card with a strong online\nshopping multiplier or a dependable flat-rate cashback card.\n",
-      "affiliate": {
-        "url": "https://www.jdoqocy.com/click-101737824-15144052",
-        "network": "cj",
-        "banner": {
-          "image": "https://www.tqlkg.com/image-101737824-15169862",
-          "width": 300,
-          "height": 250
-        }
-      }
+      "intro": "Personalabs is a direct-to-consumer lab-testing service that lets people order their own\nblood and health tests online without a doctor visit at personalabs.com. There is no\nPersonalabs co-brand credit card, so purchases earn the most on a card with a strong online\nshopping multiplier or a dependable flat-rate cashback card.\n"
     },
     {
       "name": "Personalization Mall",
@@ -11545,12 +11357,7 @@
       "intro": "Pit Boss is the value heavyweight of pellet grilling (bigger hoppers and lower prices than Traeger) spanning pellet, gas, and griddle lines plus the pellets and rubs that keep them fed, under Dansons alongside Louisiana Grills. Direct orders from pitboss-grills.com code as online retail.\n\nA grill is mid-to-high three figures and lands well as signup-bonus spend. Otherwise Bank of America Customized Cash set to online shopping earns 3 percent direct, and the same grills at Lowe's or Walmart can tap home-improvement or retailer categories; compare before buying, since Pit Boss runs aggressive direct-only bundle deals.\n",
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.10421&trid=1552713.213540&foc=17&fot=9999&fos=6&url=",
-        "network": "flexoffers",
-        "banner": {
-          "image": "https://a.impactradius-go.com/display-ad/10421-1609179",
-          "width": 300,
-          "height": 250
-        }
+        "network": "flexoffers"
       }
     },
     {
@@ -11621,7 +11428,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.101106052.1100105683&trid=1552713.225844&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "up to 40% off",
+        "offer": "up to 40% off the Atrium series",
         "banner": {
           "image": "https://console.partnerize.com/upload/44e891d0c9d4b75112babe2f492c9da4022521300x250jpg",
           "width": 300,
@@ -11807,7 +11614,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.11802.918004&trid=1552713.226288&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "10% off your first purchase with code RMN10",
+        "offer": "10% off your first purchase with email signup and code RMN10",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/11802-861159",
           "width": 300,
@@ -11840,9 +11647,8 @@
       "website": "https://puffy.com",
       "intro": "Puffy is a direct-to-consumer mattress and bedding brand that ships foam mattresses,\npillows, and sheets in a box, competing with other bed-in-a-box companies like Casper\nand Nectar on long sleep trials and lifetime warranties sold entirely online rather\nthan through physical showrooms. The lineup has expanded into adjustable bed frames\nand bedroom furniture over time. There is no Puffy co-brand credit card, so a card\nthat earns bonus rewards at furniture stores, or one that boosts online shopping\npurchases, is the better fit for a mattress or bedding purchase.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.12125.1617842&trid=1552713.239252&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "15% off with code EDU"
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.12125&trid=1552713.239252&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.puffy.com",
+        "network": "flexoffers"
       }
     },
     {
@@ -11968,9 +11774,8 @@
       "website": "https://www.quill.com",
       "intro": "Quill is a business-to-business office supply retailer selling paper, ink and\ntoner, breakroom items, cleaning products, and technology to small businesses and\noffices, largely through catalog and online ordering rather than physical stores.\nStaples acquired Quill in 1998 and continues to run it as a distinct brand aimed at\nbusiness customers who order in bulk. There is no Quill co-brand credit card, so an\noffice supply category card, or a flat-rate business cashback card, is the better\noption for earning rewards on Quill purchases.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.110006434.1011166830&trid=1552713.159251&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "52% off"
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.110006434&trid=1552713.159251&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fquill.com",
+        "network": "flexoffers"
       }
     },
     {
@@ -12055,16 +11860,7 @@
         "select_clothing"
       ],
       "website": "https://www.rag-bone.com",
-      "intro": "rag & bone is a New York contemporary fashion label founded in the mid-2000s, built its\nname on premium denim and has since expanded into a full ready-to-wear line, footwear, and\naccessories with a downtown, workwear-influenced aesthetic. The brand sells through its own\nstores and site as well as upscale department stores. There's no rag & bone co-brand\ncredit card, so a department-store rewards card fits purchases made through a wholesale\npartner, while a general online shopping or flat-rate cashback card works best for direct\norders.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.19645.3764113&trid=1552713.233128&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "banner": {
-          "image": "https://a.impactradius-go.com/display-ad/19645-3751824",
-          "width": 300,
-          "height": 250
-        }
-      }
+      "intro": "rag & bone is a New York contemporary fashion label founded in the mid-2000s, built its\nname on premium denim and has since expanded into a full ready-to-wear line, footwear, and\naccessories with a downtown, workwear-influenced aesthetic. The brand sells through its own\nstores and site as well as upscale department stores. There's no rag & bone co-brand\ncredit card, so a department-store rewards card fits purchases made through a wholesale\npartner, while a general online shopping or flat-rate cashback card works best for direct\norders.\n"
     },
     {
       "name": "Raising Cane's",
@@ -12129,9 +11925,8 @@
       "website": "https://www.razer.com",
       "intro": "Razer is a Singapore and California based gaming hardware company known for its\ngreen snake logo and Chroma RGB lighting, selling gaming laptops, keyboards, mice,\nheadsets, and accessories aimed at PC and console gamers. The company is publicly\ntraded and also runs Razer Gold, a virtual currency used across many game platforms.\nThere is no Razer co-brand credit card, so a card that earns bonus rewards at\nelectronics stores, or one that boosts online shopping purchases when ordering\ndirect from razer.com, is the better fit for gaming gear purchases.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.10229.1781361&trid=1552713.163469&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.10229&trid=1552713.163469&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.razer.com",
         "network": "flexoffers",
-        "offer": "75% off",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/10229-855106",
           "width": 300,
@@ -12283,14 +12078,8 @@
       "website": "https://www.renttherunway.com",
       "intro": "Rent the Runway is a clothing and accessory rental service that lets members borrow\ndesigner dresses, workwear, and outerwear for a set period or on a rotating monthly\nsubscription instead of buying them outright, returning items in prepaid packaging\nwhen finished. The company is publicly traded and works with hundreds of designer\nand contemporary brands. There is no Rent the Runway co-brand credit card, so a card\nthat earns bonus rewards on online shopping or clothing purchases, or a flat-rate\ncashback card, is the best fit for a rental order or membership charge.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.9690.590512&trid=1552713.225416&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "up to 90% off sale items",
-        "banner": {
-          "image": "https://www.pntra.com/b/4-540020-47736-223734",
-          "width": 300,
-          "height": 250
-        }
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.54975&trid=1552713.225416&foc=17&fot=9999&fos=6&url=https%3A%2F%2Frenttherunway.com%2F",
+        "network": "flexoffers"
       }
     },
     {
@@ -12302,9 +12091,8 @@
       "website": "https://www.resortpass.com",
       "intro": "ResortPass is a booking platform that sells day access to hotel and resort\namenities, such as pools, cabanas, and spas, to guests who are not staying overnight\nat the property. It partners with hotel chains and independent resorts across the\nUnited States to sell passes by the day, letting travelers and locals use luxury\nfacilities without booking a room. There is no ResortPass co-brand credit card, so a\ngeneral travel category card, or a flat-rate cashback card, is the practical way to\nearn rewards on a day pass purchase.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.50076.3871321&trid=1552713.237733&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "$20 off your first booking over $100"
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.50076&trid=1552713.237733&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.resortpass.com%2F",
+        "network": "flexoffers"
       }
     },
     {
@@ -12316,14 +12104,8 @@
       "website": "https://www.restaurant.com",
       "intro": "Restaurant.com sells discounted gift certificates redeemable at thousands of\nindependent and chain restaurants across the United States, letting diners buy a\ncertificate online for less than its face value and use it toward a meal at a\nparticipating location. The site also bundles certificates with local deals and gift\ncards for other retail and entertainment categories. There is no Restaurant.com\nco-brand credit card, so a dining category card, or a flat-rate cashback card, is the\nbetter choice for purchases made on the site.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.21234.1813802&trid=1552713.157348&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "50% off dining deals",
-        "banner": {
-          "image": "https://a.impactradius-go.com/display-ad/21234-1809382",
-          "width": 300,
-          "height": 250
-        }
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.21234&trid=1552713.157348&foc=17&fot=9999&fos=6&url=https%3A%2F%2Frestaurant.com",
+        "network": "flexoffers"
       }
     },
     {
@@ -12402,7 +12184,7 @@
       "parent_company": "Euronet Worldwide",
       "intro": "Ria Money Transfer is one of the largest international remittance networks, moving money\nto more than 190 countries through a mix of physical agent locations, retail partners, and\na direct app and website. It's owned by Euronet Worldwide and competes head to head with\nWestern Union and MoneyGram on cross-border transfers, bill pay, and mobile top-ups. There\nis no Ria co-brand credit card, so the practical move is a flat-rate cashback card for the\ntransfer fee itself, though shoppers should confirm with their card issuer whether a money\ntransfer service is coded as a purchase or a cash advance before relying on it for rewards.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.3035.245780&trid=1552713.200067&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.3035&trid=1552713.200067&foc=17&fot=9999&fos=6&url=https%3A%2F%2Friamoneytransfer.com",
         "network": "flexoffers",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/3035-1937268",
@@ -12455,9 +12237,8 @@
       "website": "https://us.roborock.com",
       "intro": "Roborock is a Beijing based robotics company best known for its lineup of robot vacuums and\nvacuum and mop combo units, which compete directly with iRobot's Roomba line on navigation,\nsuction power, and self-emptying dock features. The brand also makes handheld and cordless\nvacuums and has expanded into other smart home cleaning devices. Roborock does not have a\nco-brand credit card, so shoppers buying direct at roborock.com or through a retailer like\nAmazon or Best Buy are better off leaning on an electronics or general online shopping\nrewards card, or a flat-rate cashback card, to earn on the purchase.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.14848.1705455&trid=1552713.240023&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.14848&trid=1552713.240023&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fus.roborock.com%2F",
         "network": "flexoffers",
-        "offer": "4% off",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/14848-3050993",
           "width": 300,
@@ -12727,7 +12508,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.34853.3148970&trid=1552713.157115&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "free 2-hour delivery"
+        "offer": "free 2-hour delivery on orders over $35"
       }
     },
     {
@@ -12798,7 +12579,7 @@
       ],
       "intro": "Samsung sells phones, TVs, appliances and accessories through Samsung.com and its retail partners. Purchases on its site usually code as online shopping or general merchandise, so a card with an online or everyday bonus works best, while in-store buys at third-party retailers often fall to a flat-rate or that store's category.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.47773.1000000009&trid=1552713.159074&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.47773&trid=1552713.159074&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fsamsung.com%2Fus%2F",
         "network": "flexoffers"
       }
     },
@@ -12922,7 +12703,7 @@
       "website": "https://seatgeek.com",
       "intro": "SeatGeek aggregates primary and resale tickets and grades listings with its Deal Score tool for concerts, sports, and theater. Spending codes as entertainment or ticketing, so a card carrying an entertainment bonus earns at the higher rate. It is a frequent partner for sports leagues and teams, which can mean exclusive presales worth pairing with the right card.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.20501.3036868&trid=1552713.177170&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.20501&trid=1552713.177170&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fseatgeek.com%2F",
         "network": "flexoffers"
       }
     },
@@ -12954,7 +12735,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.19848.1987528&trid=1552713.240621&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "15% off",
+        "offer": "15% off a six-month subscription",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/19848-1719345",
           "width": 320,
@@ -13221,7 +13002,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=1.42352.1000000904&trid=1552713.178509&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "15% off your first order"
+        "offer": "15% off your first app order with code APP15"
       }
     },
     {
@@ -13511,7 +13292,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=1.54145.1000000010&trid=1552713.245768&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "70% off"
+        "offer": "70% off with code 70WIN50 when you spend $50"
       }
     },
     {
@@ -13548,7 +13329,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.8096.576831&trid=1552713.157185&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "up to 70% off"
+        "offer": "up to 70% off cleats"
       }
     },
     {
@@ -13699,7 +13480,7 @@
       "parent_company": "Wolverine World Wide",
       "intro": "Sperry is a footwear brand credited with inventing the original boat shoe in 1935, and it\nremains best known for that siped-sole deck shoe design alongside a broader lineup of\ncasual and cold-weather footwear. It's owned by Wolverine World Wide, which also owns\nbrands like Merrell and Saucony, though Sperry sells and markets under its own name. There\nis no Sperry co-brand credit card, so a shoe purchase is best charged to an apparel and\nfootwear or general online shopping rewards card, or a flat-rate cashback card.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.101106387.1011166551&trid=1552713.196493&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.101106387&trid=1552713.196493&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.sperry.com",
         "network": "flexoffers"
       }
     },
@@ -13730,8 +13511,7 @@
       "intro": "Spirit Halloween is the pop-up chain that materializes in vacant storefronts every fall, and its online store sells costumes, animatronics, and decor year-round, including the collector-grade animatronics that sell out before October. Online orders from spirithalloween.com code as internet retail; in-store purchases code as seasonal retail.\n\nCostume-season carts benefit from an online category: Bank of America Customized Cash set to online shopping earns 3 percent, and a Chase Freedom Flex online-retail quarter (which has historically covered Q4) can push a family costume order to 5 percent. Flat 2 percent cards cover the in-store impulse skeleton.\n",
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.8099&trid=1552713.161081&foc=17&fot=9999&fos=6&url=",
-        "network": "flexoffers",
-        "offer": "free shipping over $60"
+        "network": "flexoffers"
       }
     },
     {
@@ -13987,9 +13767,8 @@
       "website": "https://www.stilacosmetics.com",
       "intro": "Stila is a Los Angeles-founded makeup brand known for its Stay All Day liquid lipstick and\nwaterproof eyeliners, sold direct online as well as through Ulta, Sephora, and various\ndepartment stores. It carries no co-brand credit card of its own. Shoppers buying directly\nfrom stilacosmetics.com are best off with a card that rewards general online shopping,\nwhile purchases made in-store at a partner retailer may earn more under that retailer's\nown department-store or drugstore bonus category instead.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156178.116637.3227301&trid=1552713.158360&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "up to 60% off with code SAVEMORE"
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156178.116637&trid=1552713.158360&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fstilacosmetics.com",
+        "network": "flexoffers"
       }
     },
     {
@@ -14020,7 +13799,12 @@
         "groceries"
       ],
       "website": "https://stopandshop.com",
-      "intro": "Stop & Shop is a Northeast U.S. grocery chain with about 400 stores, also owned by\nAhold Delhaize. Codes cleanly as groceries on every card we track. Best pairings\nare Blue Cash Preferred (6%), Capital One SavorOne (3%), and U.S. Bank Shopper Cash\nRewards (6% on selected retailers including most major grocers). The Go Rewards\nloyalty program runs separate per-gallon discounts at Stop & Shop fuel stations\nthat stack on top of card bonuses.\n"
+      "intro": "Stop & Shop is a Northeast U.S. grocery chain with about 400 stores, also owned by\nAhold Delhaize. Codes cleanly as groceries on every card we track. Best pairings\nare Blue Cash Preferred (6%), Capital One SavorOne (3%), and U.S. Bank Shopper Cash\nRewards (6% on selected retailers including most major grocers). The Go Rewards\nloyalty program runs separate per-gallon discounts at Stop & Shop fuel stations\nthat stack on top of card bonuses.\n",
+      "affiliate": {
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.10966&trid=1552713.227555&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fstopandshop.com%2F",
+        "network": "flexoffers",
+        "cta": "Shop groceries online at Stop & Shop"
+      }
     },
     {
       "name": "Straight Talk",
@@ -14035,7 +13819,7 @@
       "website": "https://www.straighttalk.com",
       "intro": "Straight Talk is a no-contract prepaid wireless brand that runs on the Verizon, AT&T, and\nT-Mobile networks, sold heavily through Walmart stores and online at flat monthly rates\nwith no credit check required. It has no co-brand credit card. Because it is a prepaid\ncarrier, the strongest play is a card that earns an elevated rate on phone bills or cell\nphone providers, or, if paying inside a Walmart store, whatever category that specific\npurchase falls under on a general spending card.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.15770.1370616&trid=1552713.158359&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.15770&trid=1552713.158359&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fstraighttalk.com",
         "network": "flexoffers",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/15770-3960975",
@@ -14078,11 +13862,7 @@
         "online_shopping"
       ],
       "website": "https://www.stuhrling.com",
-      "intro": "Stuhrling Original sells affordable mechanical and automatic watches direct from stuhrling.com, putting skeleton dials and tourbillon-style complications at price points under a few hundred dollars. Orders code as online retail.\n\nWatches here are gift-season purchases: a Freedom Flex online-retail quarter in Q4 turns a gift watch into 5 percent back, and a Customized Cash set to online shopping earns 3 percent the rest of the year. Flash sales are constant, so the discount matters more than the multiplier.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.48882&trid=1552713.249877&foc=17&fot=9999&fos=6&url=",
-        "network": "flexoffers"
-      }
+      "intro": "Stuhrling Original sells affordable mechanical and automatic watches direct from stuhrling.com, putting skeleton dials and tourbillon-style complications at price points under a few hundred dollars. Orders code as online retail.\n\nWatches here are gift-season purchases: a Freedom Flex online-retail quarter in Q4 turns a gift watch into 5 percent back, and a Customized Cash set to online shopping earns 3 percent the rest of the year. Flash sales are constant, so the discount matters more than the multiplier.\n"
     },
     {
       "name": "Stumptown Coffee Roasters",
@@ -14412,7 +14192,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.18223.2951684&trid=1552713.234963&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "$10 off for new customers",
+        "offer": "$10 off new US customers’ first booking with code TASKRABBIT10US",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/18223-2001952",
           "width": 300,
@@ -14430,7 +14210,7 @@
       "parent_company": "Unilever",
       "intro": "Tatcha is a Japanese-inspired skincare brand built around ingredients like green tea and\nrice bran, sold direct online as well as through Sephora and department store beauty\ncounters, and owned by Unilever since 2019. There is no Tatcha co-brand credit card.\nPurchases made directly at tatcha.com are best matched to a card with a strong online\nshopping bonus, while buying through Sephora or a department store may instead earn under\nthat retailer's own bonus category.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.38643.1000000452&trid=1552713.181394&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.38643&trid=1552713.181394&foc=17&fot=9999&fos=6&url=https%3A%2F%2Ftatcha.com",
         "network": "flexoffers"
       }
     },
@@ -14722,7 +14502,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.12032.1985622&trid=1552713.222266&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "15% off with code PAPER15"
+        "offer": "15% off petite save the dates with code PAPER15"
       }
     },
     {
@@ -15031,7 +14811,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.25164.2107591&trid=1552713.239487&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "20% off on your birthday"
+        "offer": "20% off on your birthday for Community members"
       }
     },
     {
@@ -15083,11 +14863,7 @@
       ],
       "website": "https://www.tommybahama.com",
       "parent_company": "Oxford Industries",
-      "intro": "Tommy Bahama is an island-lifestyle apparel brand known for its silk camp shirts and resort\nwear, also operating a chain of restaurant-and-retail locations, and owned by Oxford\nIndustries. It has no co-brand credit card. Purchases made directly through\ntommybahama.com are best matched to a card with a strong online shopping or\nselect-clothing bonus category, while dining at one of its restaurant locations would\ninstead earn under a card's dining category.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.101106073&trid=1552713.196026&foc=17&fot=9999&fos=6&url=",
-        "network": "flexoffers"
-      }
+      "intro": "Tommy Bahama is an island-lifestyle apparel brand known for its silk camp shirts and resort\nwear, also operating a chain of restaurant-and-retail locations, and owned by Oxford\nIndustries. It has no co-brand credit card. Purchases made directly through\ntommybahama.com are best matched to a card with a strong online shopping or\nselect-clothing bonus category, while dining at one of its restaurant locations would\ninstead earn under a card's dining category.\n"
     },
     {
       "name": "Tommy Hilfiger",
@@ -15207,7 +14983,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.9472.2913607&trid=1552713.230744&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "50% off your first order",
+        "offer": "50% off your first cold brew subscription order",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/9472-3392639",
           "width": 300,
@@ -15238,9 +15014,8 @@
       "website": "https://www.tramontinausa.com",
       "intro": "Tramontina is a Brazilian manufacturer of cookware, cutlery, and kitchen tools, with a\nU.S.-facing catalog of stainless steel and nonstick cookware, knives, and outdoor cooking\ngear sold direct online as well as through retailers like Amazon and Walmart. It has no\nco-brand credit card. Shoppers buying directly from tramontinausa.com are best served by a\ncard with a strong home improvement or online shopping bonus category, while purchases made\nthrough a third-party retailer may earn under that store's own bonus category instead.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156178.62429.2605926&trid=1552713.245572&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "10% off first purchase with code WELCOME10"
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156178.62429&trid=1552713.245572&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.tramontina.com%2F",
+        "network": "flexoffers"
       }
     },
     {
@@ -15384,7 +15159,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156052.8543.610615&trid=1552713.201072&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "60% off"
+        "offer": "up to 60% off clearance items"
       }
     },
     {
@@ -15801,9 +15576,8 @@
       "website": "https://www.verabradley.com",
       "intro": "Vera Bradley is an Indiana-founded lifestyle brand known for quilted cotton handbags,\ntotes, and travel accessories in signature bold prints, sold through its own stores and\nsite as well as through department stores and specialty retailers. The company has since\nexpanded into luggage, home goods, and licensed apparel lines. There is no Vera Bradley\nco-brand credit card, so purchases are best matched to a department-store rewards card\nwhen buying through a wholesale partner, or a general online shopping or flat-rate\ncashback card when ordering directly from verabradley.com.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.24943.1010003564&trid=1552713.157861&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "20% off for new customers"
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=1.24943&trid=1552713.157861&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fverabradley.com",
+        "network": "flexoffers"
       }
     },
     {
@@ -16002,12 +15776,7 @@
       "intro": "Virgin Experience Gifts is an online marketplace, operating under license from the Virgin\nGroup brand, that sells gift experiences such as spa days, hot air balloon rides, driving\nexperiences, and adventure outings that recipients redeem with local partner vendors. It\nfunctions more like a curated gift-card platform than a direct service provider. There's\nno Virgin Experience Gifts co-brand credit card, so a general online shopping rewards\ncard, or an entertainment category card where one applies, is the better way to pay than\nexpecting a dedicated bonus.\n",
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.17004.1838619&trid=1552713.232693&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "banner": {
-          "image": "https://a.impactradius-go.com/display-ad/17004-1435606",
-          "width": 300,
-          "height": 250
-        }
+        "network": "flexoffers"
       }
     },
     {
@@ -16020,9 +15789,8 @@
       "website": "https://www.visible.com",
       "intro": "Visible is a Verizon-owned prepaid wireless carrier that sells phone plans exclusively\nonline, running on Verizon's network but without the retail stores, contracts, or bundled\ndevice financing of the parent brand. Plans are flat monthly rates with no separate taxes\nor fees added at checkout. There's no Visible co-brand credit card, so recurring bills are\nbest paid with a card that earns bonus rewards on cell phone or phone bill purchases, or a\nflat-rate cashback card if no phone category applies.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.12909.1586315&trid=1552713.213808&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.12909&trid=1552713.213808&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fvisible.com%2F",
         "network": "flexoffers",
-        "offer": "up to 50% off when you upgrade",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/12909-3929293",
           "width": 300,
@@ -16307,9 +16075,8 @@
       "website": "https://www.weber.com",
       "intro": "Weber is the maker of the iconic kettle charcoal grill, a design that dates back to the\n1950s, and has since grown into a full lineup of gas, charcoal, pellet, and electric\ngrills along with smokers, accessories, and a connected app for monitoring cooks. Products\nare sold direct online, through Weber-branded retail, and through home and hardware\nstores. There's no Weber co-brand credit card, so a home improvement category card or a\ngeneral online shopping rewards card is the better fit for grill and accessory purchases.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.14695.3749619&trid=1552713.247914&foc=16&fot=9999&fos=6",
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.14695&trid=1552713.247914&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.weber.com%2FUS%2Fen%2Fhome%2F",
         "network": "flexoffers",
-        "offer": "20% off",
         "banner": {
           "image": "https://a.impactradius-go.com/display-ad/14695-1651125",
           "width": 250,
@@ -16353,7 +16120,7 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=1.44684.1000000098&trid=1552713.209906&foc=16&fot=9999&fos=6",
         "network": "flexoffers",
-        "offer": "15% off your first order"
+        "offer": "15% off your first order with signup"
       }
     },
     {
@@ -16402,14 +16169,8 @@
       "website": "https://www.westgateresorts.com",
       "intro": "Westgate Resorts is a privately held hospitality company that operates timeshare and\nvacation-ownership resorts across popular U.S. destinations like Orlando, Las Vegas, and\nGatlinburg, and also rents units nightly to non-owners much like a traditional resort\nchain. It is not affiliated with the major hotel loyalty programs. There's no Westgate\nResorts co-brand credit card, so a general hotel or travel category card, or a flat-rate\ncashback card, is the better way to pay for stays and maintenance-fee charges.\n",
       "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156085.110106385.1101155989&trid=1552713.245447&foc=16&fot=9999&fos=6",
-        "network": "flexoffers",
-        "offer": "up to 20% off nightly rates",
-        "banner": {
-          "image": "https://console.partnerize.com/upload/c8735f6feefd8348a171d34f5fefb843SPM_Partnerize_300x250_SM_CompA_v001_1jpg",
-          "width": 300,
-          "height": 250
-        }
+        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.55712&trid=1552713.245447&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.westgateresorts.com%2F",
+        "network": "flexoffers"
       }
     },
     {
@@ -16694,11 +16455,7 @@
         "electronics_stores"
       ],
       "website": "https://www.wyze.com",
-      "intro": "Wyze made its name selling a competent $20 security camera and now covers the whole budget smart home: cams, video doorbells, locks, vacuums, and the Cam Plus subscription that unlocks cloud features. Hardware and subscriptions bill from wyze.com and code as online electronics retail.\n\nWyze orders are frequent and small, which favors an always-on category: U.S. Bank Cash+ set to electronics stores can return 5 percent where the charge classifies as electronics, Bank of America Customized Cash set to online shopping earns 3 percent on both hardware and Cam Plus renewals, and flat 2 percent covers the impulse camera.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.27209&trid=1552713.249672&foc=17&fot=9999&fos=6&url=",
-        "network": "flexoffers"
-      }
+      "intro": "Wyze made its name selling a competent $20 security camera and now covers the whole budget smart home: cams, video doorbells, locks, vacuums, and the Cam Plus subscription that unlocks cloud features. Hardware and subscriptions bill from wyze.com and code as online electronics retail.\n\nWyze orders are frequent and small, which favors an always-on category: U.S. Bank Cash+ set to electronics stores can return 5 percent where the charge classifies as electronics, Bank of America Customized Cash set to online shopping earns 3 percent on both hardware and Cam Plus renewals, and flat 2 percent covers the impulse camera.\n"
     },
     {
       "name": "X-Chair",
@@ -16791,16 +16548,7 @@
         "online_shopping"
       ],
       "website": "https://www.yvesrocherusa.com",
-      "intro": "Yves Rocher is the French botanical-beauty house that grows many of its own ingredients in La Gacilly, selling plant-based skincare, bath lines, and fragrance at accessible prices with famously generous promo codes. US orders from yvesrocherusa.com code as online retail.\n\nThe brand's constant stacked promotions do the heavy lifting on price, so the card's job is the margin: Bank of America Customized Cash set to online shopping earns 3 percent, rotating online-retail quarters can lift a stock-up order to 5, and a flat 2 percent card suits the replenishment shopper.\n",
-      "affiliate": {
-        "url": "https://track.flexlinkspro.com/g.ashx?foid=156074.27010&trid=1552713.249667&foc=17&fot=9999&fos=6&url=",
-        "network": "flexoffers",
-        "banner": {
-          "image": "https://a.impactradius-go.com/display-ad/27010-2156932",
-          "width": 728,
-          "height": 90
-        }
-      }
+      "intro": "Yves Rocher is the French botanical-beauty house that grows many of its own ingredients in La Gacilly, selling plant-based skincare, bath lines, and fragrance at accessible prices with famously generous promo codes. US orders from yvesrocherusa.com code as online retail.\n\nThe brand's constant stacked promotions do the heavy lifting on price, so the card's job is the margin: Bank of America Customized Cash set to online shopping earns 3 percent, rotating online-retail quarters can lift a stock-up order to 5, and a flat 2 percent card suits the replenishment shopper.\n"
     },
     {
       "name": "Zales",

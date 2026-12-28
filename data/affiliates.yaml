@@ -40,9 +40,9 @@
 #   link_id  (optional) the network's identity for this exact link: the full
 #            FlexOffers foid (e.g. "156074.37229.3059945" for offer links,
 #            "156074.37229" for foc=17 deeplinks) or the trailing number of a
-#            CJ click URL. Not validated at build time; it exists so an audit
-#            can diff this file against a network link export without parsing
-#            URLs. Backfill whenever the id is known.
+#            CJ click URL before any query string. For FlexOffers short links,
+#            use the full Link ID from the text export. This audit field is
+#            optional and the build does not validate it.
 #   expires  (optional) ISO date ("YYYY-MM-DD", quoted) on which the link's
 #            promotion hard-ends. Omit for evergreen links. Once the date is
 #            past the build FAILS naming the slug: a dead promo must cost us
@@ -74,10 +74,10 @@ merchants:
   # Advance Auto Parts — Top text link (Buy online pickup instore)
   advance-auto-parts:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.2190.994818&trid=1552713.157187&foc=16&fot=9999&fos=6"
-  # Aeropostale — Free Shipping over $50
+  # Aeropostale
   aeropostale:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156052.5423.277877&trid=1552713.190392&foc=16&fot=9999&fos=6"
-    offer: "free shipping over $50"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156052.5423&trid=1552713.190392&foc=17&fot=9999&fos=6&url=https%3A%2F%2Faeropostale.com"
+    link_id: "156052.5423"
   # Aliexpress (Worldwide)
   aliexpress:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156178.6378&trid=1552713.188226&foc=17&fot=9999&fos=6&url="
@@ -96,16 +96,17 @@ merchants:
   # Athleta — Athleta Landing Page
   athleta:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.5556.660821&trid=1552713.162754&foc=16&fot=9999&fos=6"
-  # Avis Car Rental — Top text link (Free Upgrade offer)
+  # Avis
   avis:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156085.110000459.1011178499&trid=1552713.235866&foc=16&fot=9999&fos=6"
-    offer: "the free upgrade offer"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156085.110000459&trid=1552713.235866&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.avis.com%2Fen%2Fhome"
+    link_id: "156085.110000459"
     banner_image: "https://console.partnerize.com/upload/5c867a962a91aavis_web_300250_logo_pos.png"
     banner_width: 300
     banner_height: 250
-  # Banana Republic Factory — Banana Republic Factory Deep Link
+  # Banana Republic
   banana-republic:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.10152.821953&trid=1552713.196751&foc=16&fot=9999&fos=6"
+    cta: "Shop Banana Republic Factory"
   # BarkBox — Double Deluxe Text Link
   barkbox:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.34203.3007009&trid=1552713.179044&foc=16&fot=9999&fos=6"
@@ -127,11 +128,10 @@ merchants:
   bluemercury:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.43420&trid=1552713.169800&foc=17&fot=9999&fos=6&url="
     link_id: "1.43420"
-  # Budget Car Rental — Top text link (35%-off offer; formerly under the
-  # duplicate budget-car-rental store slug, merged into budget)
+  # Budget Car Rental (formerly budget-car-rental)
   budget:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156085.110100467.1100135418&trid=1552713.235827&foc=16&fot=9999&fos=6"
-    offer: "up to 35% off"
+    offer: "up to 35% off with Pay Now"
     banner_image: "https://console.partnerize.com/upload/5cbf6fd0ac930BU_web_rgb_rev_stacked_300_250.jpg"
     banner_width: 300
     banner_height: 250
@@ -141,10 +141,10 @@ merchants:
     banner_image: "https://www.pntrac.com/b/4-459279-47736-253666"
     banner_width: 250
     banner_height: 250
-  # Carhartt — Top text link (Free US Ground Shipping)
+  # Carhartt
   carhartt:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.16441.1470306&trid=1552713.172497&foc=16&fot=9999&fos=6"
-    offer: "free US ground shipping"
+    offer: "free US ground shipping for Groundbreakers members"
     banner_image: "https://a.impactradius-go.com/display-ad/16441-1470083"
     banner_width: 300
     banner_height: 250
@@ -155,25 +155,23 @@ merchants:
   cb2:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.20480&trid=1552713.226049&foc=17&fot=9999&fos=6&url="
     link_id: "156074.20480"
-  # Celebrity Cruises
+  # Celebrity Cruises — no deep linking. Last full day before the July 13 cutoff.
   celebrity-cruises:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.50028&trid=1552713.230239&foc=17&fot=9999&fos=6&url="
-    link_id: "1.50028"
-  # Clarks — Top text link (Sign up 15% off)
-  clarks:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156178.124082.3714472&trid=1552713.159764&foc=16&fot=9999&fos=6"
-    offer: "15% off when you sign up"
-  # Clinique Online — Top text link (6 free samples)
+    url: "https://celebritycruises.fxo.co/g/1552713/230239/1000000514/DxCPTgc"
+    link_id: "1.50028.1000000514"
+    expires: "2032-07-12"
+  # Clinique
   clinique:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.24775.1010002498&trid=1552713.193625&foc=16&fot=9999&fos=6"
-    offer: "6 free samples"
-  # Cox Communications — Top text link (Cox Mobile)
+    offer: "one free sample per $15 spent, up to six"
+  # Cox Communications
   cox-communications:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156085.101100508.1011106275&trid=1552713.203132&foc=16&fot=9999&fos=6"
-  # Crocs US — Top text link (Crocs Club 15% off)
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156085.101100508&trid=1552713.203132&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.cox.com%2Fresidential%2Fhome.html"
+    link_id: "156085.101100508"
+  # Crocs
   crocs:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.8119.2132677&trid=1552713.156899&foc=16&fot=9999&fos=6"
-    offer: "15% off with Crocs Club"
+    offer: "15% off your first purchase when you join Crocs Club"
     banner_image: "https://a.impactradius-go.com/display-ad/8119-471622"
     banner_width: 300
     banner_height: 250
@@ -183,12 +181,10 @@ merchants:
     banner_image: "https://a.impactradius-go.com/display-ad/22046-1928334"
     banner_width: 300
     banner_height: 250
-  # Extended Stay America — Ongoing Extended Stay America Hotels
+  # Extended Stay America
   extended-stay-america:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.4500.287312&trid=1552713.160228&foc=16&fot=9999&fos=6"
-    banner_image: "https://a.impactradius-go.com/display-ad/4500-1954166"
-    banner_width: 300
-    banner_height: 250
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.4500&trid=1552713.160228&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fextendedstayamerica.com"
+    link_id: "156074.4500"
   # Ferguson Home — Pro Signup
   ferguson:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.14079.2005752&trid=1552713.159185&foc=16&fot=9999&fos=6"
@@ -206,20 +202,15 @@ merchants:
   harrys:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.4972.2134695&trid=1552713.239745&foc=16&fot=9999&fos=6"
     offer: "up to 15% off with Subscribe & Save"
-  # HelloFresh - US — Top text link (10 Free Meals)
+  # HelloFresh
   hellofresh:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.41352.3278751&trid=1552713.160089&foc=16&fot=9999&fos=6"
-    offer: "10 free meals"
   # Hims, Inc. — Hims Multi-category Solutions
   hims:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.23929.2906777&trid=1552713.199713&foc=16&fot=9999&fos=6"
     banner_image: "https://a.impactradius-go.com/display-ad/23929-2077955"
     banner_width: 300
     banner_height: 250
-  # Hulu — Hulu + Live TV Free Trial
-  hulu:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.42392.1000001517&trid=1552713.191558&foc=16&fot=9999&fos=6"
-    offer: "the free trial"
   # Lane Bryant — Shop Lane Bryant
   lane-bryant:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.38549.1000003615&trid=1552713.158952&foc=16&fot=9999&fos=6"
@@ -231,16 +222,14 @@ merchants:
   levis:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.53220&trid=1552713.170038&foc=17&fot=9999&fos=6&url="
     link_id: "1.53220"
-  # LL Flooring (formerly Lumber Liquidators) — Top text link (Closing Sales)
+  # LL Flooring
   ll-flooring:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.11231.2158448&trid=1552713.244085&foc=16&fot=9999&fos=6"
-    banner_image: "https://a.impactradius-go.com/display-ad/11231-1189892"
-    banner_width: 300
-    banner_height: 250
-  # L'Occitane - US — Top text link ($20 off first order)
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.11231&trid=1552713.244085&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.llflooring.com"
+    link_id: "156074.11231"
+  # L'Occitane
   loccitane:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156085.110106629.1100204342&trid=1552713.159479&foc=16&fot=9999&fos=6"
-    offer: "$20 off your first order"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156085.110106629&trid=1552713.159479&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fusa.loccitane.com%2F"
+    link_id: "156085.110106629"
     banner_image: "https://console.partnerize.com/upload/5aec3f79e5fc199574aae8970d16ee02300x250png"
     banner_width: 300
     banner_height: 250
@@ -257,19 +246,20 @@ merchants:
   napa-auto-parts:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.50383&trid=1552713.232615&foc=17&fot=9999&fos=6&url="
     link_id: "1.50383"
-  # National Car Rental — Top text link (Last Minute Specials)
+  # National Car Rental
   national-car-rental:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.4723.333534&trid=1552713.192325&foc=16&fot=9999&fos=6"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.4723&trid=1552713.192325&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.nationalcar.com"
+    link_id: "156074.4723"
   # Old Navy — Old Navy Landing Page
   old-navy:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.5555.660845&trid=1552713.162751&foc=16&fot=9999&fos=6"
   # Radisson Hotels (US) — Top text link (Plan & Save with Park Plaza)
   radisson:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156178.5907.3049906&trid=1552713.179007&foc=16&fot=9999&fos=6"
-  # Sally Beauty — Top text link (Free 2hr delivery)
+  # Sally Beauty
   sally-beauty:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.34853.3148970&trid=1552713.157115&foc=16&fot=9999&fos=6"
-    offer: "free 2-hour delivery"
+    offer: "free 2-hour delivery on orders over $35"
   # Sam's Club
   sams-club:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.38733&trid=1552713.157929&foc=17&fot=9999&fos=6&url="
@@ -278,9 +268,10 @@ merchants:
   scheels:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.53843&trid=1552713.228963&foc=17&fot=9999&fos=6&url="
     link_id: "1.53843"
-  # SeatGeek — Top text link (Code: GATHERXP10)
+  # SeatGeek
   seatgeek:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.20501.3036868&trid=1552713.177170&foc=16&fot=9999&fos=6"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.20501&trid=1552713.177170&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fseatgeek.com%2F"
+    link_id: "156074.20501"
   # Shipt — Top text link (Lowe's same-day)
   shipt:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.16249.2851846&trid=1552713.198916&foc=16&fot=9999&fos=6"
@@ -301,10 +292,10 @@ merchants:
   # Singapore Airlines — Enjoy more freedom when you book with Singapore Airlines
   singapore-airlines:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.43929.4611686018427605410&trid=1552713.237830&foc=16&fot=9999&fos=6"
-  # Snapfish USA — Top text link (70% off promo)
+  # Snapfish
   snapfish:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.54145.1000000010&trid=1552713.245768&foc=16&fot=9999&fos=6"
-    offer: "70% off"
+    offer: "70% off with code 70WIN50 when you spend $50"
   # Stubhub NORAM — Top text link (Concert tickets)
   stubhub:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156085.110100799.1011103770&trid=1552713.257&foc=16&fot=9999&fos=6"
@@ -358,17 +349,14 @@ merchants:
   # --- Added 2026-07-09 from FlexOffers approved-advertiser list ---
   # URL only: the sheet promos are coupon-coded / seasonal, not evergreen,
   # so no `offer` is attached (per the offer rules above).
-  # 1-800 CONTACTS
-  1-800-contacts:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.52869.1000000002&trid=1552713.158602&foc=16&fot=9999&fos=6"
   # 1-800-PACK-RAT
   1-800-pack-rat:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.15653.2015612&trid=1552713.243983&foc=16&fot=9999&fos=6"
-    offer: "up to 50% off with code SPRING50"
-  # 1800PetMeds
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.15653&trid=1552713.243983&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.1800packrat.com"
+    link_id: "156074.15653"
+  # 1-800-PetMeds
   1800petmeds:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156052.9643.322259&trid=1552713.187444&foc=16&fot=9999&fos=6"
-    offer: "40% off your first order with code NEW40"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156052.9643&trid=1552713.187444&foc=17&fot=9999&fos=6&url=https%3A%2F%2F1800petmeds.com"
+    link_id: "156052.9643"
     banner_image: "https://www.pjatr.com/b/4-438850-47736-219166"
     banner_width: 300
     banner_height: 250
@@ -385,7 +373,7 @@ merchants:
   # 7 For All Mankind
   7-for-all-mankind:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.36145.1010001182&trid=1552713.190539&foc=16&fot=9999&fos=6"
-    offer: "15% off your first purchase"
+    offer: "15% off your first purchase with email signup"
   # Adam & Eve
   adam-and-eve:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156052.6898&trid=1552713.163415&foc=17&fot=9999&fos=6&url="
@@ -393,10 +381,10 @@ merchants:
     banner_image: "https://www.gopjn.com/b/4-453104-47736-107783"
     banner_width: 300
     banner_height: 250
-  # Aesop US
+  # Aesop
   aesop:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156052.9664.622458&trid=1552713.234849&foc=16&fot=9999&fos=6"
-    offer: "15% off"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156052.9664&trid=1552713.234849&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.aesop.com%2F"
+    link_id: "156052.9664"
     banner_image: "https://www.pntra.com/b/4-429953-47736-220465"
     banner_width: 300
     banner_height: 250
@@ -406,17 +394,15 @@ merchants:
   # Airalo
   airalo:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.15608.2071037&trid=1552713.235201&foc=16&fot=9999&fos=6"
-    offer: "15% off your first order"
+    offer: "15% off your first eSIM with code NEWTOAIRALO15"
   # Alice + Olivia
   alice-plus-olivia:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.46320&trid=1552713.171105&foc=17&fot=9999&fos=6&url="
     link_id: "1.46320"
   # Alo Yoga
   alo-yoga:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156052.9050.342887&trid=1552713.199850&foc=16&fot=9999&fos=6"
-    banner_image: "https://www.pjtra.com/b/4-330063-47736-170958"
-    banner_width: 300
-    banner_height: 250
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156085.1000009050&trid=1552713.199850&foc=17&fot=9999&fos=6&url=https%3A%2F%2Faloyoga.com"
+    link_id: "156085.1000009050"
   # Alpha Industries
   alpha-industries:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.10348.694149&trid=1552713.160630&foc=16&fot=9999&fos=6"
@@ -429,7 +415,8 @@ merchants:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.53713.1000000009&trid=1552713.234990&foc=16&fot=9999&fos=6"
   # American Standard
   american-standard:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156139.52732.4611686018427605197&trid=1552713.245525&foc=16&fot=9999&fos=6"
+    url: "https://americanstandardus.fxo.co/g/1552713/245525/4611686018427605197/DxCPTgc"
+    link_id: "1.52732.4611686018427605197"
   # American Tourister
   american-tourister:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.11773.3362296&trid=1552713.228756&foc=16&fot=9999&fos=6"
@@ -437,49 +424,37 @@ merchants:
   # Amerisleep
   amerisleep:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.34206.2911518&trid=1552713.235962&foc=16&fot=9999&fos=6"
-  # Anastasia of Beverly Hills
+  # Anastasia Beverly Hills
   anastasia-of-beverly-hills:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.52750.1000000259&trid=1552713.243843&foc=16&fot=9999&fos=6"
-    offer: "up to 40% off"
-  # Anker US
+    offer: "up to 40% off kits and sets"
+  # Anker
   anker:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.43469.1000000368&trid=1552713.201036&foc=16&fot=9999&fos=6"
-    offer: "up to 50% off"
-  # Ariat
-  ariat:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.10644.696794&trid=1552713.240088&foc=16&fot=9999&fos=6"
-    offer: "10% off your first purchase"
-    banner_image: "https://a.impactradius-go.com/display-ad/10644-905347"
-    banner_width: 300
-    banner_height: 250
+    offer: "up to 50% off corporate purchases"
   # Art.com
   art-com:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.45368.1000000115&trid=1552713.215196&foc=16&fot=9999&fos=6"
-  # ASICS America
-  asics:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.40996.1000000724&trid=1552713.180034&foc=16&fot=9999&fos=6"
-    offer: "30% off"
   # Aspen Dental
   aspen-dental:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.20979.3298152&trid=1552713.239908&foc=16&fot=9999&fos=6"
-    offer: "20% off"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.20979&trid=1552713.239908&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.aspendental.com%2F"
+    link_id: "156074.20979"
     banner_image: "https://a.impactradius-go.com/display-ad/20979-3743195"
     banner_width: 728
     banner_height: 90
   # Astound Broadband Powered by RCN
   astound-broadband-powered-by-rcn:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.4318.3845202&trid=1552713.180101&foc=16&fot=9999&fos=6"
-  # Autonomous Inc.
+  # Autonomous
   autonomous:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.42643.1000000306&trid=1552713.193704&foc=16&fot=9999&fos=6"
-    offer: "up to 18% off"
+    offer: "up to 18% off with work email signup"
   # Aventon Bikes
   aventon-bikes:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156099.19453.1322385&trid=1552713.228738&foc=16&fot=9999&fos=6"
   # Avery
   avery:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156052.8547.483063&trid=1552713.190782&foc=16&fot=9999&fos=6"
-    offer: "25% off with code A25OFF1000"
     banner_image: "https://www.pntrs.com/b/4-440633-47736-153328"
     banner_width: 300
     banner_height: 250
@@ -489,8 +464,8 @@ merchants:
     link_id: "156052.8621"
   # Babylist
   babylist:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.13580.1458037&trid=1552713.237794&foc=16&fot=9999&fos=6"
-    offer: "10% off"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.13580&trid=1552713.237794&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.babylist.com%2F"
+    link_id: "156074.13580"
     banner_image: "https://a.impactradius-go.com/display-ad/13580-2963771"
     banner_width: 468
     banner_height: 60
@@ -508,11 +483,10 @@ merchants:
   # Beautyrest
   beautyrest:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.10598.1938255&trid=1552713.248817&foc=16&fot=9999&fos=6"
-    offer: "50% off"
   # Benefit Cosmetics
   benefit-cosmetics:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.24765.169441110001948&trid=1552713.169943&foc=16&fot=9999&fos=6"
-    offer: "15% off"
+    offer: "15% off when you join the loyalty program"
   # Blueair
   blueair:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.16168.3107588&trid=1552713.243992&foc=16&fot=9999&fos=6"
@@ -549,7 +523,7 @@ merchants:
   # Budget Truck Rental
   budget-truck-rental:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156085.101100538.1011107121&trid=1552713.235867&foc=16&fot=9999&fos=6"
-    offer: "20% off with code 20DIS"
+    offer: "20% off base rates with code 20DIS"
     banner_image: "https://console.partnerize.com/upload/5bc4f3beb2b6110675886-1525797142000.jpg"
     banner_width: 300
     banner_height: 250
@@ -565,30 +539,20 @@ merchants:
   bushnell:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156099.20977&trid=1552713.237984&foc=17&fot=9999&fos=6&url="
     link_id: "156099.20977"
-  # Caesars Rewards: Hotels (Global)
-  caesars-rewards:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156178.6145.3660150&trid=1552713.194743&foc=16&fot=9999&fos=6"
-    offer: "33% off"
   # Calvin Klein
   calvin-klein:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.43317.4611686018427577129&trid=1552713.188219&foc=16&fot=9999&fos=6"
     offer: "buy 1 get 1 50% off sitewide"
   # Calzedonia
   calzedonia:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.43180.1000000423&trid=1552713.199589&foc=16&fot=9999&fos=6"
-    offer: "50% off select styles"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=1.43180&trid=1552713.199589&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fcalzedonia.com"
+    link_id: "1.43180"
   # Camp Chef
   camp-chef:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156099.30761.1209073&trid=1552713.239313&foc=16&fot=9999&fos=6"
   # Cannondale Bicycles
   cannondale-bicycles:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.53974.1000000002&trid=1552713.248197&foc=16&fot=9999&fos=6"
-  # Care.com
-  care-com:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.12834.976006&trid=1552713.158931&foc=16&fot=9999&fos=6"
-    banner_image: "https://a.impactradius-go.com/display-ad/12834-998306"
-    banner_width: 300
-    banner_height: 250
   # Cavender's
   cavenders:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.36070.3856555&trid=1552713.246090&foc=16&fot=9999&fos=6"
@@ -621,42 +585,33 @@ merchants:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.13674.1069631&trid=1552713.189975&foc=16&fot=9999&fos=6"
   # Cole Haan
   cole-haan:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.45770.1000000714&trid=1552713.196522&foc=16&fot=9999&fos=6"
-    offer: "up to 60% off sale items"
-  # Cometeer
-  cometeer:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.15716.1950739&trid=1552713.228152&foc=16&fot=9999&fos=6"
-    banner_image: "https://a.impactradius-go.com/display-ad/15716-1974162"
-    banner_width: 300
-    banner_height: 250
+    url: "https://track.flexlinkspro.com/g.ashx?foid=1.45770&trid=1552713.196522&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fcolehaan.com"
+    link_id: "1.45770"
   # Corkcicle
   corkcicle:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.13045.3363020&trid=1552713.245365&foc=16&fot=9999&fos=6"
     offer: "up to 40% off sale items"
-  # CORSAIR
+  # Corsair
   corsair:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.8513.2643428&trid=1552713.233391&foc=16&fot=9999&fos=6"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.8513&trid=1552713.233391&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.corsair.com%2F"
+    link_id: "156074.8513"
     banner_image: "https://a.impactradius-go.com/display-ad/8513-1955024"
     banner_width: 300
     banner_height: 250
   # COS
   cos:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.42840.1000000776&trid=1552713.227732&foc=16&fot=9999&fos=6"
-    offer: "10% off your first order"
+    offer: "10% off your first order when you sign up for updates"
   # Cosori
   cosori:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.41709.3818110&trid=1552713.245911&foc=16&fot=9999&fos=6"
-    offer: "10% off sitewide"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.41709&trid=1552713.245911&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fcosori.com"
+    link_id: "156074.41709"
     banner_image: "https://a.impactradius-go.com/display-ad/41709-3745595"
     banner_width: 300
     banner_height: 250
   # Curology
   curology:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.47975.1000000004&trid=1552713.227948&foc=16&fot=9999&fos=6"
-  # David's Bridal
-  davids-bridal:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.52798.1000000070&trid=1552713.235285&foc=16&fot=9999&fos=6"
-    offer: "10% off"
   # Delonghi US
   delonghi:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156178.33739.2287345&trid=1552713.232052&foc=16&fot=9999&fos=6"
@@ -668,7 +623,7 @@ merchants:
   # Dermalogica
   dermalogica:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.40620.1000000137&trid=1552713.226144&foc=16&fot=9999&fos=6"
-    offer: "up to 30% off"
+    offer: "up to 30% off value kits"
   # Dermstore
   dermstore:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.53945&trid=1552713.209693&foc=17&fot=9999&fos=6&url="
@@ -676,6 +631,7 @@ merchants:
   # DEWALT
   dewalt:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156099.27569.1152773&trid=1552713.237589&foc=16&fot=9999&fos=6"
+    cta: "Shop DEWALT coolers"
   # DHgate
   dhgate:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.12108.1466364&trid=1552713.243958&foc=16&fot=9999&fos=6"
@@ -698,23 +654,19 @@ merchants:
   # DIFF Eyewear
   diff-eyewear:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156052.9933.288188&trid=1552713.211526&foc=16&fot=9999&fos=6"
-    offer: "40% off your next order"
-  # Dinnerly (US)
-  dinnerly:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156178.10033&trid=1552713.195361&foc=17&fot=9999&fos=6&url="
-    link_id: "156178.10033"
+    offer: "40% off your next order with text signup"
   # Dooney & Bourke
   dooney-and-bourke:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156052.6652.625287&trid=1552713.162489&foc=16&fot=9999&fos=6"
-    offer: "up to 70% off clearance"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156052.6652&trid=1552713.162489&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fdooney.com"
+    link_id: "156052.6652"
   # Dorothy Perkins UK
   dorothy-perkins:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156178.1134&trid=1552713.232050&foc=17&fot=9999&fos=6&url="
     link_id: "156178.1134"
   # Drunk Elephant
   drunk-elephant:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156052.10029.623157&trid=1552713.232403&foc=16&fot=9999&fos=6"
-    offer: "30% off"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156052.10029&trid=1552713.232403&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.drunkelephant.com%2F"
+    link_id: "156052.10029"
   # Eagle Creek
   eagle-creek:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156099.31713&trid=1552713.239618&foc=17&fot=9999&fos=6&url="
@@ -722,21 +674,22 @@ merchants:
   # Eastern Mountain Sports
   eastern-mountain-sports:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.53845.1000000002&trid=1552713.159802&foc=16&fot=9999&fos=6"
-  # ECCO US & CA
+  # ECCO
   ecco:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.39558.1000002653&trid=1552713.180375&foc=16&fot=9999&fos=6"
-    offer: "20% off $250+ with code ECCODEAL"
-  # EILEEN FISHER
+    url: "https://track.flexlinkspro.com/g.ashx?foid=1.39558&trid=1552713.180375&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fus.ecco.com"
+    link_id: "1.39558"
+  # Eileen Fisher
   eileen-fisher:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.42820.1000000372&trid=1552713.213376&foc=16&fot=9999&fos=6"
-    offer: "15% off your first purchase"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=1.42820&trid=1552713.213376&foc=17&fot=9999&fos=6&url=https%3A%2F%2Feileenfisher.com"
+    link_id: "1.42820"
   # e.l.f. Cosmetics
   elf-cosmetics:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.39724.1000001482&trid=1552713.157129&foc=16&fot=9999&fos=6"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=1.39724&trid=1552713.157129&foc=17&fot=9999&fos=6&url=https%3A%2F%2Felfcosmetics.com"
+    link_id: "1.39724"
   # Estee Lauder
   estee-lauder:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.36314.1010001823&trid=1552713.186487&foc=16&fot=9999&fos=6"
-    offer: "15% off"
+    offer: "15% off one online order when you join E-List"
   # Etihad Airways (Global)
   etihad-airways:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156085.1100166.1011162159&trid=1552713.226079&foc=16&fot=9999&fos=6"
@@ -752,7 +705,6 @@ merchants:
   # Factor
   factor:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.41435.3278839&trid=1552713.227764&foc=16&fot=9999&fos=6"
-    offer: "up to $130 off plus free breakfast for a year"
   # Farberware
   farberware:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.11993&trid=1552713.239550&foc=17&fot=9999&fos=6&url="
@@ -773,7 +725,7 @@ merchants:
   # FitFlop
   fitflop:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.41223.1000001291&trid=1552713.179233&foc=16&fot=9999&fos=6"
-    offer: "15% off"
+    offer: "15% off when you buy two outlet items"
   # Fjällräven
   fjallraven:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156099.29113.1175129&trid=1552713.235909&foc=16&fot=9999&fos=6"
@@ -787,10 +739,10 @@ merchants:
     banner_image: "https://a.impactradius-go.com/display-ad/5119-1653291"
     banner_width: 300
     banner_height: 250
-  # Furla US
+  # Furla
   furla:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156085.101105919.1011116822&trid=1552713.226358&foc=16&fot=9999&fos=6"
-    offer: "10% off"
+    offer: "10% off with newsletter signup"
   # G-Star RAW
   g-star-raw:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156085.110101042.101161543&trid=1552713.207312&foc=16&fot=9999&fos=6"
@@ -803,7 +755,8 @@ merchants:
     banner_height: 250
   # Gazelle
   gazelle:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.17233.3877131&trid=1552713.202442&foc=16&fot=9999&fos=6"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.17233&trid=1552713.202442&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.gazelle.com%2F"
+    link_id: "156074.17233"
     banner_image: "https://a.impactradius-go.com/display-ad/17233-1478694"
     banner_width: 300
     banner_height: 250
@@ -814,10 +767,10 @@ merchants:
   ghd:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156178.8033&trid=1552713.178100&foc=17&fot=9999&fos=6&url="
     link_id: "156178.8033"
-  # Gilt & Gilt City
+  # Gilt
   gilt-and-gilt-city:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156085.1000009372.1100147967&trid=1552713.158309&foc=16&fot=9999&fos=6"
-    offer: "80% off"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156085.1000009372&trid=1552713.158309&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.gilt.com%2F"
+    link_id: "156085.1000009372"
     banner_image: "https://media.pepperjamnetwork.com/banners/9372/376202_1548451733"
     banner_width: 300
     banner_height: 250
@@ -835,25 +788,24 @@ merchants:
   # Going
   going:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.10802.731100&trid=1552713.237685&foc=16&fot=9999&fos=6"
-    offer: "up to 90% off"
+    offer: "up to 90% off international flights"
     banner_image: "https://a.impactradius-go.com/display-ad/10802-1571745"
     banner_width: 300
     banner_height: 250
   # Goldbelly
   goldbelly:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.13451.3881759&trid=1552713.215607&foc=16&fot=9999&fos=6"
-    offer: "30% off"
-  # GOVEE
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.13451&trid=1552713.215607&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fgoldbelly.com"
+    link_id: "156074.13451"
+  # Govee
   govee:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.12845.2840658&trid=1552713.224344&foc=16&fot=9999&fos=6"
-    offer: "60% off"
     banner_image: "https://a.impactradius-go.com/display-ad/12845-2013038"
     banner_width: 300
     banner_height: 250
   # Grove Collaborative
   grove-collaborative:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.8442.2825761&trid=1552713.201205&foc=16&fot=9999&fos=6"
-    offer: "20% off your first order with code WELCOME"
+    offer: "20% off your first $75+ order with code WELCOME"
     banner_image: "https://a.impactradius-go.com/display-ad/8442-2980098"
     banner_width: 300
     banner_height: 250
@@ -866,8 +818,8 @@ merchants:
     banner_height: 250
   # Gymboree
   gymboree:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.10756.2013600&trid=1552713.214444&foc=16&fot=9999&fos=6"
-    offer: "80% off clearance"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.10756&trid=1552713.214444&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fgymboree.com"
+    link_id: "156074.10756"
   # Hanes.com
   hanes:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.24366.1010005156&trid=1552713.166211&foc=16&fot=9999&fos=6"
@@ -905,17 +857,17 @@ merchants:
   # HOKA DE
   hoka:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156178.17204.3988217&trid=1552713.231962&foc=16&fot=9999&fos=6"
-  # Homedics
+  # HoMedics
   homedics:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.11735.1101069&trid=1552713.239601&foc=16&fot=9999&fos=6"
-    offer: "10% off"
+    offer: "10% off your next purchase with email signup"
   # Huel (US)
   huel:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156178.54599.4611686018427605580&trid=1552713.235672&foc=16&fot=9999&fos=6"
   # Hugo Boss
   hugo-boss:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.39079.1000000422&trid=1552713.160207&foc=16&fot=9999&fos=6"
-    offer: "up to 60% off sale items"
+    offer: "up to 60% off women's sale styles"
   # Hungryroot
   hungryroot:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.53058.1000000002&trid=1552713.201413&foc=16&fot=9999&fos=6"
@@ -940,16 +892,6 @@ merchants:
   # Innisfree
   innisfree:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.48045.1000000392&trid=1552713.239749&foc=16&fot=9999&fos=6"
-    offer: "25% off"
-  # IPSY
-  ipsy:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.10459.2078428&trid=1552713.226275&foc=16&fot=9999&fos=6"
-    banner_image: "https://a.impactradius-go.com/display-ad/10459-2222503"
-    banner_width: 300
-    banner_height: 250
-  # ITA Airways (US)
-  ita-airways:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156178.49569.4611686018427603255&trid=1552713.239112&foc=16&fot=9999&fos=6"
   # J. Jill
   j-jill:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.54107&trid=1552713.201947&foc=17&fot=9999&fos=6&url="
@@ -960,7 +902,7 @@ merchants:
   # Johnston & Murphy
   johnston-and-murphy:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.38419.1000000980&trid=1552713.162278&foc=16&fot=9999&fos=6"
-    offer: "20% off select styles"
+    offer: "20% off two or more men's apparel styles"
   # Jonathan Adler
   jonathan-adler:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.50036.1000000004&trid=1552713.216122&foc=16&fot=9999&fos=6"
@@ -976,33 +918,24 @@ merchants:
     banner_image: "https://www.pntra.com/b/4-479021-47736-275478"
     banner_width: 300
     banner_height: 250
-  # Kaplan North America
+  # Kaplan
   kaplan:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.1697.1010005031&trid=1552713.200470&foc=16&fot=9999&fos=6"
-    offer: "25% off with code FRESHSTART25"
-  # Keds
-  keds:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156085.110006127.1100126495&trid=1552713.160396&foc=16&fot=9999&fos=6"
-    offer: "up to 70% off sale styles"
+    offer: "25% off pre-college courses with code FRESHSTART25"
   # KEEN Footwear
   keen-footwear:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.34908.2993656&trid=1552713.243968&foc=16&fot=9999&fos=6"
-  # Kendra Scott
-  kendra-scott:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.50471&trid=1552713.199434&foc=17&fot=9999&fos=6&url="
-    link_id: "156074.50471"
   # Keurig
   keurig:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.39219.1000002801&trid=1552713.170716&foc=16&fot=9999&fos=6"
-    offer: "50% off"
   # Kohler
   kohler:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.44732&trid=1552713.215079&foc=17&fot=9999&fos=6&url="
     link_id: "1.44732"
-  # Kylie Cosmetics US
+  # Kylie Cosmetics
   kylie-cosmetics:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.46759.1000000061&trid=1552713.224336&foc=16&fot=9999&fos=6"
-    offer: "15% off your first order"
+    offer: "15% off your first $40+ order with email and text signup"
   # LastPass
   lastpass:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.8692.2595725&trid=1552713.206309&foc=16&fot=9999&fos=6"
@@ -1013,9 +946,6 @@ merchants:
   # LATAM Airlines
   latam-airlines:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.25131.3887134&trid=1552713.237808&foc=16&fot=9999&fos=6"
-    banner_image: "https://a.impactradius-go.com/display-ad/25131-3872894"
-    banner_width: 300
-    banner_height: 250
   # Lavazza US
   lavazza:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156178.23314.4611686018427606349&trid=1552713.232384&foc=16&fot=9999&fos=6"
@@ -1033,13 +963,10 @@ merchants:
   levoit:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.41708&trid=1552713.235505&foc=17&fot=9999&fos=6&url="
     link_id: "156074.41708"
-    banner_image: "https://a.impactradius-go.com/display-ad/41708-3919182"
-    banner_width: 300
-    banner_height: 250
   # Life is Good
   life-is-good:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.14635.1948131&trid=1552713.158389&foc=16&fot=9999&fos=6"
-    offer: "25% off"
+    offer: "25% off two or more solid sweats"
     banner_image: "https://a.impactradius-go.com/display-ad/14635-1162360"
     banner_width: 300
     banner_height: 250
@@ -1052,7 +979,7 @@ merchants:
   # Liquid I.V.
   liquid-iv:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.13609.1958902&trid=1552713.242792&foc=16&fot=9999&fos=6"
-    offer: "30% off"
+    offer: "30% off with a subscription"
   # Little Sleepies
   little-sleepies:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.20265.2102732&trid=1552713.233129&foc=16&fot=9999&fos=6"
@@ -1062,11 +989,8 @@ merchants:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156178.29067.4611686018427603543&trid=1552713.178746&foc=16&fot=9999&fos=6"
   # Lucky Brand
   lucky-brand:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156052.9596.504271&trid=1552713.187771&foc=16&fot=9999&fos=6"
-    offer: "up to 75% off"
-    banner_image: "https://www.pntrs.com/b/4-421949-47736-213681"
-    banner_width: 336
-    banner_height: 280
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156052.9596&trid=1552713.187771&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fluckybrand.com"
+    link_id: "156052.9596"
   # Lucky Strike
   lucky-strike:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.53231.1000000002&trid=1552713.239304&foc=16&fot=9999&fos=6"
@@ -1126,16 +1050,10 @@ merchants:
   milani-cosmetics:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.50546&trid=1552713.232500&foc=17&fot=9999&fos=6&url="
     link_id: "1.50546"
-  # Milk Bar
-  milk-bar:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156052.9484.411983&trid=1552713.211101&foc=16&fot=9999&fos=6"
-    banner_image: "https://www.pjtra.com/b/4-396839-47736-197840"
-    banner_width: 300
-    banner_height: 250
   # Milk Makeup
   milk-makeup:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.21499.1993215&trid=1552713.199552&foc=16&fot=9999&fos=6"
-    offer: "up to 98% off"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.21499&trid=1552713.199552&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fmilkmakeup.com"
+    link_id: "156074.21499"
     banner_image: "https://a.impactradius-go.com/display-ad/21499-1827774"
     banner_width: 300
     banner_height: 250
@@ -1148,14 +1066,13 @@ merchants:
   # Minted
   minted:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.19909.3746698&trid=1552713.200435&foc=16&fot=9999&fos=6"
-    offer: "25% off with code ENGAGED25"
+    offer: "25% off save the dates with code ENGAGED25"
     banner_image: "https://a.impactradius-go.com/display-ad/19909-1747095"
     banner_width: 300
     banner_height: 250
   # Misfits Market
   misfits-market:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.12419.2170579&trid=1552713.236533&foc=16&fot=9999&fos=6"
-    offer: "up to 30% off"
     banner_image: "https://a.impactradius-go.com/display-ad/12419-1249988"
     banner_width: 300
     banner_height: 250
@@ -1197,16 +1114,13 @@ merchants:
   native-shoes:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.14513.1998567&trid=1552713.234726&foc=16&fot=9999&fos=6"
     offer: "10% off with sign up"
-  # Nautica.com
+  # Nautica
   nautica:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156052.5361.260311&trid=1552713.161992&foc=16&fot=9999&fos=6"
-    offer: "15% off"
+    offer: "the 15% student discount"
   # NBA League Pass
   nba-league-pass:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.16284.2176785&trid=1552713.240613&foc=16&fot=9999&fos=6"
-    banner_image: "https://a.impactradius-go.com/display-ad/16284-3283865"
-    banner_width: 300
-    banner_height: 250
   # NETGEAR
   netgear:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156052.9780.623923&trid=1552713.228108&foc=16&fot=9999&fos=6"
@@ -1219,7 +1133,8 @@ merchants:
     offer: "up to 45% off select styles"
   # NFL+
   nfl-plus:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156052.5298.618531&trid=1552713.160987&foc=16&fot=9999&fos=6"
+    url: "https://nfl.fxo.co/g/1552713/160987/4611686018427607052/DxCPTgc"
+    link_id: "156085.110106650.4611686018427607052"
   # Nutribullet
   nutribullet:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156052.9496&trid=1552713.211957&foc=17&fot=9999&fos=6&url="
@@ -1234,21 +1149,22 @@ merchants:
   # Olipop
   olipop:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.12980.1270029&trid=1552713.226085&foc=16&fot=9999&fos=6"
-    offer: "32% off with code SODALOVE"
-  # OmahaSteaks.com, Inc.
+    offer: "15% off your first order with code SODALOVE"
+  # Omaha Steaks
   omaha-steaks:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.147.4611686018427592559&trid=1552713.185&foc=16&fot=9999&fos=6"
-    offer: "50% off sitewide"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=1.147&trid=1552713.185&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fomahasteaks.com"
+    link_id: "1.147"
   # One Kings Lane
   one-kings-lane:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156052.10043.582414&trid=1552713.233565&foc=16&fot=9999&fos=6"
-    offer: "20% off"
+    offer: "20% off with email and text signup"
     banner_image: "https://www.pntra.com/b/4-500989-47736-307731"
     banner_width: 336
     banner_height: 280
-  # OneTravel.com
+  # OneTravel
   onetravel:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.35420.1010000558&trid=1552713.157114&foc=16&fot=9999&fos=6"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=1.35420&trid=1552713.157114&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fonetravel.com"
+    link_id: "1.35420"
   # Outdoor Voices
   outdoor-voices:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.25944&trid=1552713.207781&foc=17&fot=9999&fos=6&url="
@@ -1302,10 +1218,10 @@ merchants:
     banner_image: "https://a.impactradius-go.com/display-ad/24088-3300286"
     banner_width: 300
     banner_height: 250
-  # Polk Audio Global
+  # Polk Audio
   polk-audio:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156085.101106052.1100105683&trid=1552713.225844&foc=16&fot=9999&fos=6"
-    offer: "up to 40% off"
+    offer: "up to 40% off the Atrium series"
     banner_image: "https://console.partnerize.com/upload/44e891d0c9d4b75112babe2f492c9da4022521300x250jpg"
     banner_width: 300
     banner_height: 250
@@ -1323,31 +1239,25 @@ merchants:
   # Public Goods
   public-goods:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.11802.918004&trid=1552713.226288&foc=16&fot=9999&fos=6"
-    offer: "10% off your first purchase with code RMN10"
+    offer: "10% off your first purchase with email signup and code RMN10"
     banner_image: "https://a.impactradius-go.com/display-ad/11802-861159"
     banner_width: 300
     banner_height: 600
-  # Puffy Mattress
+  # Puffy
   puffy-mattress:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.12125.1617842&trid=1552713.239252&foc=16&fot=9999&fos=6"
-    offer: "15% off with code EDU"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.12125&trid=1552713.239252&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.puffy.com"
+    link_id: "156074.12125"
   # Purple Carrot
   purple-carrot:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.9141.778037&trid=1552713.206350&foc=16&fot=9999&fos=6"
   # Quill
   quill:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156085.110006434.1011166830&trid=1552713.159251&foc=16&fot=9999&fos=6"
-    offer: "52% off"
-  # rag & bone
-  rag-and-bone:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.19645.3764113&trid=1552713.233128&foc=16&fot=9999&fos=6"
-    banner_image: "https://a.impactradius-go.com/display-ad/19645-3751824"
-    banner_width: 300
-    banner_height: 250
-  # Razer Online Store
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156085.110006434&trid=1552713.159251&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fquill.com"
+    link_id: "156085.110006434"
+  # Razer
   razer-online-store:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.10229.1781361&trid=1552713.163469&foc=16&fot=9999&fos=6"
-    offer: "75% off"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.10229&trid=1552713.163469&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.razer.com"
+    link_id: "156074.10229"
     banner_image: "https://a.impactradius-go.com/display-ad/10229-855106"
     banner_width: 300
     banner_height: 250
@@ -1360,35 +1270,30 @@ merchants:
     banner_height: 250
   # Rent the Runway
   rent-the-runway:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156052.9690.590512&trid=1552713.225416&foc=16&fot=9999&fos=6"
-    offer: "up to 90% off sale items"
-    banner_image: "https://www.pntra.com/b/4-540020-47736-223734"
-    banner_width: 300
-    banner_height: 250
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.54975&trid=1552713.225416&foc=17&fot=9999&fos=6&url=https%3A%2F%2Frenttherunway.com%2F"
+    link_id: "156074.54975"
   # ResortPass
   resortpass:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.50076.3871321&trid=1552713.237733&foc=16&fot=9999&fos=6"
-    offer: "$20 off your first booking over $100"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.50076&trid=1552713.237733&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.resortpass.com%2F"
+    link_id: "156074.50076"
   # Restaurant.com
   restaurant-com:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.21234.1813802&trid=1552713.157348&foc=16&fot=9999&fos=6"
-    offer: "50% off dining deals"
-    banner_image: "https://a.impactradius-go.com/display-ad/21234-1809382"
-    banner_width: 300
-    banner_height: 250
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.21234&trid=1552713.157348&foc=17&fot=9999&fos=6&url=https%3A%2F%2Frestaurant.com"
+    link_id: "156074.21234"
   # Reverb
   reverb:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156178.67144.4611686018427603056&trid=1552713.232346&foc=16&fot=9999&fos=6"
   # Ria Money Transfer
   ria-money-transfer:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.3035.245780&trid=1552713.200067&foc=16&fot=9999&fos=6"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.3035&trid=1552713.200067&foc=17&fot=9999&fos=6&url=https%3A%2F%2Friamoneytransfer.com"
+    link_id: "156074.3035"
     banner_image: "https://a.impactradius-go.com/display-ad/3035-1937268"
     banner_width: 300
     banner_height: 250
   # Roborock
   roborock:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.14848.1705455&trid=1552713.240023&foc=16&fot=9999&fos=6"
-    offer: "4% off"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.14848&trid=1552713.240023&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fus.roborock.com%2F"
+    link_id: "156074.14848"
     banner_image: "https://a.impactradius-go.com/display-ad/14848-3050993"
     banner_width: 300
     banner_height: 250
@@ -1415,7 +1320,8 @@ merchants:
     banner_height: 250
   # Samsung
   samsung:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.47773.1000000009&trid=1552713.159074&foc=16&fot=9999&fos=6"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=1.47773&trid=1552713.159074&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fsamsung.com%2Fus%2F"
+    link_id: "1.47773"
   # Sanuk
   sanuk:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.37783.3216241&trid=1552713.158437&foc=16&fot=9999&fos=6"
@@ -1429,10 +1335,10 @@ merchants:
   # Schwinn Fitness
   schwinn-fitness:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.25824.2760452&trid=1552713.246191&foc=16&fot=9999&fos=6"
-  # Seed Health, Inc
+  # Seed Health
   seed-health:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.19848.1987528&trid=1552713.240621&foc=16&fot=9999&fos=6"
-    offer: "15% off"
+    offer: "15% off a six-month subscription"
     banner_image: "https://a.impactradius-go.com/display-ad/19848-1719345"
     banner_width: 320
     banner_height: 100
@@ -1462,7 +1368,7 @@ merchants:
   # Shopbop
   shopbop:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.42352.1000000904&trid=1552713.178509&foc=16&fot=9999&fos=6"
-    offer: "15% off your first order"
+    offer: "15% off your first app order with code APP15"
   # Skillshare
   skillshare:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.4650.2163448&trid=1552713.196037&foc=16&fot=9999&fos=6"
@@ -1479,29 +1385,31 @@ merchants:
   # SOCCER.com
   soccer-com:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156052.8096.576831&trid=1552713.157185&foc=16&fot=9999&fos=6"
-    offer: "up to 70% off"
+    offer: "up to 70% off cleats"
   # SodaStream USA
   sodastream:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.42748.1000000195&trid=1552713.165&foc=16&fot=9999&fos=6"
   # Speedo US
   speedo:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156178.78784.4611686018427605946&trid=1552713.237609&foc=16&fot=9999&fos=6"
-  # Sperry US & CA
+  # Sperry
   sperry:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156085.101106387.1011166551&trid=1552713.196493&foc=16&fot=9999&fos=6"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156085.101106387&trid=1552713.196493&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.sperry.com"
+    link_id: "156085.101106387"
   # Stanley
   stanley:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156099.18601.1399425&trid=1552713.225570&foc=16&fot=9999&fos=6"
   # Stearns & Foster
   stearns-and-foster:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.15382.1258916&trid=1552713.233382&foc=16&fot=9999&fos=6"
-  # Stila Cosmetics
+  # Stila
   stila-cosmetics:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156178.116637.3227301&trid=1552713.158360&foc=16&fot=9999&fos=6"
-    offer: "up to 60% off with code SAVEMORE"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156178.116637&trid=1552713.158360&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fstilacosmetics.com"
+    link_id: "156178.116637"
   # Straight Talk
   straight-talk:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.15770.1370616&trid=1552713.158359&foc=16&fot=9999&fos=6"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.15770&trid=1552713.158359&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fstraighttalk.com"
+    link_id: "156074.15770"
     banner_image: "https://a.impactradius-go.com/display-ad/15770-3960975"
     banner_width: 300
     banner_height: 250
@@ -1515,16 +1423,17 @@ merchants:
     banner_image: "https://www.opmpros.com/host/talkspace/images/logos/TALK_300x250.jpg"
     banner_width: 300
     banner_height: 250
-  # Taskrabbit North America
+  # Taskrabbit
   taskrabbit:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.18223.2951684&trid=1552713.234963&foc=16&fot=9999&fos=6"
-    offer: "$10 off for new customers"
+    offer: "$10 off new US customers’ first booking with code TASKRABBIT10US"
     banner_image: "https://a.impactradius-go.com/display-ad/18223-2001952"
     banner_width: 300
     banner_height: 250
   # Tatcha
   tatcha:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.38643.1000000452&trid=1552713.181394&foc=16&fot=9999&fos=6"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=1.38643&trid=1552713.181394&foc=17&fot=9999&fos=6&url=https%3A%2F%2Ftatcha.com"
+    link_id: "1.38643"
   # Tecovas
   tecovas:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.14836.3361613&trid=1552713.239177&foc=16&fot=9999&fos=6"
@@ -1538,7 +1447,7 @@ merchants:
   # The Knot
   the-knot:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.12032.1985622&trid=1552713.222266&foc=16&fot=9999&fos=6"
-    offer: "15% off with code PAPER15"
+    offer: "15% off petite save the dates with code PAPER15"
   # The Men's Wearhouse
   the-mens-wearhouse:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.41420&trid=1552713.178339&foc=17&fot=9999&fos=6&url="
@@ -1546,25 +1455,21 @@ merchants:
   # Therabody
   therabody:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.10041.3230206&trid=1552713.243987&foc=16&fot=9999&fos=6"
-  # Timberland US
+  # Timberland
   timberland:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.25164.2107591&trid=1552713.239487&foc=16&fot=9999&fos=6"
-    offer: "20% off on your birthday"
-  # Tommy Bahama
-  tommy-bahama:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156085.101106073&trid=1552713.196026&foc=17&fot=9999&fos=6&url="
-    link_id: "156085.101106073"
+    offer: "20% off on your birthday for Community members"
   # Trade Coffee
   trade-coffee:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.9472.2913607&trid=1552713.230744&foc=16&fot=9999&fos=6"
-    offer: "50% off your first order"
+    offer: "50% off your first cold brew subscription order"
     banner_image: "https://a.impactradius-go.com/display-ad/9472-3392639"
     banner_width: 300
     banner_height: 250
-  # Tramontina (US)
+  # Tramontina
   tramontina:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156178.62429.2605926&trid=1552713.245572&foc=16&fot=9999&fos=6"
-    offer: "10% off first purchase with code WELCOME10"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156178.62429&trid=1552713.245572&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.tramontina.com%2F"
+    link_id: "156178.62429"
   # TransUnion Credit Monitoring
   transunion-credit-monitoring:
     url: "https://track.flexlinkspro.com/g.ashx?foid=24.239403.6662804&trid=1552713.239403&foc=16&fot=9999&fos=6"
@@ -1577,7 +1482,7 @@ merchants:
   # True Religion
   true-religion:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156052.8543.610615&trid=1552713.201072&foc=16&fot=9999&fos=6"
-    offer: "60% off"
+    offer: "up to 60% off clearance items"
   # Trust & Will
   trust-and-will:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.11883.851571&trid=1552713.202805&foc=16&fot=9999&fos=6"
@@ -1595,10 +1500,10 @@ merchants:
     banner_image: "https://a.impactradius-go.com/display-ad/11299-2839076"
     banner_width: 300
     banner_height: 250
-  # Vera Bradley Designs, Inc.
+  # Vera Bradley
   vera-bradley:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.24943.1010003564&trid=1552713.157861&foc=16&fot=9999&fos=6"
-    offer: "20% off for new customers"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=1.24943&trid=1552713.157861&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fverabradley.com"
+    link_id: "1.24943"
   # Verizon
   verizon:
     url: "https://www.tkqlhce.com/click-101737824-17289039"
@@ -1626,37 +1531,31 @@ merchants:
   # Virgin Experience Gifts
   virgin-experience-gifts:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.17004.1838619&trid=1552713.232693&foc=16&fot=9999&fos=6"
-    banner_image: "https://a.impactradius-go.com/display-ad/17004-1435606"
-    banner_width: 300
-    banner_height: 250
   # Visible
   visible:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.12909.1586315&trid=1552713.213808&foc=16&fot=9999&fos=6"
-    offer: "up to 50% off when you upgrade"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.12909&trid=1552713.213808&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fvisible.com%2F"
+    link_id: "156074.12909"
     banner_image: "https://a.impactradius-go.com/display-ad/12909-3929293"
     banner_width: 300
     banner_height: 250
-  # Weber Inc.
+  # Weber
   weber:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.14695.3749619&trid=1552713.247914&foc=16&fot=9999&fos=6"
-    offer: "20% off"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.14695&trid=1552713.247914&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.weber.com%2FUS%2Fen%2Fhome%2F"
+    link_id: "156074.14695"
     banner_image: "https://a.impactradius-go.com/display-ad/14695-1651125"
     banner_width: 250
     banner_height: 250
   # Weleda
   weleda:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.44684.1000000098&trid=1552713.209906&foc=16&fot=9999&fos=6"
-    offer: "15% off your first order"
+    offer: "15% off your first order with signup"
   # West Marine
   west-marine:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.44722.4611686018427605117&trid=1552713.234705&foc=16&fot=9999&fos=6"
   # Westgate Resorts
   westgate-resorts:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156085.110106385.1101155989&trid=1552713.245447&foc=16&fot=9999&fos=6"
-    offer: "up to 20% off nightly rates"
-    banner_image: "https://console.partnerize.com/upload/c8735f6feefd8348a171d34f5fefb843SPM_Partnerize_300x250_SM_CompA_v001_1jpg"
-    banner_width: 300
-    banner_height: 250
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.55712&trid=1552713.245447&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.westgateresorts.com%2F"
+    link_id: "156074.55712"
   # Wrangler
   wrangler:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.25202&trid=1552713.193401&foc=17&fot=9999&fos=6&url="
@@ -1706,9 +1605,6 @@ merchants:
   food-lion:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.10965&trid=1552713.226393&foc=17&fot=9999&fos=6&url="
     link_id: "156074.10965"
-    banner_image: "https://a.impactradius-go.com/display-ad/10965-3289535"
-    banner_width: 300
-    banner_height: 250
   # Giant Food
   giant-food:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.10968&trid=1552713.215429&foc=17&fot=9999&fos=6&url="
@@ -1933,8 +1829,9 @@ merchants:
     banner_height: 250
   # Ashimary Hair
   ashimary-hair:
-    url: "https://www.kqzyfj.com/click-101737824-17357701"
+    url: "https://www.jdoqocy.com/click-101737824-15820774?url=https%3A%2F%2Fwww.ashimaryhair.com%2F"
     network: cj
+    link_id: "15820774"
   # Carla Car Rental
   carla-car-rental:
     url: "https://www.dpbolvw.net/click-101737824-17075184"
@@ -1953,9 +1850,6 @@ merchants:
   click-and-grow:
     url: "https://www.dpbolvw.net/click-101737824-11792320"
     network: cj
-    banner_image: "https://www.ftjcfx.com/image-101737824-11797179"
-    banner_width: 300
-    banner_height: 250
   # Corel
   corel:
     url: "https://www.kqzyfj.com/click-101737824-13647475"
@@ -2074,13 +1968,6 @@ merchants:
     banner_image: "https://www.tqlkg.com/image-101737824-17364541"
     banner_width: 600
     banner_height: 300
-  # Personalabs
-  personalabs:
-    url: "https://www.jdoqocy.com/click-101737824-15144052"
-    network: cj
-    banner_image: "https://www.tqlkg.com/image-101737824-15169862"
-    banner_width: 300
-    banner_height: 250
   # Phone.com
   phone-com:
     url: "https://www.dpbolvw.net/click-101737824-10686248"
@@ -2278,7 +2165,7 @@ merchants:
   parallels:
     url: "https://www.anrdoezrs.net/click-101737824-15311542"
     network: cj
-  # Peet's Coffee
+  # Peet's Coffee — CJ terms end 2026-12-31 00:00 PT. Check for renewal.
   peets-coffee:
     url: "https://www.jdoqocy.com/click-101737824-17125210"
     network: cj
@@ -2334,8 +2221,9 @@ merchants:
     banner_height: 90
   # Homary
   homary:
-    url: "https://www.kqzyfj.com/click-101737824-17138394"
+    url: "https://www.tkqlhce.com/click-101737824-15736219?url=https%3A%2F%2Fwww.homary.com%2F"
     network: cj
+    link_id: "15736219"
   # Coofandy
   coofandy:
     url: "https://www.tkqlhce.com/click-101737824-17137568"
@@ -2387,14 +2275,13 @@ merchants:
   # Aerosoles
   aerosoles:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156052.9946&trid=1552713.175791&foc=17&fot=9999&fos=6&url="
-    offer: "free shipping"
+    offer: "free shipping on orders over $75"
     banner_image: "https://www.pntrac.com/b/4-474496-47736-272782"
     banner_width: 300
     banner_height: 250
-  # Alibaba US
+  # Alibaba
   alibaba:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156100.274315&trid=1552713.207736&foc=17&fot=9999&fos=6&url="
-    offer: "$20 off"
   # ANINE BING
   anine-bing:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.46089&trid=1552713.203133&foc=17&fot=9999&fos=6&url="
@@ -2402,9 +2289,6 @@ merchants:
   bartesian:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.15632&trid=1552713.227565&foc=17&fot=9999&fos=6&url="
     offer: "free shipping over $50"
-  # Betsey Johnson
-  betsey-johnson:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.37850&trid=1552713.159569&foc=17&fot=9999&fos=6&url="
   # Biotherm USA
   biotherm:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156178.53197&trid=1552713.180575&foc=17&fot=9999&fos=6&url="
@@ -2414,26 +2298,18 @@ merchants:
   # Blinkist (offer withheld pending verification)
   blinkist:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.10732&trid=1552713.212952&foc=17&fot=9999&fos=6&url="
-  # Bowers & Wilkins Global
+  # Bowers & Wilkins
   bowers-and-wilkins:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156085.110005992&trid=1552713.228055&foc=17&fot=9999&fos=6&url="
     offer: "free shipping"
-    banner_image: "https://media.pepperjamnetwork.com/banners/9844/460099_1632415633"
-    banner_width: 300
-    banner_height: 250
   # Bruno Magli
   bruno-magli:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.18734&trid=1552713.216081&foc=17&fot=9999&fos=6&url="
-    offer: "free shipping on orders $200"
-  # Chubbies
-  chubbies:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.16759&trid=1552713.249484&foc=17&fot=9999&fos=6&url="
-    banner_image: "https://a.impactradius-go.com/display-ad/16759-2006654"
-    banner_width: 300
-    banner_height: 250
-  # CLEAR+
+    offer: "free shipping on orders of $200 or more"
+  # CLEAR
   clear:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.23636&trid=1552713.245749&foc=17&fot=9999&fos=6&url="
+    url: "https://clearme.fxo.co/g/1552713/245749/3219023/DxCPTgc"
+    link_id: "156074.23636.3219023"
     banner_image: "https://a.impactradius-go.com/display-ad/23636-2796426"
     banner_width: 300
     banner_height: 250
@@ -2492,7 +2368,6 @@ merchants:
   # EveryPlate
   everyplate:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.41438.3275790&trid=1552713.249102&foc=16&fot=9999&fos=6"
-    offer: "$2.99 per meal on your first box"
   # Firstleaf Wine Club
   firstleaf:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.38398&trid=1552713.249831&foc=17&fot=9999&fos=6&url="
@@ -2578,9 +2453,6 @@ merchants:
   # Pit Boss Grills
   pit-boss-grills:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.10421&trid=1552713.213540&foc=17&fot=9999&fos=6&url="
-    banner_image: "https://a.impactradius-go.com/display-ad/10421-1609179"
-    banner_width: 300
-    banner_height: 250
   # Pixi Beauty
   pixi-beauty:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156052.8883&trid=1552713.198431&foc=17&fot=9999&fos=6&url="
@@ -2603,10 +2475,9 @@ merchants:
   # Sennheiser
   sennheiser:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.42592&trid=1552713.193918&foc=17&fot=9999&fos=6&url="
-  # SpiritHalloween.com
+  # Spirit Halloween
   spirit-halloween:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156052.8099&trid=1552713.161081&foc=17&fot=9999&fos=6&url="
-    offer: "free shipping over $60"
   # Stadium Goods
   stadium-goods:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156085.101104598&trid=1552713.195570&foc=17&fot=9999&fos=6&url="
@@ -2658,21 +2529,12 @@ merchants:
   # Willow Pump
   willow-pump:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.27293&trid=1552713.216035&foc=17&fot=9999&fos=6&url="
-  # Wyze Labs Inc.
-  wyze:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.27209&trid=1552713.249672&foc=17&fot=9999&fos=6&url="
   # Yale Home
   yale-home:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.37641&trid=1552713.247667&foc=17&fot=9999&fos=6&url="
     banner_image: "https://a.impactradius-go.com/display-ad/37641-3924491"
     banner_width: 300
     banner_height: 250
-  # Yves Rocher
-  yves-rocher:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.27010&trid=1552713.249667&foc=17&fot=9999&fos=6&url="
-    banner_image: "https://a.impactradius-go.com/display-ad/27010-2156932"
-    banner_width: 728
-    banner_height: 90
 
   # --- Added 2026-08-05 (CJ Affiliate approvals, Tier A+B new store pages) ---
   # network: cj on each entry; CJ CLICK URLs are complete, used as-is.
@@ -2821,9 +2683,10 @@ merchants:
   # Blueprint Prep
   blueprint-prep:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.11250&trid=1552713.249442&foc=17&fot=9999&fos=6&url="
-  # Bulletproof 360
+  # Bulletproof
   bulletproof:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.54192&trid=1552713.250009&foc=17&fot=9999&fos=6&url="
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.57691&trid=1552713.250009&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.bulletproof.com%2F"
+    link_id: "156074.57691"
   # Cafe Appliances (US)
   cafe-appliances:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156178.107776&trid=1552713.250253&foc=17&fot=9999&fos=6&url="
@@ -2856,9 +2719,6 @@ merchants:
   # E-Z UP
   e-z-up:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.44569&trid=1552713.249425&foc=17&fot=9999&fos=6&url="
-  # Felix Gray
-  felix-gray:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.41566&trid=1552713.232890&foc=17&fot=9999&fos=6&url="
   # Flower.com Flowers
   flower-com:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.13581&trid=1552713.249104&foc=17&fot=9999&fos=6&url="
@@ -2907,9 +2767,10 @@ merchants:
   # Michael Kors US Outlet
   michael-kors:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.54310&trid=1552713.250376&foc=17&fot=9999&fos=6&url="
-  # Mustela USA
+  # Mustela USA — advertiser 249810 lists this as the Mustela best sellers link.
   mustela:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.37322&trid=1552713.249810&foc=17&fot=9999&fos=6&url="
+    url: "https://babobotanicals.fxo.co/g/1552713/249810/3150089/DxCPTgc"
+    link_id: "156074.37322.3150089"
   # N.Peal
   n-peal:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156052.10161&trid=1552713.250286&foc=17&fot=9999&fos=6&url="
@@ -2964,9 +2825,6 @@ merchants:
   # STIGA US
   stiga:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.23852&trid=1552713.250148&foc=17&fot=9999&fos=6&url="
-  # Stuhrling Original
-  stuhrling-original:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.48882&trid=1552713.249877&foc=17&fot=9999&fos=6&url="
   # Stumptown Coffee Roasters
   stumptown-coffee:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156178.35221&trid=1552713.250304&foc=17&fot=9999&fos=6&url="
@@ -3090,6 +2948,23 @@ merchants:
     banner_width: 300
     banner_height: 250
 
+  # --- Verified for CreditOdds on 2026-12-28 ---
+  # H&R Block
+  h-and-r-block:
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.5683&trid=1552713.156923&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.hrblock.com%2F"
+    link_id: "156074.5683"
+    cta: "Explore H&R Block tax software"
+  # Stop & Shop
+  stop-and-shop:
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.10966&trid=1552713.227555&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fstopandshop.com%2F"
+    link_id: "156074.10966"
+    cta: "Shop groceries online at Stop & Shop"
+  # Jackery
+  jackery:
+    url: "https://www.tkqlhce.com/click-101737824-17216968?url=https%3A%2F%2Fwww.jackery.com%2F"
+    network: cj
+    link_id: "17216968"
+
   # --- Added 2026-11-16 (Temu Affiliate Program, direct, not a network) ---
   # Temu
   # The "Save Big" all-user general link (the same short link Temu lists for
@@ -3116,7 +2991,8 @@ merchants:
     cta: "Get the Temu coupon bundle"
 
 # ---------------------------------------------------------------------------
-# DORMANT — programs that ended, removed 2026-10-23. Store pages still live,
+# Historical removals from 2026-10-23. H&R Block returned to FlexOffers and
+# Jackery moved to CJ on 2026-12-28. The remaining pages are still live,
 # just unmonetized. Verified in each network's dashboard on 2026-10-22; these
 # are not stale-export guesses. Re-applications are pending where noted, and a
 # re-approval issues a NEW link id, so restoring an entry means pulling a fresh
