@@ -567,9 +567,6 @@ merchants:
     banner_image: "https://a.impactradius-go.com/display-ad/13805-3780793"
     banner_width: 300
     banner_height: 250
-  # CheapOair.ca
-  cheapoair:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156105.37732.1000000463&trid=1552713.158377&foc=16&fot=9999&fos=6"
   # Checks In The Mail
   checks-in-the-mail:
     url: "https://www.anrdoezrs.net/click-101737824-17177976"
@@ -577,9 +574,6 @@ merchants:
     banner_image: "https://www.ftjcfx.com/image-101737824-10573919"
     banner_width: 300
     banner_height: 250
-  # Chegg Mexico
-  chegg:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.17831.1597234&trid=1552713.233154&foc=16&fot=9999&fos=6"
   # Clarins
   clarins:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.13674.1069631&trid=1552713.189975&foc=16&fot=9999&fos=6"
@@ -636,10 +630,6 @@ merchants:
   dhgate:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.12108.1466364&trid=1552713.243958&foc=16&fot=9999&fos=6"
     offer: "up to 80% off"
-  # Diane von Furstenberg EU
-  diane-von-furstenberg:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156174.53601.1000000014&trid=1552713.230273&foc=16&fot=9999&fos=6"
-    offer: "15% off"
   # Dickies
   dickies:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.25209.2029313&trid=1552713.230392&foc=16&fot=9999&fos=6"
@@ -696,12 +686,6 @@ merchants:
     banner_image: "https://console.partnerize.com/upload/5ddbfb535901d728x90_AUS7.jpg"
     banner_width: 728
     banner_height: 90
-  # Fabletics CA
-  fabletics:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.7361.412745&trid=1552713.243928&foc=16&fot=9999&fos=6"
-    banner_image: "https://a.impactradius-go.com/display-ad/7361-922974"
-    banner_width: 300
-    banner_height: 250
   # Factor
   factor:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.41435.3278839&trid=1552713.227764&foc=16&fot=9999&fos=6"
@@ -854,9 +838,6 @@ merchants:
   hills-pet-nutrition:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.53370&trid=1552713.243039&foc=17&fot=9999&fos=6&url="
     link_id: "1.53370"
-  # HOKA DE
-  hoka:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156178.17204.3988217&trid=1552713.231962&foc=16&fot=9999&fos=6"
   # HoMedics
   homedics:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.11735.1101069&trid=1552713.239601&foc=16&fot=9999&fos=6"
@@ -1008,10 +989,6 @@ merchants:
     banner_image: "https://a.impactradius-go.com/display-ad/13741-2155354"
     banner_width: 300
     banner_height: 250
-  # Manscaped UK
-  manscaped:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156139.48084.1000000017&trid=1552713.249081&foc=16&fot=9999&fos=6"
-    offer: "up to 22% off"
   # Marc Jacobs
   marc-jacobs:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156052.8338&trid=1552713.205419&foc=17&fot=9999&fos=6&url="
@@ -1169,10 +1146,6 @@ merchants:
   outdoor-voices:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.25944&trid=1552713.207781&foc=17&fot=9999&fos=6&url="
     link_id: "156074.25944"
-  # Owlet
-  owlet:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156178.93077.3306615&trid=1552713.224412&foc=16&fot=9999&fos=6"
-    offer: "10% off with code BIRTHCOLLECTIVE10"
   # OXO
   oxo:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.9558.2991709&trid=1552713.207703&foc=16&fot=9999&fos=6"
