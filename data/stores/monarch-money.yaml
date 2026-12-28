@@ -1,0 +1,21 @@
+name: "Monarch Money"
+slug: "monarch-money"
+aliases:
+  - "Monarch"
+  - "MonarchMoney"
+  - "Monarch.com"
+categories:
+  - everything_else
+website: "https://www.monarch.com"
+intro: |
+  Monarch Money brings your accounts, budget, and spending reports together in one
+  app. When you choose a card for the subscription, start with its everyday rate.
+  Your card issuer may exclude software subscriptions from an online retail bonus,
+  even when you sign up on Monarch's website.
+
+  The cards you connect to track spending are separate from the card you use to
+  pay for Monarch. To check which card earns rewards on the subscription, find the
+  last receipt and match it to the charge on your statement.
+faq:
+  - q: "Where do I change the card that pays for Monarch Money?"
+    a: "Check who issued your subscription receipt. For a direct purchase, use Monarch's billing settings. If you subscribed through Apple or Google Play, manage the payment method through that store."

@@ -1,0 +1,20 @@
+name: "Huffy Bikes"
+slug: "huffy-bikes"
+aliases:
+  - "Huffy"
+  - "HuffyBikes.com"
+categories:
+  - online_shopping
+website: "https://huffybikes.com"
+intro: |
+  Huffy sells bikes, scooters and ride-on toys through its website. Compare
+  your online shopping rate for a direct order with the rewards available
+  at a local retailer that carries the same model.
+
+  Include assembly in the price comparison. On a $300 bike, an extra two
+  percentage points in cash back are worth $6. If a local store includes
+  assembly and you'd otherwise pay a bike shop for it, that service could
+  easily outweigh the extra rewards.
+faq:
+  - q: "Will my card give me a sporting goods bonus on a Huffy bike?"
+    a: "Check which store will charge your card. A bike from a big-box store can earn that store's regular rate even if you picked it up in the sporting goods department."

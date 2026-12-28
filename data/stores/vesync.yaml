@@ -1,0 +1,21 @@
+name: "VeSync"
+slug: "vesync"
+aliases:
+  - "VeSync Store"
+  - "US.VeSync.com"
+categories:
+  - online_shopping
+website: "https://us.vesync.com"
+intro: |
+  The U.S. VeSync store sells home appliances and accessories from brands
+  including Levoit and COSORI. For a purifier or an air fryer, check your
+  online shopping rate and compare the delivered price with other retailers
+  that carry the same model.
+
+  Replacement filters are a useful reason to revisit that choice. A card
+  offer that covered the purifier might require a minimum purchase that a
+  single filter won't reach. Check the model number and price per filter
+  before you buy a multipack to meet the threshold.
+faq:
+  - q: "Will a Levoit card offer work if I buy filters through VeSync?"
+    a: "Look for the eligible websites in the offer. If it requires checkout on Levoit's own site, a purchase at US.VeSync.com may earn only your usual card rewards."
