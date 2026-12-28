@@ -2936,6 +2936,26 @@ merchants:
     network: cj
     link_id: "17216968"
 
+  # FlexOffers store pages. Dates use the last full day before the creative
+  # ends at midnight. Monarch provides an ongoing landing page without an offer.
+  spothero:
+    url: "https://spothero.fxo.co/g/1552713/227965/1000000003/DxCPTgc"
+    link_id: "1.47846.1000000003"
+    expires: "2032-12-15"
+    headline: "Looking for parking?"
+    cta: "Find parking on SpotHero"
+  monarch-money:
+    url: "https://monarch.fxo.co/g/1552713/245836/6670172/DxCPTgc"
+    link_id: "24.245836.6670172"
+    headline: "Considering a Monarch Money subscription?"
+    cta: "Explore Monarch Money"
+  rocket-lawyer:
+    url: "https://rocketlawyer.fxo.co/g/1552713/198254/1000000067/DxCPTgc"
+    link_id: "1.43086.1000000067"
+    expires: "2032-09-14"
+    headline: "Need help with a legal document?"
+    cta: "Explore Rocket Lawyer"
+
   # --- Added 2026-11-16 (Temu Affiliate Program, direct, not a network) ---
   # Temu
   # The "Save Big" all-user general link (the same short link Temu lists for

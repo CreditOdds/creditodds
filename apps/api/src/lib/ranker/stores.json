@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T21:21:20.926Z",
-  "count": 1128,
+  "generated_at": "2026-12-28T21:29:06.880Z",
+  "count": 1131,
   "stores": [
     {
       "name": "1-800 Contacts",
@@ -9799,6 +9799,32 @@
       }
     },
     {
+      "name": "Monarch Money",
+      "slug": "monarch-money",
+      "aliases": [
+        "Monarch",
+        "MonarchMoney",
+        "Monarch.com"
+      ],
+      "categories": [
+        "everything_else"
+      ],
+      "website": "https://www.monarch.com",
+      "intro": "Monarch Money brings your accounts, budget, and spending reports together in one\napp. When you choose a card for the subscription, start with its everyday rate.\nYour card issuer may exclude software subscriptions from an online retail bonus,\neven when you sign up on Monarch's website.\n\nThe cards you connect to track spending are separate from the card you use to\npay for Monarch. To check which card earns rewards on the subscription, find the\nlast receipt and match it to the charge on your statement.\n",
+      "faq": [
+        {
+          "q": "Where do I change the card that pays for Monarch Money?",
+          "a": "Check who issued your subscription receipt. For a direct purchase, use Monarch's billing settings. If you subscribed through Apple or Google Play, manage the payment method through that store."
+        }
+      ],
+      "affiliate": {
+        "url": "https://monarch.fxo.co/g/1552713/245836/6670172/DxCPTgc",
+        "network": "flexoffers",
+        "cta": "Explore Monarch Money",
+        "headline": "Considering a Monarch Money subscription?"
+      }
+    },
+    {
       "name": "Moroccanoil",
       "slug": "moroccanoil",
       "aliases": [
@@ -12231,6 +12257,31 @@
       "intro": "RockAuto is an online-only retailer of auto parts, selling everything from filters to brake kits at deep discounts with no brick-and-mortar locations. Since every order runs through rockauto.com, the charge codes as online shopping or general retail rather than as an auto service. A card that rewards online purchases, or a solid flat-rate card, is the simplest way to earn on parts you install yourself.\n"
     },
     {
+      "name": "Rocket Lawyer",
+      "slug": "rocket-lawyer",
+      "aliases": [
+        "RocketLawyer",
+        "RocketLawyer.com"
+      ],
+      "categories": [
+        "everything_else"
+      ],
+      "website": "https://www.rocketlawyer.com",
+      "intro": "Rocket Lawyer offers a membership for creating and signing documents online.\nYou can also book a consultation with an attorney. A card with a strong everyday\nrate is a practical choice for either purchase because an online shopping bonus\nmay exclude legal services.\n\nIf you use Rocket Lawyer to form a corporation, look for the state filing fee on\nyour receipt. That fee can still be due even if your membership covers the cost\nof preparing the paperwork. If the fees post separately, check the rewards on\neach charge before counting on a bonus for the full amount.\n",
+      "faq": [
+        {
+          "q": "Does paying Rocket Lawyer online qualify for an online shopping bonus?",
+          "a": "It depends on the card and how the charge posts. For example, Bank of America excludes attorneys and legal services from its Customized Cash Rewards online shopping category. A charge classified that way earns no online shopping bonus."
+        }
+      ],
+      "affiliate": {
+        "url": "https://rocketlawyer.fxo.co/g/1552713/198254/1000000067/DxCPTgc",
+        "network": "flexoffers",
+        "cta": "Explore Rocket Lawyer",
+        "headline": "Need help with a legal document?"
+      }
+    },
+    {
       "name": "Rooms To Go",
       "slug": "rooms-to-go",
       "categories": [
@@ -13496,6 +13547,32 @@
       ],
       "website": "https://www.sportsmans.com",
       "intro": "Sportsman's Warehouse caters to hunting, fishing, and shooting-sports customers, and its outdoor retail stores commonly code as a department store, leaving grocery and dining bonuses out of reach. Orders at sportsmans.com usually code as online shopping. Because there is no outdoor-gear bonus tier, a card with strong online-shopping or flat-rate earning is the sensible pick.\n"
+    },
+    {
+      "name": "SpotHero",
+      "slug": "spothero",
+      "aliases": [
+        "Spot Hero",
+        "SpotHero by Uber",
+        "SpotHero.com"
+      ],
+      "categories": [
+        "transit"
+      ],
+      "website": "https://spothero.com",
+      "intro": "SpotHero lets you compare garages and prepay for parking near an office, airport,\nor event venue. Look for a card that specifically includes parking in its transit\nrewards. A card that earns extra on flights may pay only its base rate on the\ngarage you reserve for the same trip.\n\nCheck the rewards on your first posted reservation before using the same card for\na monthly pass. On $200 of parking, the difference between 3% and 2% cash back\ncomes to $2. A garage a block away with a lower rate could save you more.\n",
+      "faq": [
+        {
+          "q": "Will a fee I pay at the garage earn the same rewards as my SpotHero reservation?",
+          "a": "The garage may collect an oversize vehicle fee separately. Check your parking pass for any amount due on arrival. Your issuer can classify that charge differently from the prepaid reservation."
+        }
+      ],
+      "affiliate": {
+        "url": "https://spothero.fxo.co/g/1552713/227965/1000000003/DxCPTgc",
+        "network": "flexoffers",
+        "cta": "Find parking on SpotHero",
+        "headline": "Looking for parking?"
+      }
     },
     {
       "name": "Spotify",
