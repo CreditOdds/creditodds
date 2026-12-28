@@ -1,0 +1,90 @@
+.page {
+  --ink: #19183c;
+  --accent: #504de1;
+  --line: #e4e3f3;
+  min-height: 100svh;
+  color: var(--ink);
+  font-family: var(--font-inter), sans-serif;
+  background:
+    radial-gradient(ellipse 33rem 20rem at 30% -5%, #e2deff, transparent),
+    radial-gradient(ellipse 30rem 19rem at 75% 0%, #e0eeff, transparent),
+    #f8f8fe;
+}
+.wrap { max-width: 760px; margin: auto; padding: 38px 18px 54px; }
+.header, .tools { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.profile, .browse a, .read, .search {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.profile { color: #505074; }
+.tools { margin: 28px auto 38px; max-width: 480px; }
+.tools a, .story, .search {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 3px 6px #20175705, 0 9px 22px #20175707;
+}
+.tools a {
+  display: flex;
+  align-items: center;
+  padding: 0 18px;
+  height: 54px;
+  width: 100%;
+  gap: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -.02em;
+  border-radius: 16px;
+}
+.tools a:first-child {
+  color: white;
+  background: linear-gradient(110deg, #5955ea, #4743d6);
+  border-color: #504de1;
+  box-shadow: 0 5px 12px #4946d422;
+}
+.tools svg { width: 22px; }
+.tools a:nth-child(2) svg:first-child { color: var(--accent); }
+.tools svg:last-child { margin-left: auto; width: 18px; }
+.page h1, .page h2 { font-family: var(--font-inter-tight), sans-serif; font-weight: 700; line-height: 1.18; }
+.page h1 { font-size: 24px; letter-spacing: -.035em; margin-bottom: 16px; }
+.wrap:not(:has(.search)):is(:has(.story:only-child), :has(.status)) { max-width: 580px; }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.story { overflow: hidden; display: flex; flex-direction: column; }
+.story img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: contain; }
+.copy { padding: 14px; align-self: stretch; }
+.meta { display: flex; gap: 7px; color: #676786; align-items: center; flex-wrap: wrap; font-size: 11px; }
+.meta span { color: #4743c8; background: #efefff; padding: 3px 7px; border-radius: 6px; font-weight: 600; }
+.page h2 { margin-top: 9px; font-size: 18px; letter-spacing: -.02em; overflow-wrap: anywhere; }
+.story:only-child { grid-column: 1 / -1; flex-direction: row; align-items: center; padding: 10px; border-radius: 22px; }
+.story:only-child img { width: 46%; border-radius: 13px; }
+.story:only-child .copy { align-self: center; padding: 10px 12px 10px 5%; }
+.story:only-child h2 { font-size: clamp(19px, 5vw, 28px); margin-top: 14px; }
+.read { color: var(--accent); margin-top: 24px; }
+.read svg, .browse svg, .search svg { width: 18px; }
+.browse { display: flex; justify-content: center; gap: 32px; margin: 28px auto 0; color: var(--accent); }
+.browse a { min-height: 44px; }
+.status { padding: 56px 16px; background: #f0f0fb; color: #525277; border-radius: 18px; text-align: center; }
+.search { padding: 12px 15px; margin-bottom: 18px; color: #696782; }
+.search input { width: 100%; background: transparent; font-size: 16px; font-weight: 400; color: var(--ink); }
+.page button { display: block; margin: 18px auto 0; color: var(--accent); font-weight: 600; padding: 12px 24px; cursor: pointer; }
+.page a:focus-visible, .page button:focus-visible { outline: 3px solid #7774ed; outline-offset: 3px; }
+@media (hover: hover) {
+  .tools a:hover, .story:hover { border-color: #9796ee; box-shadow: 0 6px 22px #21176e15; }
+  .story:hover h2, .profile:hover { color: var(--accent); }
+  .browse a:hover, .page button:hover { text-decoration: underline; }
+}
+@media (max-width: 600px) {
+  .wrap { padding-top: 28px; }
+  .tools { margin: 22px auto 30px; }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .page h1 { font-size: 22px; margin-bottom: 12px; }
+  .copy { padding: 11px; }
+  .page h2 { font-size: 16px; }
+  .story:only-child .copy { padding: 4px 3px 4px 5%; }
+  .story:only-child h2 { margin-top: 10px; }
+  .meta { font-size: 10px; gap: 5px; }
+  .read { font-size: 13px; margin-top: 15px; }
+}

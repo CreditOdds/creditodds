@@ -21,6 +21,7 @@ applications:
               https://relay.creditodds.com https://www.googletagmanager.com;
               style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src
               'self' data: blob: https://d3ay3etzd1512y.cloudfront.net
+              https://d2rswc0dd0ndyt.cloudfront.net
               https://credit-card-data-site.s3.us-east-2.amazonaws.com
               https://*.googleusercontent.com https://*.google-analytics.com
               https://www.googletagmanager.com https://a.impactradius-go.com

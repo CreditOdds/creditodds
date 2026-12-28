@@ -2169,3 +2169,19 @@ export async function moderateComment(
   if (!res.ok) throw await commentError(res, 'Failed to update comment');
   return res.json();
 }
+
+export interface InstagramPost {
+  path: string;
+  image: string;
+  postedAt: string;
+}
+
+export async function getInstagramPosts(signal: AbortSignal): Promise<InstagramPost[]> {
+  const res = await fetchWithRetry(`${API_BASE}/instagram-posts`, { signal }, {
+    retries: 1, attemptTimeoutMs: 5000, totalTimeoutMs: 11000,
+  });
+  if (!res.ok) throw new Error('Unable to load Instagram posts');
+  const { posts } = await res.json();
+  if (!Array.isArray(posts)) throw new Error('Invalid Instagram feed');
+  return posts;
+}
