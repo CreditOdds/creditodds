@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:03:50.184Z",
+  "generated_at": "2026-12-28T22:08:35.351Z",
   "count": 1141,
   "stores": [
     {
@@ -8582,13 +8582,7 @@
           "q": "Will a card offer for LegalShield cover extra work by a law firm?",
           "a": "Check who bills you for that work. A separate charge from a law firm may fall outside an offer that requires a payment directly to LegalShield."
         }
-      ],
-      "affiliate": {
-        "url": "https://legalshield.fxo.co/g/1552713/198695/1774860/DxCPTgc",
-        "network": "flexoffers",
-        "cta": "View LegalShield plan details",
-        "headline": "Considering a legal plan?"
-      }
+      ]
     },
     {
       "name": "LegalZoom",
