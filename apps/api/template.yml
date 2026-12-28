@@ -953,6 +953,46 @@ Resources:
             RestApiId:
               Ref: CreditCardOddsAPI
 
+  InstagramPostsFunction:
+    Type: AWS::Serverless::Function
+    Metadata:
+      BuildMethod: esbuild
+      BuildProperties:
+        EntryPoints:
+          - src/handlers/instagram-posts.js
+        Target: node22
+        Sourcemap: false
+        Minify: false
+    Properties:
+      Handler: src/handlers/instagram-posts.InstagramPostsHandler
+      Runtime: nodejs22.x
+      MemorySize: 256
+      Timeout: 10
+      Description: Public links and images for successful Instagram story posts
+      Environment:
+        Variables:
+          ENDPOINT: !Ref ENDPOINT
+          DATABASE: !Ref DATABASE
+          USERNAME: !Ref USERNAME
+          PASSWORD: !Ref PASSWORD
+      Events:
+        GetInstagramPosts:
+          Type: Api
+          Properties:
+            Auth:
+              Authorizer: NONE
+            Path: /instagram-posts
+            Method: GET
+            RestApiId: !Ref CreditCardOddsAPI
+        InstagramPostsOptions:
+          Type: Api
+          Properties:
+            Auth:
+              Authorizer: NONE
+            Path: /instagram-posts
+            Method: OPTIONS
+            RestApiId: !Ref CreditCardOddsAPI
+
   ContentViewFunction:
     Type: AWS::Serverless::Function
     Metadata:

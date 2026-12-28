@@ -24,3 +24,9 @@ The log prints a temporary directory containing `post.jpg` and `caption.txt`. A 
 If the hero or copy fails, the job warns and queues the regular post without Instagram. A dry run exits with an error in that case. Do not rerun the whole workflow to recover an Instagram-only failure. That can repost to other networks. For a missing version, compose a post with just Instagram selected. For a failed publish, use the service's retry action, which skips successful platforms.
 
 Unset the variable to stop generating new Instagram versions. Disable the account in the service to stop publishing queued versions.
+
+## Instagram bio link
+
+Use [creditodds.com/instagram](https://creditodds.com/instagram) as the profile link for @creditodds. The static page matches live results from `GET /instagram-posts` against the titles and paths in the deployed articles and news collections. A successful Instagram publication appears on the next page load after cache expiry (30 seconds), using its original social JPEG. Older articles shared again appear by Instagram posting date.
+
+The feed includes up to 500 recent successful article and news results from the social posting service. Manual posts outside the service and deletions on Instagram are not synced. Keep the posted JPEGs in the social image bucket. No Meta credentials are required by the website.
