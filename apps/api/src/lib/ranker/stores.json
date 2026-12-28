@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T21:29:06.880Z",
-  "count": 1131,
+  "generated_at": "2026-12-28T21:59:36.723Z",
+  "count": 1139,
   "stores": [
     {
       "name": "1-800 Contacts",
@@ -436,6 +436,29 @@
       }
     },
     {
+      "name": "AG Jeans",
+      "slug": "ag-jeans",
+      "aliases": [
+        "AGJeans.com",
+        "Adriano Goldschmied"
+      ],
+      "categories": [
+        "online_shopping"
+      ],
+      "website": "https://www.agjeans.com",
+      "intro": "For a pair of AG Jeans, the best card depends on where you buy the denim.\nAn online shopping bonus can apply to an order at AGJeans.com. If you try\non the same cut at a department store and pay there, check your department\nstore rewards instead.\n\nIf you're ordering two waist sizes to compare the fit, work out the rewards\non the pair you expect to keep. A return can bring your spending back below\nthe minimum for a card offer, even if the original order cleared it.\n",
+      "faq": [
+        {
+          "q": "Does a bonus for select clothing stores cover AG Jeans?",
+          "a": "Check the issuer's retailer list for AG Jeans. If the bonus covers only named chains, the fact that you're buying denim is not enough to qualify."
+        }
+      ],
+      "affiliate": {
+        "url": "https://agjeans.fxo.co/g/1552713/177560/2161911/DxCPTgc",
+        "network": "flexoffers"
+      }
+    },
+    {
       "name": "Agent Provocateur",
       "slug": "agent-provocateur",
       "aliases": [
@@ -802,6 +825,45 @@
         }
       ],
       "intro": "Amazon.com is the dominant U.S. online retailer and a category unto itself in many\ncredit-card rewards programs. Several cards explicitly bonus on Amazon purchases (often\nquarterly, often tied to Prime membership), and Amazon.com always codes as online\nshopping for cards with that as a generic bonus category. The rule of thumb: an\nAmazon-specific bonus almost always beats a generic online-shopping bonus, but caps and\nPrime requirements can flip the math for heavy shoppers.\n"
+    },
+    {
+      "name": "Amazon Business",
+      "slug": "amazon-business",
+      "aliases": [
+        "Business Amazon",
+        "Business.Amazon.com"
+      ],
+      "categories": [
+        "online_shopping"
+      ],
+      "website": "https://business.amazon.com",
+      "also_earns": [
+        {
+          "card": "prime-business-world-elite-mastercard",
+          "rate": 5,
+          "unit": "percent",
+          "note": "Eligible Prime membership required. First $150,000 per calendar year across Amazon sites, AWS and Whole Foods Market, then 1%."
+        },
+        {
+          "card": "amazon-business-world-elite-mastercard",
+          "rate": 3,
+          "unit": "percent",
+          "note": "First $150,000 per calendar year across Amazon sites, AWS and Whole Foods Market, then 1%."
+        }
+      ],
+      "intro": "If several people order supplies through Amazon Business, check which card\npays for shared purchases. U.S. Bank counts eligible purchases across all\ncards on the account toward one annual limit. An employee who orders a new\nlaptop draws on the same limit as the team buying office supplies.\n\nThe Prime Business card earns 5% with an eligible Prime membership and the\nAmazon Business card earns 3%. Both rates drop to 1% after $150,000 in\nqualifying purchases per calendar year. Once you reach that limit, a card\nearning a flat 2% would pay $10 more on a $1,000 order.\n",
+      "faq": [
+        {
+          "q": "Does spending outside Amazon Business count toward the $150,000 limit?",
+          "a": "Yes. Eligible purchases at Amazon.com, AWS and Whole Foods Market share the same limit. Include those charges when you check how much room you have left."
+        }
+      ],
+      "affiliate": {
+        "url": "https://amazon.fxo.co/g/1552713/250088/3950928/DxCPTgc",
+        "network": "flexoffers",
+        "cta": "Create a free Amazon Business account",
+        "headline": "Buying supplies for your team?"
+      }
     },
     {
       "name": "Amazon Pharmacy",
@@ -3044,6 +3106,30 @@
       "intro": "Celebrity Cruises positions itself in the premium contemporary segment under the Royal Caribbean Group umbrella. Fares paid directly usually code as travel and earn on cards with a travel category bonus, though cruise lines can code unpredictably. To be safe, lean on a card that explicitly counts cruises as travel or a strong flat-rate everyday card.\n",
       "affiliate": {
         "url": "https://celebritycruises.fxo.co/g/1552713/230239/1000000514/DxCPTgc",
+        "network": "flexoffers"
+      }
+    },
+    {
+      "name": "Chaco",
+      "slug": "chaco",
+      "aliases": [
+        "Chacos",
+        "Chacos.com",
+        "MyChacos"
+      ],
+      "categories": [
+        "online_shopping"
+      ],
+      "website": "https://www.chacos.com/US/en/home",
+      "intro": "A custom pair of Chaco sandals goes through Chacos.com, where an online\nshopping bonus may apply. For a standard pair sold at an outdoor store,\ncompare the retailer's card benefits with your sporting goods rewards.\n\nChaco says you can't cancel or return a MyChacos order. If you're unsure\nabout the fit, try the same style and width before you customize the straps.\nOn a $120 pair, moving from 2% to 3% back saves just $1.20.\n",
+      "faq": [
+        {
+          "q": "Will a card offer for an outdoor retailer work on MyChacos?",
+          "a": "A retailer-specific offer generally requires a purchase from that retailer. Check for Chaco or Chacos.com in the offer terms before ordering a custom pair directly."
+        }
+      ],
+      "affiliate": {
+        "url": "https://chacos.fxo.co/g/1552713/159515/110186819/DxCPTgc",
         "network": "flexoffers"
       }
     },
@@ -7197,6 +7283,29 @@
       }
     },
     {
+      "name": "Huffy Bikes",
+      "slug": "huffy-bikes",
+      "aliases": [
+        "Huffy",
+        "HuffyBikes.com"
+      ],
+      "categories": [
+        "online_shopping"
+      ],
+      "website": "https://huffybikes.com",
+      "intro": "Huffy sells bikes, scooters and ride-on toys through its website. Compare\nyour online shopping rate for a direct order with the rewards available\nat a local retailer that carries the same model.\n\nInclude assembly in the price comparison. On a $300 bike, an extra two\npercentage points in cash back are worth $6. If a local store includes\nassembly and you'd otherwise pay a bike shop for it, that service could\neasily outweigh the extra rewards.\n",
+      "faq": [
+        {
+          "q": "Will my card give me a sporting goods bonus on a Huffy bike?",
+          "a": "Check which store will charge your card. A bike from a big-box store can earn that store's regular rate even if you picked it up in the sporting goods department."
+        }
+      ],
+      "affiliate": {
+        "url": "https://huffybikes.fxo.co/g/1552713/229259/964841/DxCPTgc",
+        "network": "flexoffers"
+      }
+    },
+    {
       "name": "Hugo Boss",
       "slug": "hugo-boss",
       "aliases": [
@@ -8457,6 +8566,31 @@
       }
     },
     {
+      "name": "LegalShield",
+      "slug": "legalshield",
+      "aliases": [
+        "Legal Shield",
+        "LegalShield.com"
+      ],
+      "categories": [
+        "everything_else"
+      ],
+      "website": "https://www.legalshield.com",
+      "intro": "LegalShield offers memberships for access to services such as attorney\nconsultations and document review. Start with your card's everyday rewards\nrate for the plan fee. Some issuers exclude legal services from their\nonline shopping categories even when you enroll on the website.\n\nIf you're comparing monthly and annual billing, check the total cost for\nthe time you plan to keep the membership. At the same cash back rate, a\nsingle payment and twelve payments of the same combined amount earn the\nsame rewards before rounding.\n",
+      "faq": [
+        {
+          "q": "Will a card offer for LegalShield cover extra work by a law firm?",
+          "a": "Check who bills you for that work. A separate charge from a law firm may fall outside an offer that requires a payment directly to LegalShield."
+        }
+      ],
+      "affiliate": {
+        "url": "https://legalshield.fxo.co/g/1552713/198695/1774860/DxCPTgc",
+        "network": "flexoffers",
+        "cta": "View LegalShield plan details",
+        "headline": "Considering a legal plan?"
+      }
+    },
+    {
       "name": "LegalZoom",
       "slug": "legalzoom",
       "aliases": [
@@ -9413,6 +9547,32 @@
       "affiliate": {
         "url": "https://track.flexlinkspro.com/g.ashx?foid=1.53708.1000000016&trid=1552713.217612&foc=16&fot=9999&fos=6",
         "network": "flexoffers"
+      }
+    },
+    {
+      "name": "McAfee",
+      "slug": "mcafee",
+      "aliases": [
+        "McAfee+",
+        "McAfee Total Protection",
+        "McAfee.com"
+      ],
+      "categories": [
+        "everything_else"
+      ],
+      "website": "https://www.mcafee.com/en-us/index.html",
+      "intro": "Before choosing a card for McAfee, check the renewal price in your McAfee\naccount. An introductory discount can make the first year look inexpensive\neven when the next charge will be higher. Compare plans for the same number\nof devices and the same subscription length.\n\nUse your card's everyday rate as a starting point for a direct subscription.\nIf a card offer names McAfee, check whether it covers renewals and whether\nthe next billing date falls inside the offer window.\n",
+      "faq": [
+        {
+          "q": "Does buying McAfee from an electronics store earn the same rewards as renewing directly?",
+          "a": "The initial purchase can earn a bonus for the electronics store. A later renewal billed by McAfee is a separate transaction, so check the billing merchant on the renewal notice."
+        }
+      ],
+      "affiliate": {
+        "url": "https://mcafee.fxo.co/g/1552713/189479/3762821/DxCPTgc",
+        "network": "flexoffers",
+        "cta": "Explore McAfee+ plans",
+        "headline": "Comparing security subscriptions?"
       }
     },
     {
@@ -12467,6 +12627,30 @@
       ],
       "website": "https://www.ruthschris.com",
       "intro": "Ruth's Chris Steak House, now owned by Darden Restaurants, operates about 150 upscale\nsteakhouses known for USDA Prime steaks served on 500-degree plates with sizzling butter,\nplus signature sides like the Sweet Potato Casserole. Average check sizes run high enough\nthat a well-chosen dining card meaningfully changes the bill economics. Ruth's Chris codes\nas dining/restaurants on every credit card. Top picks here include the Amex Gold (4x\nMembership Rewards), Chase Sapphire Reserve (4x Ultimate Rewards), and Capital One Savor (3%).\n"
+    },
+    {
+      "name": "Sabai Design",
+      "slug": "sabai-design",
+      "aliases": [
+        "Sabai",
+        "Sabai.Design"
+      ],
+      "categories": [
+        "furniture_stores",
+        "online_shopping"
+      ],
+      "website": "https://sabai.design",
+      "intro": "A Sabai sofa or sectional can use up a quarterly furniture bonus in one\norder. Check how much eligible spending you have left before you choose\nbetween a furniture category and a flat cash back rate.\n\nSuppose you're spending $2,000 and only $400 still qualifies for 5% back.\nWith 1% on the remaining $1,600, you'd earn $36. A flat 2% card would earn\n$40 on the same sofa.\n",
+      "faq": [
+        {
+          "q": "Which card should I use for replacement covers or cushions from Sabai?",
+          "a": "Check the category on your original Sabai charge if you bought the sofa directly. A smaller order for parts may fit entirely within a fresh quarterly bonus limit."
+        }
+      ],
+      "affiliate": {
+        "url": "https://design.fxo.co/g/1552713/249593/1969380/DxCPTgc",
+        "network": "flexoffers"
+      }
     },
     {
       "name": "Safeway",
@@ -15649,6 +15833,29 @@
           "width": 300,
           "height": 250
         }
+      }
+    },
+    {
+      "name": "VeSync",
+      "slug": "vesync",
+      "aliases": [
+        "VeSync Store",
+        "US.VeSync.com"
+      ],
+      "categories": [
+        "online_shopping"
+      ],
+      "website": "https://us.vesync.com",
+      "intro": "The U.S. VeSync store sells home appliances and accessories from brands\nincluding Levoit and COSORI. For a purifier or an air fryer, check your\nonline shopping rate and compare the delivered price with other retailers\nthat carry the same model.\n\nReplacement filters are a useful reason to revisit that choice. A card\noffer that covered the purifier might require a minimum purchase that a\nsingle filter won't reach. Check the model number and price per filter\nbefore you buy a multipack to meet the threshold.\n",
+      "faq": [
+        {
+          "q": "Will a Levoit card offer work if I buy filters through VeSync?",
+          "a": "Look for the eligible websites in the offer. If it requires checkout on Levoit's own site, a purchase at US.VeSync.com may earn only your usual card rewards."
+        }
+      ],
+      "affiliate": {
+        "url": "https://vesync.fxo.co/g/1552713/249769/3762143/DxCPTgc",
+        "network": "flexoffers"
       }
     },
     {

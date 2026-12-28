@@ -1,0 +1,32 @@
+name: "Amazon Business"
+slug: "amazon-business"
+aliases:
+  - "Business Amazon"
+  - "Business.Amazon.com"
+categories:
+  - online_shopping
+website: "https://business.amazon.com"
+# The general amazon category also matches consumer cards with no verified
+# Amazon Business terms. Limit Amazon-specific rates to the business cards.
+also_earns:
+  - card: prime-business-world-elite-mastercard
+    rate: 5
+    unit: percent
+    note: "Eligible Prime membership required. First $150,000 per calendar year across Amazon sites, AWS and Whole Foods Market, then 1%."
+  - card: amazon-business-world-elite-mastercard
+    rate: 3
+    unit: percent
+    note: "First $150,000 per calendar year across Amazon sites, AWS and Whole Foods Market, then 1%."
+intro: |
+  If several people order supplies through Amazon Business, check which card
+  pays for shared purchases. U.S. Bank counts eligible purchases across all
+  cards on the account toward one annual limit. An employee who orders a new
+  laptop draws on the same limit as the team buying office supplies.
+
+  The Prime Business card earns 5% with an eligible Prime membership and the
+  Amazon Business card earns 3%. Both rates drop to 1% after $150,000 in
+  qualifying purchases per calendar year. Once you reach that limit, a card
+  earning a flat 2% would pay $10 more on a $1,000 order.
+faq:
+  - q: "Does spending outside Amazon Business count toward the $150,000 limit?"
+    a: "Yes. Eligible purchases at Amazon.com, AWS and Whole Foods Market share the same limit. Include those charges when you check how much room you have left."
