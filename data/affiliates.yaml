@@ -188,6 +188,7 @@ merchants:
   # Ferguson Home — Pro Signup
   ferguson:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.14079.2005752&trid=1552713.159185&foc=16&fot=9999&fos=6"
+    cta: "Explore Ferguson Home Pro Advantage"
   # Finish Line
   finish-line:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.37731&trid=1552713.158794&foc=17&fot=9999&fos=6&url="
@@ -278,10 +279,6 @@ merchants:
     banner_image: "https://a.impactradius-go.com/display-ad/16249-3776079"
     banner_width: 300
     banner_height: 250
-  # Shutterfly, Inc. (US)
-  shutterfly:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.54144&trid=1552713.249967&foc=17&fot=9999&fos=6&url="
-    link_id: "1.54144"
   # Silver Gold Bull
   silver-gold-bull:
     url: "https://www.kqzyfj.com/click-101737824-10959602"
@@ -480,9 +477,6 @@ merchants:
     banner_image: "https://a.impactradius-go.com/display-ad/20795-1772040"
     banner_width: 300
     banner_height: 250
-  # Beautyrest
-  beautyrest:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.10598.1938255&trid=1552713.248817&foc=16&fot=9999&fos=6"
   # Benefit Cosmetics
   benefit-cosmetics:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.24765.169441110001948&trid=1552713.169943&foc=16&fot=9999&fos=6"
@@ -545,8 +539,9 @@ merchants:
     offer: "buy 1 get 1 50% off sitewide"
   # Calzedonia
   calzedonia:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.43180&trid=1552713.199589&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fcalzedonia.com"
-    link_id: "1.43180"
+    url: "https://calzedonia.fxo.co/g/1552713/199589/1000000311/DxCPTgc"
+    link_id: "1.43180.1000000311"
+    expires: "2029-08-23"
   # Camp Chef
   camp-chef:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156099.30761.1209073&trid=1552713.239313&foc=16&fot=9999&fos=6"
@@ -761,10 +756,6 @@ merchants:
   # Glossier
   glossier:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.7573.2132593&trid=1552713.171220&foc=16&fot=9999&fos=6"
-  # GNC
-  gnc:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.53638&trid=1552713.162841&foc=17&fot=9999&fos=6&url="
-    link_id: "1.53638"
   # Godiva
   godiva:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156085.101106374&trid=1552713.159640&foc=17&fot=9999&fos=6&url="
@@ -946,11 +937,8 @@ merchants:
     link_id: "156074.41708"
   # Life is Good
   life-is-good:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.14635.1948131&trid=1552713.158389&foc=16&fot=9999&fos=6"
-    offer: "25% off two or more solid sweats"
-    banner_image: "https://a.impactradius-go.com/display-ad/14635-1162360"
-    banner_width: 300
-    banner_height: 250
+    url: "https://lifeisgood.fxo.co/g/1552713/158389/3821186/DxCPTgc"
+    link_id: "156074.14635.3821186"
   # Lindt Chocolatier
   lindt-chocolatier:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156052.8053.574848&trid=1552713.180430&foc=16&fot=9999&fos=6"
@@ -975,13 +963,11 @@ merchants:
   # Lucky Strike
   lucky-strike:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.53231.1000000002&trid=1552713.239304&foc=16&fot=9999&fos=6"
+    cta: "Find a Bowlero bowling alley"
   # Lumens Light + Living
   lumens-light-plus-living:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.3281.197540&trid=1552713.158720&foc=16&fot=9999&fos=6"
-    offer: "up to 75% off clearance"
-    banner_image: "https://a.impactradius-go.com/display-ad/3281-348763"
-    banner_width: 250
-    banner_height: 250
+    url: "https://lumens.fxo.co/g/1552713/158720/197555/DxCPTgc"
+    link_id: "156074.3281.197555"
   # Madison Reed
   madison-reed:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.13741&trid=1552713.200433&foc=17&fot=9999&fos=6&url="
@@ -1152,7 +1138,8 @@ merchants:
     offer: "up to 20% off"
   # Paul Smith USA
   paul-smith:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156178.127483.4611686018427606298&trid=1552713.232801&foc=16&fot=9999&fos=6"
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156178.127483&trid=1552713.232801&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.paulsmith.com%2Fus"
+    link_id: "156178.127483"
   # Peak Design
   peak-design:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156372.6540870.1&trid=1552713.228553&foc=16&fot=9999&fos=6"
@@ -1209,13 +1196,6 @@ merchants:
     banner_image: "https://a.impactradius-go.com/display-ad/11046-3973514"
     banner_width: 300
     banner_height: 250
-  # Public Goods
-  public-goods:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.11802.918004&trid=1552713.226288&foc=16&fot=9999&fos=6"
-    offer: "10% off your first purchase with email signup and code RMN10"
-    banner_image: "https://a.impactradius-go.com/display-ad/11802-861159"
-    banner_width: 300
-    banner_height: 600
   # Puffy
   puffy-mattress:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.12125&trid=1552713.239252&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.puffy.com"
@@ -1249,10 +1229,6 @@ merchants:
   resortpass:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.50076&trid=1552713.237733&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.resortpass.com%2F"
     link_id: "156074.50076"
-  # Restaurant.com
-  restaurant-com:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.21234&trid=1552713.157348&foc=17&fot=9999&fos=6&url=https%3A%2F%2Frestaurant.com"
-    link_id: "156074.21234"
   # Reverb
   reverb:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156178.67144.4611686018427603056&trid=1552713.232346&foc=16&fot=9999&fos=6"
@@ -1327,11 +1303,8 @@ merchants:
     link_id: "156074.8359"
   # Shiseido
   shiseido:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156052.10171&trid=1552713.191860&foc=17&fot=9999&fos=6&url="
-    link_id: "156052.10171"
-    banner_image: "https://www.pntra.com/b/4-547892-47736-385801"
-    banner_width: 336
-    banner_height: 280
+    url: "https://shiseido.fxo.co/g/1552713/191860/628681/DxCPTgc"
+    link_id: "156052.10171.628681"
   # SHOKZ US
   shokz:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.32610.3923568&trid=1552713.241227&foc=16&fot=9999&fos=6"
@@ -1393,9 +1366,7 @@ merchants:
   # Talkspace
   talkspace:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.14729.2226977&trid=1552713.196110&foc=16&fot=9999&fos=6"
-    banner_image: "https://www.opmpros.com/host/talkspace/images/logos/TALK_300x250.jpg"
-    banner_width: 300
-    banner_height: 250
+    cta: "Explore Talkspace for small businesses"
   # Taskrabbit
   taskrabbit:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.18223.2951684&trid=1552713.234963&foc=16&fot=9999&fos=6"
@@ -1481,6 +1452,7 @@ merchants:
   verizon:
     url: "https://www.tkqlhce.com/click-101737824-17289039"
     network: cj
+    cta: "See Verizon student discounts"
   # Viagogo
   viagogo:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156085.110105856.1100139725&trid=1552713.199427&foc=16&fot=9999&fos=6"
@@ -1543,7 +1515,7 @@ merchants:
   # FlexLink in the sheet and are pending a link from their Get Links page.
   # Ace Hardware
   ace-hardware:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.9988&trid=1552713.161558&foc=17&fot=9999&fos=6&url="
+    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.9988&trid=1552713.161558&foc=17&fot=9999&fos=6&url=https%3A%2F%2Fwww.acehardware.com%2F"
     link_id: "156074.9988"
   # Aceable
   aceable:
@@ -1663,10 +1635,6 @@ merchants:
     banner_image: "https://www.gopjn.com/b/4-505998-47736-309072"
     banner_width: 336
     banner_height: 280
-  # Bulova
-  bulova:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.16604&trid=1552713.212036&foc=17&fot=9999&fos=6&url="
-    link_id: "156074.16604"
   # Decathlon
   decathlon:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.25038&trid=1552713.232439&foc=17&fot=9999&fos=6&url="
@@ -2277,8 +2245,8 @@ merchants:
     offer: "free shipping"
   # Bruno Magli
   bruno-magli:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.18734&trid=1552713.216081&foc=17&fot=9999&fos=6&url="
-    offer: "free shipping on orders of $200 or more"
+    url: "https://brunomagli.fxo.co/g/1552713/216081/1974929/DxCPTgc"
+    link_id: "156074.18734.1974929"
   # CLEAR
   clear:
     url: "https://clearme.fxo.co/g/1552713/245749/3219023/DxCPTgc"
@@ -2313,7 +2281,8 @@ merchants:
     banner_height: 250
   # Earthlink
   earthlink:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.11979&trid=1552713.247913&foc=17&fot=9999&fos=6&url="
+    url: "https://earthlink.fxo.co/g/1552713/247913/1872307/DxCPTgc"
+    link_id: "156074.11979.1872307"
   # edX
   edx:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.17728&trid=1552713.180112&foc=17&fot=9999&fos=6&url="
@@ -2501,7 +2470,8 @@ merchants:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.43590&trid=1552713.201598&foc=17&fot=9999&fos=6&url="
   # Willow Pump
   willow-pump:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.27293&trid=1552713.216035&foc=17&fot=9999&fos=6&url="
+    url: "https://willowpump.fxo.co/g/1552713/216035/3925918/DxCPTgc"
+    link_id: "156074.27293.3925918"
   # Yale Home
   yale-home:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.37641&trid=1552713.247667&foc=17&fot=9999&fos=6&url="
@@ -2691,9 +2661,6 @@ merchants:
   # E-Z UP
   e-z-up:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.44569&trid=1552713.249425&foc=17&fot=9999&fos=6&url="
-  # Flower.com Flowers
-  flower-com:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=1.13581&trid=1552713.249104&foc=17&fot=9999&fos=6&url="
   # GoCity
   gocity:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156085.101100673&trid=1552713.203873&foc=17&fot=9999&fos=6&url="
@@ -2739,6 +2706,7 @@ merchants:
   # Michael Kors US Outlet
   michael-kors:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.54310&trid=1552713.250376&foc=17&fot=9999&fos=6&url="
+    cta: "Shop Michael Kors Outlet"
   # Mustela USA — advertiser 249810 lists this as the Mustela best sellers link.
   mustela:
     url: "https://babobotanicals.fxo.co/g/1552713/249810/3150089/DxCPTgc"
@@ -2751,7 +2719,8 @@ merchants:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156052.10141&trid=1552713.250287&foc=17&fot=9999&fos=6&url="
   # Olive & June
   olive-and-june:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.10369&trid=1552713.249434&foc=17&fot=9999&fos=6&url="
+    url: "https://olivejune.fxo.co/g/1552713/249434/659656/DxCPTgc"
+    link_id: "156074.10369.659656"
   # OLIVE YOUNG US
   olive-young:
     url: "https://track.flexlinkspro.com/g.ashx?foid=1.54267&trid=1552713.233494&foc=17&fot=9999&fos=6&url="
@@ -2781,7 +2750,8 @@ merchants:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.5114&trid=1552713.249465&foc=17&fot=9999&fos=6&url="
   # Ski-Doo
   ski-doo:
-    url: "https://track.flexlinkspro.com/g.ashx?foid=156074.25795&trid=1552713.249639&foc=17&fot=9999&fos=6&url="
+    url: "https://brp.fxo.co/g/1552713/249639/2105825/DxCPTgc"
+    link_id: "156074.25795.2105825"
   # Soothe
   soothe:
     url: "https://track.flexlinkspro.com/g.ashx?foid=156074.12833&trid=1552713.250315&foc=17&fot=9999&fos=6&url="
