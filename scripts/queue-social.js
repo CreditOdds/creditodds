@@ -3,17 +3,19 @@
 /**
  * Queue social media posts via the Social Posting Service API.
  * Replaces post-social.js — instead of posting directly to Twitter,
- * this generates text via Claude and queues it for the scheduler.
+ * this generates text via OpenAI and queues it for the scheduler.
  *
  * Usage: node scripts/queue-social.js --type news|article|best|page [--dry-run] --files <yaml-paths...>
  *
  * --dry-run generates and prints the post text without queuing it. Use it when
  * changing the prompt: queued posts publish unread within the minute.
  *
- * Env vars: OPENAI_API_KEY, SOCIAL_API_URL, SOCIAL_API_KEY
+ * Env vars: OPENAI_API_KEY, SOCIAL_API_URL, SOCIAL_API_KEY, INSTAGRAM_ENABLED (optional)
  */
 
 const fs = require('fs');
+const path = require('path');
+const os = require('os');
 const yaml = require('js-yaml');
 const { appendBankHandles, bankHandleSuffixLength, resolveBanksFromCardNames } = require('./lib/bank-handles');
 const { TWEET_TEXT_LIMIT, sanitizeSocialText, enforceTweetLimit, findFlattenedAttribution } = require('./lib/social-text');
@@ -253,7 +255,7 @@ Rules:
 // post can still be queued without media.
 async function fetchImageAsBase64(imageUrl) {
   try {
-    const res = await fetch(imageUrl);
+    const res = await fetch(imageUrl, { signal: AbortSignal.timeout(15000) });
     if (!res.ok) {
       console.error(`  Image fetch failed: ${res.status} ${imageUrl}`);
       return null;
@@ -267,7 +269,36 @@ async function fetchImageAsBase64(imageUrl) {
   }
 }
 
-async function queuePost(textContent, twitterText, linkUrl, sourceType, sourceId, imageUrl) {
+async function prepareInstagram(type, item, sharedImage, dryRun) {
+
+  // The article social composite already has text. Use the clean illustration
+  // instead. News uses the same hero as the other platforms.
+  const { generateCopy, renderCard } = require('./lib/instagram');
+  let hero;
+  if (type === 'article') {
+    const filename = item.image || `${item.slug}.png`;
+    const response = await fetch(`https://d3ay3etzd1512y.cloudfront.net/article_images/${filename}`, {
+      signal: AbortSignal.timeout(15000),
+    });
+    if (!response.ok) throw new Error(`Hero unavailable (HTTP ${response.status})`);
+    hero = Buffer.from(await response.arrayBuffer());
+  } else {
+    if (!sharedImage) throw new Error('News image unavailable');
+    hero = Buffer.from(sharedImage.base64, 'base64');
+  }
+  const copy = await generateCopy(item, fetchWithRetry);
+  const image = await renderCard(hero, copy, type);
+  console.log(`  Instagram: ${copy.headline}\n${copy.caption}`);
+  if (dryRun) {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'creditodds-instagram-'));
+    fs.writeFileSync(path.join(dir, 'post.jpg'), image);
+    fs.writeFileSync(path.join(dir, 'caption.txt'), copy.caption);
+    console.log(`  Instagram preview: ${dir}`);
+  }
+  return { instagram_text: copy.caption, instagram_image_base64: image.toString('base64') };
+}
+
+async function queuePost({ textContent, twitterText, linkUrl, sourceType, sourceId, imageUrl, sharedImage, instagram }) {
   const apiUrl = process.env.SOCIAL_API_URL;
   const apiKey = process.env.SOCIAL_API_KEY;
 
@@ -282,19 +313,21 @@ async function queuePost(textContent, twitterText, linkUrl, sourceType, sourceId
   if (twitterText && twitterText !== textContent) {
     body.twitter_text = twitterText;
   }
-  // Attach media (uploaded INTO the post itself, not the link unfurl).
-  // The link unfurl card is still driven by the article URL's OG image,
-  // which is the editorial illustration. The image attached here is the
-  // social composite (photo + brand panel), uploaded as the post's own
-  // media attachment. The social-posting-service expects image_base64 +
-  // image_mime_type — it uploads the bytes to its own S3 and stores the
-  // resulting CDN URL on the queued post.
-  if (imageUrl) {
-    const img = await fetchImageAsBase64(imageUrl);
-    if (img) {
-      body.image_base64 = img.base64;
-      body.image_mime_type = img.mimeType;
+  // Upload a snapshot of the regular attachment as before. For a large
+  // combined payload, reference the public original directly to stay below
+  // Lambda's 6 MB event limit including the API Gateway envelope.
+  if (sharedImage) {
+    if (instagram && sharedImage.base64.length + instagram.instagram_image_base64.length >= 5_900_000) {
+      body.image_url = imageUrl;
+    } else {
+      body.image_base64 = sharedImage.base64;
+      body.image_mime_type = sharedImage.mimeType;
     }
+  }
+  if (instagram) {
+    Object.assign(body, instagram);
+    // Stable across HTTP retries of this enqueue, fresh for a later repost.
+    body.idempotency_key = crypto.randomUUID();
   }
 
   const response = await fetchWithRetry(`${apiUrl}/social/queue`, {
@@ -314,8 +347,7 @@ async function queuePost(textContent, twitterText, linkUrl, sourceType, sourceId
   return response.json();
 }
 
-async function main() {
-  const { type, files, dryRun } = parseArgs();
+async function main({ type, files, dryRun }) {
   console.log(`=== Queue Social Posts (${type})${dryRun ? ' [dry run]' : ''} ===\n`);
   // Two different outcomes, two different signals. A skip is the hedge guard
   // working as designed and leaves the run green; an error is the API, the
@@ -440,7 +472,7 @@ async function main() {
     //
     // Default to the convention <slug>-social.png because sync-article-images.js
     // stamps the social_image field on articles.json, NOT back into the YAML
-    // we're reading here. fetchImageAsBase64 in queuePost falls back gracefully
+    // we're reading here. fetchImageAsBase64 falls back gracefully
     // if the image doesn't exist on the CDN.
     let imageUrl = null;
     if (type === 'article' && item.slug) {
@@ -457,13 +489,32 @@ async function main() {
       console.log(`  Image: ${imageUrl}`);
     }
 
+    const includeInstagram = process.env.INSTAGRAM_ENABLED === 'true' && imageUrl;
+    const sharedImage = imageUrl && (!dryRun || (includeInstagram && type === 'news'))
+      ? await fetchImageAsBase64(imageUrl)
+      : null;
+    let instagram;
+    if (includeInstagram) {
+      try {
+        instagram = await prepareInstagram(type, item, sharedImage, dryRun);
+      } catch (err) {
+        const warning = `Instagram skipped for ${sourceId}: ${err.message}`;
+        console.warn(`  ${warning}`);
+        annotateWarning(warning, filePath);
+        appendStepSummary([`- ${warning}`]);
+        if (dryRun) errors++;
+      }
+    }
+
     if (dryRun) {
       console.log('  Dry run: not queued\n');
       continue;
     }
 
     try {
-      const result = await queuePost(postText, twitterText, url, sourceType, sourceId, imageUrl);
+      const result = await queuePost({
+        textContent: postText, twitterText, linkUrl: url, sourceType, sourceId, imageUrl, sharedImage, instagram,
+      });
       console.log(`  Queued successfully! Post ID: ${result.id}\n`);
     } catch (err) {
       console.error(`  Failed to queue ${filePath}: ${err.message}\n`);
@@ -490,7 +541,11 @@ async function main() {
   }
 }
 
-main().catch(err => {
-  console.error('Fatal error:', err);
-  process.exit(1);
-});
+if (require.main === module) {
+  main(parseArgs()).catch(err => {
+    console.error('Fatal error:', err);
+    process.exit(1);
+  });
+}
+
+module.exports = { main };

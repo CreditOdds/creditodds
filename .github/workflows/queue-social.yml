@@ -32,6 +32,7 @@ jobs:
       - name: Queue posts
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          INSTAGRAM_ENABLED: ${{ vars.INSTAGRAM_ENABLED }}
           SOCIAL_API_URL: ${{ secrets.SOCIAL_API_URL }}
           SOCIAL_API_KEY: ${{ secrets.SOCIAL_API_KEY }}
         run: |
