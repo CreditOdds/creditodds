@@ -13,6 +13,7 @@ import posthog from 'posthog-js';
 import {
   hasOnlyForeignFrames,
   isBenignClientError,
+  isBlobWorkerEvalError,
   isInjectedDocumentCallbackError,
   isInjectedDocumentScriptError,
   isOffBundleScriptError,
@@ -86,6 +87,9 @@ Sentry.init({
     // Stacks that never enter one of our /_next/ bundles, e.g. an extension's
     // own script (see isOffBundleScriptError in benignClientError.ts).
     if (isOffBundleScriptError(event)) {
+      return null;
+    }
+    if (isBlobWorkerEvalError(event)) {
       return null;
     }
     return event;
