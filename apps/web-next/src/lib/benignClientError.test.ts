@@ -2,6 +2,7 @@ import { describe, expect, it, vi } from "vitest";
 import {
   hasOnlyForeignFrames,
   isBenignClientError,
+  isBlobWorkerEvalError,
   isInjectedDocumentCallbackError,
   isInjectedDocumentScriptError,
   isOffBundleScriptError,
@@ -673,5 +674,60 @@ describe("isOffBundleScriptError", () => {
     expect(isOffBundleScriptError(eventWith([null as unknown as Record<string, unknown>]))).toBe(false);
     expect(isOffBundleScriptError(null)).toBe(false);
     expect(isOffBundleScriptError({})).toBe(false);
+  });
+});
+
+describe("isBlobWorkerEvalError", () => {
+  const blob = {
+    filename: "blob:app:///784fd1b8-0eee-4371-8054-e262cbfb200e",
+    function: "?",
+    lineno: 2,
+    colno: 1320381,
+  };
+  const chunk = { filename: "app:///_next/static/chunks/abc123.js" };
+  const workerError = {
+    value:
+      "Uncaught EvalError: Evaluating a string as JavaScript violates the following " +
+      "Content Security Policy directive because 'unsafe-eval' is not an allowed " +
+      "source of script: script-src 'self' 'unsafe-inline'",
+    mechanism: { synthetic: true },
+    stacktrace: { frames: [blob] },
+  };
+  const eventWith = (frames: unknown[]) => ({
+    exception: { values: [{ ...workerError, stacktrace: { frames } }] },
+  });
+
+  it("drops the synthetic Chrome CSP error for a single blob worker", () => {
+    expect(isBlobWorkerEvalError(eventWith([blob]))).toBe(true);
+    const rawBlob = {
+      filename: "blob:https://creditodds.com/8d83d919-8fe1-41e1-86a5-5f2e45111cac",
+    };
+    expect(isBlobWorkerEvalError(eventWith([rawBlob]))).toBe(true);
+  });
+
+  it("keeps other blob errors and exceptions with a real Error object", () => {
+    for (const override of [
+      { value: "Uncaught TypeError: worker failed" },
+      { value: "Uncaught EvalError: other error" },
+      { mechanism: { synthetic: false } },
+    ]) {
+      const values = [{ ...workerError, ...override }];
+      expect(isBlobWorkerEvalError({ exception: { values } })).toBe(false);
+    }
+  });
+
+  it("keeps app, document, mixed, and missing stacks", () => {
+    for (const frames of [
+      [chunk],
+      [{ filename: "app:///best-card-for/tire-rack" }],
+      [chunk, blob],
+      [{ ...blob, abs_path: chunk.filename }],
+      [null],
+      [],
+    ]) {
+      expect(isBlobWorkerEvalError(eventWith(frames))).toBe(false);
+    }
+    const values = [workerError, { stacktrace: { frames: [chunk] } }];
+    expect(isBlobWorkerEvalError({ exception: { values } })).toBe(false);
   });
 });

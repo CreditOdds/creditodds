@@ -316,7 +316,11 @@ interface FrameLike {
 
 interface SentryEventLike {
   exception?: {
-    values?: Array<{ stacktrace?: { frames?: unknown[] } | null } | null>;
+    values?: Array<{
+      value?: unknown;
+      mechanism?: { synthetic?: boolean };
+      stacktrace?: { frames?: unknown[] } | null;
+    } | null>;
   } | null;
 }
 
@@ -513,4 +517,36 @@ export function isOffBundleScriptError(
     }
   }
   return frameCount > 0;
+}
+
+// CREDITODDS-JAVASCRIPT-NEXTJS-2E: Chrome forwards a blob worker's CSP
+// failure to window.onerror without an Error object. Sentry synthesizes one
+// frame (blob:https://... becomes blob:app:///...). The reported column
+// 1,320,381 is beyond both blob workers we ship (PostHog and confetti).
+// Keep real stacks, other worker failures and the separate CSP reports.
+export function isBlobWorkerEvalError(
+  event: SentryEventLike | null | undefined,
+): boolean {
+  const values = event?.exception?.values;
+  if (!Array.isArray(values) || values.length !== 1) return false;
+  const error = values[0];
+  if (
+    error?.mechanism?.synthetic !== true ||
+    typeof error.value !== 'string' ||
+    !error.value.startsWith(
+      'Uncaught EvalError: Evaluating a string as JavaScript violates the ' +
+        "following Content Security Policy directive because 'unsafe-eval'",
+    )
+  ) {
+    return false;
+  }
+
+  const frames = error.stacktrace?.frames;
+  if (!Array.isArray(frames) || frames.length !== 1) return false;
+  const frame = frames[0] as FrameLike | null;
+  return (
+    typeof frame?.filename === 'string' &&
+    frame.filename.startsWith('blob:') &&
+    (frame.abs_path == null || frame.abs_path === frame.filename)
+  );
 }
