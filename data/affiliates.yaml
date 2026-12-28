@@ -1549,6 +1549,7 @@ merchants:
   aceable:
     url: "https://www.kqzyfj.com/click-101737824-15026634"
     network: cj
+    cta: "Explore AceableAgent real estate courses"
     banner_image: "https://www.awltovhc.com/image-101737824-14307607"
     banner_width: 728
     banner_height: 90
@@ -1886,11 +1887,9 @@ merchants:
     network: cj
   # iolo
   iolo:
-    url: "https://www.anrdoezrs.net/click-101737824-15203012"
+    url: "https://www.jdoqocy.com/click-101737824-15733311?url=https%3A%2F%2Fwww.iolo.com%2F"
     network: cj
-    banner_image: "https://www.tqlkg.com/image-101737824-15159249"
-    banner_width: 300
-    banner_height: 250
+    link_id: "15733311"
   # Keetsa
   keetsa:
     url: "https://www.dpbolvw.net/click-101737824-11326560"
@@ -2057,8 +2056,9 @@ merchants:
     network: cj
   # UNice
   unice:
-    url: "https://www.anrdoezrs.net/click-101737824-15222018"
+    url: "https://www.jdoqocy.com/click-101737824-15735859?url=https%3A%2F%2Fwww.unice.com%2F"
     network: cj
+    link_id: "15735859"
     banner_image: "https://www.ftjcfx.com/image-101737824-14566271"
     banner_width: 316
     banner_height: 159
@@ -2534,11 +2534,10 @@ merchants:
     banner_image: "https://www.tqlkg.com/image-101737824-13689153"
     banner_width: 250
     banner_height: 250
-  # Jeulia Jewelry
+  # Jeulia
   jeulia:
     url: "https://www.anrdoezrs.net/click-101737824-12507037"
     network: cj
-    offer: "free standard shipping over $99"
   # LawDepot
   lawdepot:
     url: "https://www.tkqlhce.com/click-101737824-16944777"
@@ -2733,7 +2732,7 @@ merchants:
   m-and-ms:
     url: "https://www.kqzyfj.com/click-101737824-15712042"
     network: cj
-    offer: "free standard shipping over $59"
+    offer: "free standard shipping on orders of $59 or more"
     banner_image: "https://www.tqlkg.com/image-101737824-15075557"
     banner_width: 432
     banner_height: 288
@@ -2909,7 +2908,6 @@ merchants:
   the-luxury-closet:
     url: "https://www.dpbolvw.net/click-101737824-13979503"
     network: cj
-    offer: "up to 90% off pre-loved bags"
     banner_image: "https://www.awltovhc.com/image-101737824-13920793"
     banner_width: 625
     banner_height: 167
