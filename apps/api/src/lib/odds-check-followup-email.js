@@ -38,18 +38,34 @@ function stopUrl(token) {
   return `${SITE}/email-preferences?t=${encodeURIComponent(token)}`;
 }
 
+// "the Chase Sapphire Preferred" but "The Platinum Card", never "the The".
+function withArticle(name) {
+  return /^the\s/i.test(name) ? name : `the ${name}`;
+}
+
+// "in November" for the month of the odds check. The email can go out
+// anywhere from three weeks to six months after the check, so the copy names
+// the month instead of claiming "a few weeks ago". UTC on purpose: stable
+// regardless of where the Lambda runs.
+function checkedWhen(checkedAt) {
+  const d = checkedAt ? new Date(checkedAt) : null;
+  if (!d || Number.isNaN(d.getTime())) return "a while back";
+  return `in ${d.toLocaleString("en-US", { month: "long", timeZone: "UTC" })}`;
+}
+
 // cards: [{ card_name, slug, card_image_link }]
-function buildEmail({ cards = [], token }) {
+// checkedAt: Date (or parseable string) of the odds check being followed up.
+function buildEmail({ cards = [], token, checkedAt }) {
   const single = cards.length === 1;
   const many = cards.length > 1;
   const stop = stopUrl(token);
 
   const subject = single
-    ? `Did you apply for the ${cards[0].card_name}?`
+    ? `Did you apply for ${withArticle(cards[0].card_name)}?`
     : "Did you apply for a card? Tell us how it went";
 
   const headline = single
-    ? `Did you apply for the ${escapeHtml(cards[0].card_name)}?`
+    ? `Did you apply for ${escapeHtml(withArticle(cards[0].card_name))}?`
     : many
       ? "Did you apply for any of these?"
       : "Did you apply for a card?";
@@ -58,7 +74,7 @@ function buildEmail({ cards = [], token }) {
     "If you applied, sharing your result takes about a minute and helps the next person. This is a one-time email.";
 
   const intro =
-    "You checked your approval odds on CreditOdds a few weeks ago. Those odds come entirely from results that other people chose to share.";
+    `You checked your approval odds on CreditOdds ${checkedWhen(checkedAt)}. Those odds come entirely from results that other people chose to share.`;
   const ask = cards.length
     ? `If you went ahead and applied, would you add your result? It takes about a minute.`
     : "If you went ahead and applied for a card, would you add your result? It takes about a minute.";

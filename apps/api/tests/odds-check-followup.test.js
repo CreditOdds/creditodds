@@ -145,7 +145,27 @@ describe("OddsCheckFollowup sender", () => {
     const [sql, params] = calls(/FROM approval_searches/)[0];
     expect(sql).toMatch(/f\.kind = \? OR f\.opted_out_at IS NOT NULL/);
     expect(sql).toMatch(/r\.submit_datetime >= s\.created_at/);
-    expect(params).toEqual(["odds_check", 21, 180]);
+    expect(params).toEqual(["odds_check", 21, 180, "1970-01-02"]);
+  });
+
+  test("a floor date is passed through to the candidate query", async () => {
+    process.env.ODDS_FOLLOWUP_NOT_BEFORE = "2026-12-29";
+    await OddsCheckFollowupHandler({ dryRun: true });
+    expect(calls(/FROM approval_searches/)[0][1][3]).toBe("2026-12-29");
+    delete process.env.ODDS_FOLLOWUP_NOT_BEFORE;
+  });
+
+  test("clicked-card query drops cards already answered on site, keeps pending", async () => {
+    await OddsCheckFollowupHandler({ dryRun: true });
+    const [sql] = calls(/FROM card_apply_clicks/)[0];
+    expect(sql).toMatch(/FROM apply_outcomes o/);
+    expect(sql).toMatch(/o\.outcome <> 'pending'/);
+  });
+
+  test("the email names the month of the check, not 'a few weeks ago'", async () => {
+    await OddsCheckFollowupHandler({});
+    const mail = brevo.sendTransactionalEmail.mock.calls[0][0];
+    expect(mail.textContent).toContain("You checked your approval odds on CreditOdds in December.");
   });
 });
 
@@ -163,6 +183,12 @@ describe("email copy", () => {
       expect(body).toContain("400 E 75th St");
       expect(body).not.toMatch(/\u2014|&#8212;|&mdash;/);
     }
+  });
+
+  test("does not double the article on names that start with The", () => {
+    const mail = buildEmail({ cards: [{ card_name: "The Platinum Card", slug: "the-platinum-card" }], token: "a".repeat(48) });
+    expect(mail.subject).toBe("Did you apply for The Platinum Card?");
+    expect(mail.textContent).toContain("a while back");
   });
 
   test("escapes card names in HTML", () => {

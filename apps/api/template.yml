@@ -56,6 +56,10 @@ Parameters:
     Description: Set to "true" to let the daily schedule send the one-time odds-check follow-up email (asks people who checked their odds to share an application result). Anything else and the schedule no-ops; dry runs and test sends by manual invoke still work.
     AllowedValues: ["true", "false"]
     Default: "false"
+  OddsCheckFollowupNotBefore:
+    Type: String
+    Description: Optional YYYY-MM-DD floor for the odds-check follow-up email. Odds checks made before this date are never followed up. Empty means only the built-in 180-day lookback applies.
+    Default: ""
   FirebaseServiceAccountB64:
     Type: String
     Description: Base64-encoded Firebase service-account JSON. Needed for privileged Admin API calls (listUsers in newsletter-sync, deleteUser in delete-account); token verification works without it.
@@ -1989,6 +1993,7 @@ Resources:
           BREVO_API_KEY: !Ref BrevoApiKey
           BREVO_SENDER_EMAIL: !Ref BrevoSenderEmail
           ODDS_FOLLOWUP_ENABLED: !Ref OddsCheckFollowupEnabled
+          ODDS_FOLLOWUP_NOT_BEFORE: !Ref OddsCheckFollowupNotBefore
       Events:
         DailyFollowup:
           Type: Schedule

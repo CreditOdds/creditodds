@@ -47,6 +47,14 @@ const minAgeDays = () => intEnv("ODDS_FOLLOWUP_MIN_AGE_DAYS", 21);
 // year ago reads as spam. Also bounds the first run's backlog.
 const maxAgeDays = () => intEnv("ODDS_FOLLOWUP_MAX_AGE_DAYS", 180);
 const maxPerRun = () => intEnv("ODDS_FOLLOWUP_MAX_PER_RUN", 20);
+// Optional floor (YYYY-MM-DD, stack param OddsCheckFollowupNotBefore): odds
+// checks made before this date are never followed up. Lets the feature start
+// with people who checked after the privacy policy mentioned this email,
+// instead of the backlog. Empty means no floor beyond maxAgeDays.
+const notBefore = () => {
+  const raw = (process.env.ODDS_FOLLOWUP_NOT_BEFORE || "").trim();
+  return /^\d{4}-\d{2}-\d{2}$/.test(raw) ? raw : "1970-01-02";
+};
 
 function isEnabled() {
   return process.env.ODDS_FOLLOWUP_ENABLED === "true";
@@ -65,8 +73,10 @@ function maskEmail(email) {
 // and who have neither been handled for this kind nor opted out of
 // follow-ups. approval_searches uses INSERT IGNORE on a unique
 // (user, score, income, length) key, so created_at is the FIRST time a given
-// profile was searched; repeating an identical search does not reset the
-// clock, which only ever makes us wait longer, never email sooner.
+// profile was searched. Re-running an identical search does not move it, so
+// someone who repeats an old search yesterday still looks three weeks old
+// and can be emailed today. Accepted: they did check that long ago, and the
+// once-ever rule still holds.
 async function getCandidates() {
   return mysql.query(
     `
@@ -85,15 +95,19 @@ async function getCandidates() {
     GROUP BY s.user_id
     HAVING last_search <= NOW() - INTERVAL ? DAY
        AND last_search >= NOW() - INTERVAL ? DAY
+       AND last_search >= ?
     ORDER BY last_search ASC
     LIMIT 500
     `,
-    [KIND, minAgeDays(), maxAgeDays()],
+    [KIND, minAgeDays(), maxAgeDays(), notBefore()],
   );
 }
 
-// Cards this user clicked Apply on (signed in) inside the lookback window
-// and has never reported a result for, most recent click first.
+// Cards this user clicked Apply on (signed in) inside the lookback window,
+// most recent click first, minus any card they have already told us about:
+// a submitted data point, or an answer to the on-site "how did it go?"
+// prompt. A 'pending' answer stays in, since that is exactly the person
+// whose result has probably arrived by now.
 async function getClickedCards(userId) {
   return mysql.query(
     `
@@ -105,6 +119,11 @@ async function getClickedCards(userId) {
       AND NOT EXISTS (
         SELECT 1 FROM records r
         WHERE r.submitter_id = k.user_id AND r.card_id = k.card_id
+      )
+      AND NOT EXISTS (
+        SELECT 1 FROM apply_outcomes o
+        WHERE o.user_id = k.user_id AND o.card_id = k.card_id
+          AND o.outcome <> 'pending'
       )
     GROUP BY c.card_id, c.card_name, c.card_image_link
     ORDER BY last_click DESC
@@ -184,7 +203,7 @@ async function recordSkip(userId, reason) {
 }
 
 // Claim, then send. Returns true only when an email actually went out.
-async function claimAndSend(userId, email, cards) {
+async function claimAndSend(userId, email, cards, checkedAt) {
   const token = crypto.randomBytes(24).toString("hex");
   const claim = await mysql.query(
     `INSERT IGNORE INTO followup_emails (user_id, kind, token, status)
@@ -194,7 +213,7 @@ async function claimAndSend(userId, email, cards) {
   // Someone else (a concurrent or retried run) already owns this user.
   if (!claim || claim.affectedRows !== 1) return false;
 
-  const { subject, textContent, htmlContent } = buildEmail({ cards, token });
+  const { subject, textContent, htmlContent } = buildEmail({ cards, token, checkedAt });
   try {
     await brevo.sendTransactionalEmail({ to: email, subject, textContent, htmlContent });
   } catch (err) {
@@ -222,7 +241,11 @@ async function sendTest(to, variant) {
   const cards =
     variant === "generic" ? [] : variant === "many" ? SAMPLE_CARDS : SAMPLE_CARDS.slice(0, 1);
   // Not a real token: the stop link in a test email opts nobody out.
-  const { subject, textContent, htmlContent } = buildEmail({ cards, token: "0".repeat(48) });
+  const { subject, textContent, htmlContent } = buildEmail({
+    cards,
+    token: "0".repeat(48),
+    checkedAt: new Date(Date.now() - 30 * 24 * 60 * 60 * 1000),
+  });
   await brevo.sendTransactionalEmail({
     to,
     subject: `[TEST] ${subject}`,
@@ -288,7 +311,7 @@ exports.OddsCheckFollowupHandler = async (event = {}) => {
         });
         continue;
       }
-      if (await claimAndSend(userId, verdict.email, verdict.cards)) out.sent += 1;
+      if (await claimAndSend(userId, verdict.email, verdict.cards, lastSearch)) out.sent += 1;
       else bump(out.skipped, "claim lost or send failed");
     }
 

@@ -233,8 +233,8 @@ export default function PrivacyPage() {
                 newsletter, which you can unsubscribe from with the link in every issue
                 or from your profile. Service notices about your own content, such as
                 a referral link you submitted that has stopped working. And a one-time
-                follow-up: if you check your approval odds, we may email you once, a
-                few weeks later, to ask whether you applied and would like to share
+                follow-up: if you check your approval odds, we may email you once
+                afterward to ask whether you applied and would like to share
                 the result.
               </p>
               <p>

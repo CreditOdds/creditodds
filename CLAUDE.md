@@ -161,6 +161,8 @@ workflow YAML.
   `OddsCheckFollowupEnabled` is `"true"`. Manual invoke payloads work either
   way: `{"dryRun":true}` lists who would be emailed (masked, no sends, no
   writes); `{"testTo":"address"}` sends one sample to that address.
+  `OddsCheckFollowupNotBefore` (YYYY-MM-DD, optional) ignores odds checks made
+  before that date.
 - This is the only email that asks for something, so it is treated as a
   solicitation, not a service notice: one email per user ever
   (`followup_emails` table, migration 061, row claimed before the send),
