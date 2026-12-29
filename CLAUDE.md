@@ -154,7 +154,7 @@ workflow YAML.
 ## Odds-check follow-up email
 
 - `OddsCheckFollowupFunction` (daily, 16:30 UTC) sends a **one-time** email
-  asking people who checked their odds 21 to 180 days ago, and have not
+  asking people who checked their odds 21 to 60 days ago, and have not
   submitted a data point since, to share an application result. It names the
   cards they clicked Apply on while signed in, when there are any.
 - **Off by default.** The schedule no-ops unless the stack param

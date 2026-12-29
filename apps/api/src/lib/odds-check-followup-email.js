@@ -44,7 +44,7 @@ function withArticle(name) {
 }
 
 // "in November" for the month of the odds check. The email can go out
-// anywhere from three weeks to six months after the check, so the copy names
+// anywhere from three weeks to two months after the check, so the copy names
 // the month instead of claiming "a few weeks ago". UTC on purpose: stable
 // regardless of where the Lambda runs.
 function checkedWhen(checkedAt) {

@@ -58,7 +58,7 @@ Parameters:
     Default: "false"
   OddsCheckFollowupNotBefore:
     Type: String
-    Description: Optional YYYY-MM-DD floor for the odds-check follow-up email. Odds checks made before this date are never followed up. Empty means only the built-in 180-day lookback applies.
+    Description: Optional YYYY-MM-DD floor for the odds-check follow-up email. Odds checks made before this date are never followed up. Empty means only the built-in 60-day lookback applies.
     Default: ""
   FirebaseServiceAccountB64:
     Type: String

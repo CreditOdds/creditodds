@@ -45,7 +45,7 @@ function intEnv(name, fallback) {
 const minAgeDays = () => intEnv("ODDS_FOLLOWUP_MIN_AGE_DAYS", 21);
 // Never reach back further than this: an email about an odds check from a
 // year ago reads as spam. Also bounds the first run's backlog.
-const maxAgeDays = () => intEnv("ODDS_FOLLOWUP_MAX_AGE_DAYS", 180);
+const maxAgeDays = () => intEnv("ODDS_FOLLOWUP_MAX_AGE_DAYS", 60);
 const maxPerRun = () => intEnv("ODDS_FOLLOWUP_MAX_PER_RUN", 20);
 // Optional floor (YYYY-MM-DD, stack param OddsCheckFollowupNotBefore): odds
 // checks made before this date are never followed up. Lets the feature start

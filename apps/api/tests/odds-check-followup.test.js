@@ -145,7 +145,7 @@ describe("OddsCheckFollowup sender", () => {
     const [sql, params] = calls(/FROM approval_searches/)[0];
     expect(sql).toMatch(/f\.kind = \? OR f\.opted_out_at IS NOT NULL/);
     expect(sql).toMatch(/r\.submit_datetime >= s\.created_at/);
-    expect(params).toEqual(["odds_check", 21, 180, "1970-01-02"]);
+    expect(params).toEqual(["odds_check", 21, 60, "1970-01-02"]);
   });
 
   test("a floor date is passed through to the candidate query", async () => {
