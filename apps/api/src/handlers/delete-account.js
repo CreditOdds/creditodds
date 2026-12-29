@@ -84,6 +84,25 @@ exports.DeleteAccountHandler = async (event) => {
       if (error && error.code !== "ER_NO_SUCH_TABLE") throw error;
     }
 
+    // 4b. Delete saved odds checks (credit score, income, credit history
+    // tied to the uid). Nothing else reads them once the account is gone.
+    await mysql.query(
+      "DELETE FROM approval_searches WHERE user_id = ?",
+      [userId]
+    );
+
+    // 4c. Delete the follow-up email send log. Tolerates the table not
+    // existing yet so account deletion never breaks if this code ships
+    // before its migration runs.
+    try {
+      await mysql.query(
+        "DELETE FROM followup_emails WHERE user_id = ?",
+        [userId]
+      );
+    } catch (error) {
+      if (error && error.code !== "ER_NO_SUCH_TABLE") throw error;
+    }
+
     await mysql.end();
 
     // 5. Delete Firebase user account

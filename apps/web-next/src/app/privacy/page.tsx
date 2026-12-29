@@ -27,7 +27,7 @@ export default function PrivacyPage() {
         </nav>
         <span className="cj-spacer" />
         <div className="cj-term-actions">
-          <span><span className="cj-status-dot" />updated sep 28, 2026</span>
+          <span><span className="cj-status-dot" />updated dec 29, 2026</span>
         </div>
       </div>
 
@@ -43,7 +43,7 @@ export default function PrivacyPage() {
               why, and how to reach us if something doesn&apos;t sit right.
             </p>
             <div className="cj-page-meta">
-              <span><b>Last updated</b> · December 14, 2026</span>
+              <span><b>Last updated</b> · December 29, 2026</span>
               <span><b>Standard</b> · GDPR-aligned</span>
               <span><b>Trackers</b> · none beyond Google Analytics</span>
             </div>
@@ -69,7 +69,8 @@ export default function PrivacyPage() {
             <a href="#protect"><span>08</span>how we protect it</a>
             <a href="#complain"><span>09</span>how to complain</a>
             <a href="#transfers"><span>10</span>business transfers</a>
-            <a href="#changes"><span>11</span>changes</a>
+            <a href="#emails"><span>11</span>emails we send</a>
+            <a href="#changes"><span>12</span>changes</a>
           </nav>
 
           <section id="summary" className="cj-static-section">
@@ -222,8 +223,32 @@ export default function PrivacyPage() {
             </div>
           </section>
 
+          <section id="emails" className="cj-static-section">
+            <div className="cj-section-num">11 · emails we send</div>
+            <h2>Emails we send.</h2>
+            <div className="cj-callout"><b>In short:</b> a weekly newsletter you can leave any time, notices about things you submitted, and at most one follow-up after you check your odds.</div>
+            <div className="cj-prose">
+              <p>
+                We use the email address on your account for three things. The weekly
+                newsletter, which you can unsubscribe from with the link in every issue
+                or from your profile. Service notices about your own content, such as
+                a referral link you submitted that has stopped working. And a one-time
+                follow-up: if you check your approval odds, we may email you once
+                afterward to ask whether you applied and would like to share
+                the result.
+              </p>
+              <p>
+                To decide whether to send that follow-up, and which cards to mention
+                in it, we use the odds checks you ran and the apply links you clicked
+                while signed in. We send it one time only, we don&apos;t send it if
+                you have unsubscribed from the newsletter, and it includes a link that
+                stops all future follow-up emails.
+              </p>
+            </div>
+          </section>
+
           <section id="changes" className="cj-static-section">
-            <div className="cj-section-num">11 · changes to the policy</div>
+            <div className="cj-section-num">12 · changes to the policy</div>
             <h2>Changes to the policy.</h2>
             <div className="cj-prose">
               <p>

@@ -151,6 +151,25 @@ workflow YAML.
   `FirebaseServiceAccountB64` (base64 service-account JSON — required for
   `listUsers`/`deleteUser`; plain token verification never needed it).
 
+## Odds-check follow-up email
+
+- `OddsCheckFollowupFunction` (daily, 16:30 UTC) sends a **one-time** email
+  asking people who checked their odds 21 to 60 days ago, and have not
+  submitted a data point since, to share an application result. It names the
+  cards they clicked Apply on while signed in, when there are any.
+- **Off by default.** The schedule no-ops unless the stack param
+  `OddsCheckFollowupEnabled` is `"true"`. Manual invoke payloads work either
+  way: `{"dryRun":true}` lists who would be emailed (masked, no sends, no
+  writes); `{"testTo":"address"}` sends one sample to that address.
+  `OddsCheckFollowupNotBefore` (YYYY-MM-DD, optional) ignores odds checks made
+  before that date.
+- This is the only email that asks for something, so it is treated as a
+  solicitation, not a service notice: one email per user ever
+  (`followup_emails` table, migration 061, row claimed before the send),
+  newsletter-unsubscribed users are skipped, and each email carries a stop
+  link (`/email-preferences?t=<token>` -> `POST /followup-optout`). Keep
+  those guarantees if you add another follow-up kind.
+
 ## Database
 
 - MySQL database hosted on AWS (RDS), inside a **private VPC** — not reachable
