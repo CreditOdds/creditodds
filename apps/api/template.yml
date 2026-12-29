@@ -51,6 +51,11 @@ Parameters:
     Type: String
     Description: Verified Brevo sender address for transactional email (referral expiry notices). Empty disables transactional sends.
     Default: ""
+  OddsCheckFollowupEnabled:
+    Type: String
+    Description: Set to "true" to let the daily schedule send the one-time odds-check follow-up email (asks people who checked their odds to share an application result). Anything else and the schedule no-ops; dry runs and test sends by manual invoke still work.
+    AllowedValues: ["true", "false"]
+    Default: "false"
   FirebaseServiceAccountB64:
     Type: String
     Description: Base64-encoded Firebase service-account JSON. Needed for privileged Admin API calls (listUsers in newsletter-sync, deleteUser in delete-account); token verification works without it.
@@ -1956,6 +1961,86 @@ Resources:
           DATABASE: !Ref DATABASE
           USERNAME: !Ref USERNAME
           PASSWORD: !Ref PASSWORD
+
+  # ---- One-time odds-check follow-up email ----
+  # Daily: asks people who checked their odds 3+ weeks ago (and have not
+  # submitted a data point since) to share how an application went. At most
+  # one email per user, ever (followup_emails table, migration 061). OFF
+  # unless OddsCheckFollowupEnabled is "true". Plain zip packaging because it
+  # uses firebase-admin for the uid -> email lookup. Manual invoke payloads:
+  # {"dryRun":true} or {"testTo":"address"} (see the handler header).
+  OddsCheckFollowupFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: src/handlers/odds-check-followup.OddsCheckFollowupHandler
+      Runtime: nodejs22.x
+      MemorySize: 256
+      Timeout: 300
+      Description: Sends the one-time odds-check follow-up email (off unless OddsCheckFollowupEnabled is true)
+      Environment:
+        Variables:
+          ENDPOINT: !Ref ENDPOINT
+          DATABASE: !Ref DATABASE
+          USERNAME: !Ref USERNAME
+          PASSWORD: !Ref PASSWORD
+          CardsJsonUrl: !Ref CardsJsonUrl
+          FIREBASE_PROJECT_ID: creditodds
+          FIREBASE_SERVICE_ACCOUNT_B64: !Ref FirebaseServiceAccountB64
+          BREVO_API_KEY: !Ref BrevoApiKey
+          BREVO_SENDER_EMAIL: !Ref BrevoSenderEmail
+          ODDS_FOLLOWUP_ENABLED: !Ref OddsCheckFollowupEnabled
+      Events:
+        DailyFollowup:
+          Type: Schedule
+          Properties:
+            # 16:30 UTC = late morning Eastern.
+            Schedule: cron(30 16 * * ? *)
+            Description: One-time odds-check follow-up email (no-ops unless enabled)
+            Enabled: true
+
+  # The "Stop follow-up emails" link target. Unauthenticated; the random
+  # token from the email is the credential.
+  FollowupOptoutFunction:
+    Type: AWS::Serverless::Function
+    Metadata:
+      BuildMethod: esbuild
+      BuildProperties:
+        EntryPoints:
+          - src/handlers/followup-optout.js
+        Target: node22
+        Sourcemap: false
+        Minify: false
+    Properties:
+      Handler: src/handlers/followup-optout.FollowupOptoutHandler
+      Runtime: nodejs22.x
+      MemorySize: 256
+      Timeout: 15
+      Description: Records a stop request from a follow-up email's stop link
+      Environment:
+        Variables:
+          ENDPOINT: !Ref ENDPOINT
+          DATABASE: !Ref DATABASE
+          USERNAME: !Ref USERNAME
+          PASSWORD: !Ref PASSWORD
+      Events:
+        PostOptout:
+          Type: Api
+          Properties:
+            Auth:
+              Authorizer: NONE
+            Path: /followup-optout
+            Method: POST
+            RestApiId:
+              Ref: CreditCardOddsAPI
+        OptoutOptions:
+          Type: Api
+          Properties:
+            Auth:
+              Authorizer: NONE
+            Path: /followup-optout
+            Method: OPTIONS
+            RestApiId:
+              Ref: CreditCardOddsAPI
 
   # No esbuild here: this handler pulls in firebase-admin (for the uid ->
   # email lookup behind expiry notices), which the esbuild functions avoid.

@@ -2185,3 +2185,16 @@ export async function getInstagramPosts(signal: AbortSignal): Promise<InstagramP
   if (!Array.isArray(posts)) throw new Error('Invalid Instagram feed');
   return posts;
 }
+
+// "Stop follow-up emails" link from a one-time follow-up email. The token in
+// the link is the credential, so no auth header. Throws on failure so the
+// page can tell the visitor it did not save.
+export async function stopFollowupEmails(token: string): Promise<void> {
+  const res = await fetch(`${API_BASE}/followup-optout`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ token }),
+    cache: 'no-store',
+  });
+  if (!res.ok) throw new Error('Failed to save email preference');
+}
