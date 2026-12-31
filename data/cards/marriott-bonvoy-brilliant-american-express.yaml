@@ -98,6 +98,13 @@ benefits:
     frequency: "per_claim"
     category: "telecom"
     enrollment_required: false
+  - name: "Amex Venue Collection Concessions Credit"
+    value: 10
+    value_unit: "percent"
+    description: "10% back on qualifying concessions at American Express Venue Collection venues, up to $250 per calendar year."
+    frequency: "per_purchase"
+    category: "entertainment"
+    enrollment_required: true
 tags:
   - hotel
   - travel
