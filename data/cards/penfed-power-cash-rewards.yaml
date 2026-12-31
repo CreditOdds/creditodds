@@ -17,7 +17,7 @@ rewards:
     unit: "percent"
     note: "2% with PenFed Honors Advantage (current or former military, or a PenFed Access America checking account); 1.5% otherwise"
 signup_bonus:
-  value: 100
+  value: 200
   type: "cash"
   spend_requirement: 1500
   timeframe_months: 3
