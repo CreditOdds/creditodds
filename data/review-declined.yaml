@@ -239,6 +239,8 @@ rewards_value:
 
 # Benefit names declined on a specific card.
 benefits:
+  - { slug: fifth-third-truly-simple, name: "Instacart Order Discount",
+      why: "same Mastercard-wide Instacart offer declined as 'Instacart Benefits' on 2026-12-25, re-proposed under a new name; small-value network perk (sweep 2027-01-01)" }
   - { slug: fifth-third-truly-simple, name: "Instacart Benefits",
       why: "Mastercard-wide Instacart offer ($10 off 2nd monthly order + 3 months Instacart+), not a Fifth Third perk; small-value network benefit (sweep 2026-12-25)" }
   - { slug: capital-one-savor, name: "50% Off Handcrafted Beverages",

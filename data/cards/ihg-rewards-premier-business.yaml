@@ -115,22 +115,12 @@ rewards:
   - category: car_rentals
     value: 5
     unit: points_per_dollar
-  - category: travel
-    value: 5
-    unit: points_per_dollar
-    note: "All other travel earns 5x through December 31, 2026, then 3x; flights booked directly and car rentals stay at 5x"
-    expires: "2026-12-31"
   - category: gas
     value: 5
     unit: points_per_dollar
   - category: dining
     value: 5
     unit: points_per_dollar
-  - category: office_supplies
-    value: 5
-    unit: points_per_dollar
-    note: "Office supply stores; 5x through December 31, 2026, then 3x"
-    expires: "2026-12-31"
   - category: everything_else
     value: 3
     unit: points_per_dollar
