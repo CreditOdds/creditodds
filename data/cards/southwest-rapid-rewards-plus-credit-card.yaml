@@ -101,6 +101,12 @@ benefits:
     enrollment_required: true
     merchants:
       - instacart
+  - name: "Tier Qualifying Points"
+    value: 0
+    description: "Earn 1 Tier Qualifying Point per $1 spent on purchases, starting January 1, 2027"
+    frequency: "ongoing"
+    category: "travel"
+    enrollment_required: false
 apply_link: https://creditcards.chase.com/travel-credit-cards/southwest/plus
 foreign_transaction_fee: false
 network: "visa"
