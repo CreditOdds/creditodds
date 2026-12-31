@@ -11,7 +11,7 @@ annual_fee: 0
 reward_type: "points"
 network: "mastercard"
 foreign_transaction_fee: false
-# carnival.com carries the 50,000-point offer; the Barclays storefront
+# carnival.com carries the 30,000-point offer (was 50,000 until 2026-12); the Barclays storefront
 # (cards.barclaycardus.com/banking/cards/carnival-rewards-mastercard/) shows
 # only 20,000 points for the same spend.
 apply_link: https://www.carnival.com/carnival-mastercard
@@ -38,11 +38,11 @@ rewards:
     value: 1
     unit: "points_per_dollar"
 signup_bonus:
-  value: 50000
+  value: 30000
   type: "points"
   spend_requirement: 1000
   timeframe_months: 3
-  note: "Limited-time offer through carnival.com; applying through the Barclays site shows 20,000 points for the same spend"
+  note: "Offer through carnival.com; applying through the Barclays site has shown 20,000 points for the same spend"
 apr:
   balance_transfer_intro:
     rate: 0
