@@ -83,4 +83,10 @@ benefits:
     frequency: "per_claim"
     category: "telecom"
     enrollment_required: false
+  - name: "Elite Qualifying Nights"
+    value: 0
+    description: "20 Elite Qualifying Nights each calendar year, guaranteeing Platinum Elite status."
+    frequency: "annual"
+    category: "hotel"
+    enrollment_required: false
 apply_link: https://creditcards.wellsfargo.com/choice-hotels-privileges-select-mastercard
