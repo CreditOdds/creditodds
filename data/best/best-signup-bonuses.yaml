@@ -1,91 +1,90 @@
 # ============================================================
-# Best Credit Card Signup Bonuses — Ranking Reasoning (2026-12-16)
+# Best Credit Card Signup Bonuses — Ranking Reasoning (2027-01-01)
 # Consensus of: GPT, Gemini, Claude (borda count)
 # ============================================================
 #
 # #1 the-platinum-card (Best Overall)  [GPT #2, Gemini #1, Claude #1]
-#   The Platinum Card stands out for its high signup bonus and premium travel
-#   rewards. With extensive earning potential on travel-related purchases, it
-#   is ideal for frequent travelers looking to maximize their rewards.
+#   The Platinum Card stands out for its high signup bonus and extensive
+#   travel rewards. Its premium benefits and high earning potential on
+#   travel-related purchases justify its position as the top card.
 #
-# #2 ihg-rewards-premier-business  [GPT #1, Gemini #4, Claude #2]
+# #2 ihg-rewards-premier-business  [GPT #1, Gemini #5, Claude #2]
 #   The IHG One Rewards Premier Business card offers a substantial bonus and
-#   high earning rates at IHG properties, making it a strong choice for
-#   business travelers. Its low spend requirement for the bonus adds to its
+#   high earning rates at IHG properties, making it an excellent choice for
+#   frequent travelers. Its low spend requirement for the bonus enhances its
 #   appeal.
 #
-# #3 ihg-rewards-club-premier-credit-card  [GPT #3, Gemini #5, Claude #3]
-#   The IHG One Rewards Premier card provides a competitive signup bonus and
-#   excellent rewards for hotel stays. Its lower annual fee compared to
-#   similar cards enhances its value for frequent IHG guests.
+# #3 chase-sapphire-reserve  [GPT #4, Gemini #2, Claude #4]
+#   The Chase Sapphire Reserve is a premium travel card that provides a strong
+#   signup bonus and high rewards on travel expenses. Its extensive benefits
+#   and flexibility in redeeming points contribute to its high ranking.
 #
-# #4 american-express-gold-card  [GPT #6, Gemini #3, Claude #5]
-#   The American Express Gold Card is particularly beneficial for those who
-#   spend heavily on dining and groceries. Its robust rewards structure makes
-#   it a solid choice for food enthusiasts and home cooks.
+# #4 ihg-rewards-club-premier-credit-card  [GPT #3, Gemini #7, Claude #3]
+#   The IHG One Rewards Premier card offers a competitive bonus and excellent
+#   earning potential at IHG hotels. Its lower annual fee compared to similar
+#   cards makes it a strong contender for hotel loyalty.
 #
-# #5 chase-sapphire-reserve  [GPT #4, Gemini #6, Claude #4]
-#   The Chase Sapphire Reserve card is tailored for avid travelers, offering a
-#   high signup bonus and premium travel rewards. Its extensive benefits and
-#   travel protections justify the higher annual fee for frequent travelers.
+# #5 american-express-gold-card  [GPT #6, Gemini #4, Claude #5]
+#   The American Express Gold Card excels in everyday spending categories,
+#   particularly dining and groceries. Its solid signup bonus and rewards
+#   structure make it a valuable option for food enthusiasts.
 #
-# #6 chase-ink-business-preferred  [GPT #7, Gemini #2, Claude #8]
-#   The Ink Business Preferred card is an excellent option for small business
-#   owners, providing a substantial bonus and versatile earning categories.
-#   Its low annual fee enhances its attractiveness for business expenses.
+# #6 chase-ink-business-preferred  [GPT #7, Gemini #3, Claude #8]
+#   The Ink Business Preferred card is tailored for business owners, offering
+#   a generous bonus and versatile earning categories. Its low annual fee and
+#   high rewards potential make it a practical choice for business expenses.
 #
-# #7 chase-sapphire-preferred  [GPT #5, Gemini #8, Claude #6]
-#   The Chase Sapphire Preferred card is a great entry-level option for those
-#   new to travel rewards. Its solid bonus and earning potential on travel and
-#   dining make it a well-rounded choice.
+# #7 delta-skymiles-reserve-american-express-card  [GPT #9, Gemini #6, Claude #6]
+#   The Delta SkyMiles Reserve card is ideal for Delta frequent flyers,
+#   providing a substantial signup bonus and solid rewards on Delta purchases.
+#   Its premium benefits enhance the travel experience for loyal Delta
+#   customers.
 #
-# #8 delta-skymiles-reserve-american-express-card  [GPT #9, Gemini #7, Claude #7]
-#   The Delta SkyMiles Reserve card is ideal for loyal Delta flyers, offering
-#   a generous signup bonus and enhanced earning on Delta purchases. Its
-#   premium benefits cater to frequent travelers.
+# #8 chase-sapphire-preferred  [GPT #5, Gemini #12, Claude #7]
+#   The Chase Sapphire Preferred card offers a strong bonus and high rewards
+#   on travel, making it a great option for travelers. Its lower annual fee
+#   compared to premium cards adds to its overall value.
 #
-# #9 capital-one-venture-x  [GPT #8, Gemini #12, Claude #9]
-#   The Capital One Venture X Rewards card provides a competitive bonus and
-#   high earning rates on travel purchases. Its premium features and
-#   flexibility make it a strong contender for travel enthusiasts.
+# #9 capital-one-venture-x  [GPT #8, Gemini #8, Claude #11]
+#   The Capital One Venture X Rewards card provides a competitive signup bonus
+#   and high earning potential on travel bookings. Its unique rewards
+#   structure and benefits make it a strong choice for frequent travelers.
 #
-# #10 delta-skymiles-platinum-american-express-card  [GPT #10, Gemini #9, Claude #10]
-#   The Delta SkyMiles Platinum card is a solid choice for Delta loyalists,
-#   offering a substantial bonus and good earning rates on Delta purchases.
-#   Its lower annual fee compared to premium cards makes it accessible for
-#   more travelers.
+# #10 delta-skymiles-platinum-american-express-card  [GPT #10, Gemini #10, Claude #9]
+#   The Delta SkyMiles Platinum card is designed for Delta loyalists, offering
+#   a solid bonus and rewards on Delta purchases. Its annual fee is reasonable
+#   for the benefits it provides to frequent flyers.
 #
-# #11 united-quest  [GPT #11, Gemini #10, Claude #11]
-#   The United Quest card is designed for United Airlines travelers, providing
-#   a competitive bonus and strong earning potential on United purchases. Its
-#   benefits cater well to frequent flyers.
+# #11 united-quest  [GPT #11, Gemini #9, Claude #10]
+#   The United Quest card is a great option for United Airlines travelers,
+#   offering a strong signup bonus and high rewards on United purchases. Its
+#   benefits cater well to frequent flyers, making it a valuable choice.
 #
-# #12 delta-skymiles-gold-american-express-card  [GPT #12, Gemini #11, Claude #12]
-#   The Delta SkyMiles Gold card offers a solid bonus and reasonable spend
-#   requirement, making it an attractive option for occasional Delta flyers.
-#   Its lower annual fee enhances its appeal for budget-conscious travelers.
+# #12 delta-skymiles-gold-american-express-card  [GPT #12, Gemini #11, Claude #13]
+#   The Delta SkyMiles Gold card is an accessible option for Delta travelers,
+#   providing a solid bonus and reasonable annual fee. Its rewards structure
+#   is beneficial for those who frequently fly with Delta.
 #
-# #13 world-of-hyatt-business-credit-card  [GPT #13, Gemini #13, Claude #13]
-#   The World of Hyatt Business card is well-suited for Hyatt loyalists,
-#   offering a competitive bonus and strong earning potential at Hyatt
-#   properties. Its benefits are tailored for business travelers who
-#   frequently stay at Hyatt hotels.
+# #13 world-of-hyatt-business-credit-card  [GPT #13, Gemini #13, Claude #12]
+#   The World of Hyatt Business card is tailored for Hyatt loyalists, offering
+#   a competitive bonus and high rewards at Hyatt properties. Its benefits are
+#   particularly valuable for business travelers who stay at Hyatt hotels.
 #
-# #14 chase-freedom-flex (Best No-Fee)  [GPT #14, Gemini #15, Claude #14]
-#   The Chase Freedom Flex card is an excellent no-annual-fee option,
-#   providing a cash bonus and flexible rewards. Its rotating categories allow
-#   cardholders to maximize their earnings without an annual fee.
+# #14 chase-freedom-flex  [GPT #14, Gemini #15, Claude #14]
+#   The Chase Freedom Flex card is an excellent no-fee option, providing a
+#   cash bonus and high rewards on rotating categories. Its flexibility and
+#   lack of an annual fee make it a great choice for budget-conscious
+#   consumers.
 #
-# #15 wells-fargo-signify-business-cash (Best for Business Cash Back)  [GPT #15, Gemini #14, Claude #15]
-#   The Wells Fargo Signify Business Cash card is ideal for new business
-#   owners, offering a straightforward cash bonus and a flat rewards rate. Its
-#   lack of an annual fee makes it accessible for those just starting out.
+# #15 wells-fargo-signify-business-cash  [GPT #15, Gemini #14, Claude #15]
+#   The Wells Fargo Signify Business Cash card offers a straightforward cash
+#   bonus and a flat rewards rate with no annual fee. This makes it an
+#   appealing choice for small business owners looking for simplicity.
 #
 # #16 wells-fargo-active-cash  [GPT #16, Gemini #16, Claude #16]
-#   The Wells Fargo Active Cash card provides a simple cash bonus and a flat
-#   rewards rate, making it a practical choice for everyday spending. Its
-#   no-annual-fee structure enhances its appeal for budget-conscious
-#   consumers.
+#   The Wells Fargo Active Cash card is a solid no-fee option that provides a
+#   cash bonus and a flat rewards rate. Its simplicity and lack of an annual
+#   fee make it a practical choice for everyday spending.
 #
 # ============================================================
 
@@ -98,11 +97,11 @@ updated_at: "2027-01-01"
 seo_title: Best Credit Card Signup Bonuses of 2026
 seo_description: Compare the best credit card signup bonuses of 2026. Ranked by value — from points and miles to cash back.
 intro: |
-  Compare the spending requirement and deadline with purchases you already plan to make. Point values vary by program, and the annual fee can reduce the value of a first-year bonus. Check your offer before applying.
+  Explore the top credit card signup bonuses currently available, focusing on their value and appeal. Consider the spending requirements and annual fees to maximize your rewards in the first year.
 
 panel:
   method: borda
-  generated_at: "2026-12-16"
+  generated_at: "2027-01-01"
   models:
     - key: openai
       label: GPT
@@ -117,104 +116,102 @@ panel:
 cards:
   - slug: the-platinum-card
     badge: Best Overall
-    highlight: Earn up to 175,000 points after spending $12,000 in the first 6 months with an $895 annual fee. Enjoy 5 points per dollar on flights booked directly with airlines or through Amex Travel, up to $500,000 per year.
+    highlight: Earn 175,000 points after spending $12,000 in the first 6 months with an annual fee of $895. Enjoy 5 points per dollar on flights booked directly with airlines or through Amex Travel.
     consensus:
       score: 47
       ranks: { openai: 2, gemini: 1, claude: 1 }
 
   - slug: ihg-rewards-premier-business
-    highlight: Receive 150,000 points after spending $4,000 in the first 3 months with a $200 annual fee. Earn 10 points per dollar at IHG hotels and 5 points on airline tickets purchased directly with the airline.
+    highlight: Receive 150,000 points after spending $4,000 in the first 3 months with a $200 annual fee. Earn 10 points per dollar at IHG hotels.
     consensus:
-      score: 44
-      ranks: { openai: 1, gemini: 4, claude: 2 }
-
-  - slug: ihg-rewards-club-premier-credit-card
-    highlight: Get 140,000 points after spending $3,000 in the first 3 months with a $150 annual fee. Earn 10 points per dollar at IHG hotels and 5 points on airline tickets purchased directly with the airline.
-    consensus:
-      score: 40
-      ranks: { openai: 3, gemini: 5, claude: 3 }
-
-  - slug: american-express-gold-card
-    previous_rank: 6
-    highlight: Earn 4 points per dollar on up to $50,000 at restaurants and $25,000 at U.S. supermarkets per calendar year, then 1 point per dollar. The welcome offer is up to 100,000 points after $8,000 in the first 6 months. The annual fee is $325.
-    consensus:
-      score: 37
-      ranks: { openai: 6, gemini: 3, claude: 5 }
+      score: 43
+      ranks: { openai: 1, gemini: 5, claude: 2 }
 
   - slug: chase-sapphire-reserve
-    previous_rank: 4
-    highlight: Receive 100,000 points after spending $6,000 in the first 3 months with a $795 annual fee. Earn 8 points per dollar on travel purchases through the Chase Travel portal.
+    previous_rank: 5
+    highlight: Get 100,000 points after spending $6,000 in the first 3 months with an annual fee of $795. Earn 8 points per dollar on travel purchases through the Chase Travel portal.
     consensus:
-      score: 37
-      ranks: { openai: 4, gemini: 6, claude: 4 }
+      score: 41
+      ranks: { openai: 4, gemini: 2, claude: 4 }
+
+  - slug: ihg-rewards-club-premier-credit-card
+    previous_rank: 3
+    highlight: Earn 140,000 points after spending $3,000 in the first 3 months with a $150 annual fee. Enjoy 10 points per dollar at IHG hotels.
+    consensus:
+      score: 38
+      ranks: { openai: 3, gemini: 7, claude: 3 }
+
+  - slug: american-express-gold-card
+    previous_rank: 4
+    highlight: Receive 100,000 points after spending $8,000 in the first 6 months with an annual fee of $325. Earn 4 points per dollar on dining and groceries.
+    consensus:
+      score: 36
+      ranks: { openai: 6, gemini: 4, claude: 5 }
 
   - slug: chase-ink-business-preferred
-    previous_rank: 8
-    highlight: Get 100,000 points after spending $8,000 in the first 3 months with a $95 annual fee. Earn 3 points per dollar on travel, shipping, and internet services, with a combined cap of $150,000 annually.
+    highlight: Get 100,000 points after spending $8,000 in the first 3 months with a $95 annual fee. Earn 3 points per dollar on travel and select business expenses.
     consensus:
-      score: 34
-      ranks: { openai: 7, gemini: 2, claude: 8 }
-
-  - slug: chase-sapphire-preferred
-    previous_rank: 5
-    highlight: Earn 75,000 points after spending $5,000 in the first 3 months with a $95 annual fee. Enjoy 5 points per dollar on travel purchases through the Chase Travel portal.
-    consensus:
-      score: 32
-      ranks: { openai: 5, gemini: 8, claude: 6 }
+      score: 33
+      ranks: { openai: 7, gemini: 3, claude: 8 }
 
   - slug: delta-skymiles-reserve-american-express-card
-    previous_rank: 7
-    highlight: Earn up to 125,000 miles after spending $5,000 in the first 6 months with a $650 annual fee. Earn 3 miles per dollar on Delta purchases.
+    previous_rank: 8
+    highlight: Earn 125,000 miles after spending $5,000 in the first 6 months with an annual fee of $650. Get 3 points per dollar on Delta purchases.
     consensus:
-      score: 28
-      ranks: { openai: 9, gemini: 7, claude: 7 }
+      score: 30
+      ranks: { openai: 9, gemini: 6, claude: 6 }
+
+  - slug: chase-sapphire-preferred
+    previous_rank: 7
+    highlight: Receive 75,000 points after spending $5,000 in the first 3 months with a $95 annual fee. Earn 5 points per dollar on travel purchases through the Chase Travel portal.
+    consensus:
+      score: 27
+      ranks: { openai: 5, gemini: 12, claude: 7 }
 
   - slug: capital-one-venture-x
-    highlight: Get 75,000 miles after spending $4,000 in the first 3 months with a $395 annual fee. Earn 10 miles per dollar on hotels and car rentals booked through the Capital One portal.
+    highlight: Get 75,000 miles after spending $4,000 in the first 3 months with an annual fee of $395. Earn 10 points per dollar on hotels and car rentals booked through the Capital One portal.
     consensus:
-      score: 22
-      ranks: { openai: 8, gemini: 12, claude: 9 }
+      score: 24
+      ranks: { openai: 8, gemini: 8, claude: 11 }
 
   - slug: delta-skymiles-platinum-american-express-card
-    highlight: Earn up to 90,000 miles after spending $3,000 in the first 6 months with a $350 annual fee. Earn 3 miles per dollar on Delta purchases.
+    highlight: Earn 90,000 miles after spending $3,000 in the first 6 months with an annual fee of $350. Get 3 points per dollar on Delta purchases.
     consensus:
       score: 22
-      ranks: { openai: 10, gemini: 9, claude: 10 }
+      ranks: { openai: 10, gemini: 10, claude: 9 }
 
   - slug: united-quest
-    highlight: Receive 80,000 miles after spending $4,000 in the first 3 months with a $350 annual fee. Earn 4 miles per dollar on United purchases.
+    highlight: Receive 80,000 miles after spending $4,000 in the first 3 months with an annual fee of $350. Earn 4 points per dollar on United purchases.
     consensus:
-      score: 19
-      ranks: { openai: 11, gemini: 10, claude: 11 }
+      score: 21
+      ranks: { openai: 11, gemini: 9, claude: 10 }
 
   - slug: delta-skymiles-gold-american-express-card
-    highlight: Earn up to 80,000 miles after spending $2,000 in the first 6 months with a $150 annual fee. Earn 2 miles per dollar on Delta purchases.
+    highlight: Earn 80,000 miles after spending $2,000 in the first 6 months with an annual fee of $150. Get 2 points per dollar on Delta purchases.
     consensus:
-      score: 16
-      ranks: { openai: 12, gemini: 11, claude: 12 }
+      score: 15
+      ranks: { openai: 12, gemini: 11, claude: 13 }
 
   - slug: world-of-hyatt-business-credit-card
-    highlight: Earn 70,000 points after spending $7,000 in the first 3 months with a $199 annual fee. Enjoy 4 points per dollar at Hyatt hotels.
+    highlight: Receive 70,000 points after spending $7,000 in the first 3 months with an annual fee of $199. Earn 4 points per dollar at Hyatt hotels.
     consensus:
-      score: 12
-      ranks: { openai: 13, gemini: 13, claude: 13 }
+      score: 13
+      ranks: { openai: 13, gemini: 13, claude: 12 }
 
   - slug: chase-freedom-flex
-    badge: Best No-Fee
-    highlight: Receive $200 after spending $500 in the first 3 months with no annual fee. Earn 5% on up to $1,500 in rotating categories each quarter after activation and 3% on dining.
+    highlight: Get $200 cash after spending $500 in the first 3 months with no annual fee. Earn 5% on rotating categories up to $1,500 each quarter.
     consensus:
       score: 8
       ranks: { openai: 14, gemini: 15, claude: 14 }
 
   - slug: wells-fargo-signify-business-cash
-    badge: Best for Business Cash Back
-    highlight: Get $500 after spending $5,000 in the first 3 months with no annual fee. Earn 2% on all purchases.
+    highlight: Earn $500 cash after spending $5,000 in the first 3 months with no annual fee. Get 2% on all purchases.
     consensus:
       score: 7
       ranks: { openai: 15, gemini: 14, claude: 15 }
 
   - slug: wells-fargo-active-cash
-    highlight: Earn $100 after spending $500 in the first 3 months with no annual fee. Enjoy 2% on all purchases.
+    highlight: Receive $100 cash after spending $500 in the first 3 months with no annual fee. Earn 2% on all purchases.
     consensus:
       score: 3
       ranks: { openai: 16, gemini: 16, claude: 16 }
