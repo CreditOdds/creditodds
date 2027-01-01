@@ -1,77 +1,78 @@
 # ============================================================
-# Best Credit Cards for Dining and Groceries — Ranking Reasoning (2026-12-16)
+# Best Credit Cards for Dining and Groceries — Ranking Reasoning (2027-01-01)
 # Consensus of: GPT, Gemini, Claude (borda count)
 # ============================================================
 #
-# #1 blue-cash-preferred-card (Best Overall)  [GPT #1, Gemini #3, Claude #1]
-#   The Blue Cash Preferred card stands out for its high rewards rate on
-#   grocery purchases, making it ideal for families and frequent shoppers. Its
-#   substantial signup bonus and 0% intro APR for up to 18 months on purchases and
-#   balance transfers further enhance its value.
+# #1 blue-cash-preferred-card (Best Overall)  [GPT #1, Gemini #2, Claude #1]
+#   The Blue Cash Preferred stands out for its high rewards rate on grocery
+#   purchases, making it ideal for families and frequent shoppers. Its
+#   substantial signup bonus and introductory 0% APR for 18 months on
+#   purchases further enhance its value.
 #
-# #2 american-express-gold-card (Best Premium)  [GPT #2, Gemini #1, Claude #4]
-#   The American Express Gold card excels with its generous rewards structure
-#   for dining and groceries, appealing to food enthusiasts. Although it has a
-#   higher annual fee, the potential for earning substantial points makes it a
-#   strong contender for those who dine out frequently.
+# #2 american-express-gold-card (Best Premium)  [GPT #2, Gemini #1, Claude #2]
+#   The American Express Gold Card excels in dining and grocery rewards,
+#   appealing to food enthusiasts and frequent diners. Its premium features
+#   and high point earnings justify the annual fee, especially for those who
+#   can leverage the signup bonus.
 #
-# #3 chase-sapphire-preferred (Best for Travel Rewards)  [GPT #3, Gemini #6, Claude #2]
-#   The Chase Sapphire Preferred card is a top choice for those who value
+# #3 chase-sapphire-preferred (Best for Travel Rewards)  [GPT #3, Gemini #6, Claude #3]
+#   The Chase Sapphire Preferred is a strong contender for those who value
 #   travel rewards alongside dining benefits. Its flexible points system and
-#   strong signup bonus make it particularly attractive for travelers looking
-#   to maximize their rewards.
+#   generous signup bonus make it a top choice for travelers looking to
+#   maximize their rewards.
 #
-# #4 citi-strata-premier (Best Value)  [GPT #4, Gemini #4, Claude #3]
-#   The Citi Strata Premier card offers a balanced rewards structure for
-#   dining and grocery purchases, making it a solid choice for everyday
-#   spending. Its competitive signup bonus and no foreign transaction fees add
-#   to its appeal for frequent travelers.
+# #4 citi-strata-premier (Best for Versatility)  [GPT #4, Gemini #4, Claude #4]
+#   The Citi Strata Premier Card offers a balanced rewards structure that
+#   caters to both dining and grocery spending. Its competitive signup bonus
+#   and broad earning potential across various categories make it a versatile
+#   option.
 #
-# #5 capital-one-savorone  [GPT #5, Gemini #2, Claude #5]
-#   The Capital One SavorOne Cash Rewards card is ideal for those who prefer
-#   simplicity in earning rewards. The $39 annual fee reduces the value of
-#   its rewards for people who spend less in these categories.
+# #5 capital-one-savorone (Best No-Fee)  [GPT #5, Gemini #3, Claude #5]
+#   The Capital One SavorOne Cash Rewards card is an excellent choice for
+#   those seeking a no-annual-fee option that still offers solid rewards on
+#   dining and groceries. Its straightforward earning structure and attractive
+#   signup bonus make it appealing for everyday use.
 #
-# #6 blue-cash-everyday-card (Best No-Fee)  [GPT #7, Gemini #5, Claude #7]
-#   The Blue Cash Everyday card is an excellent option for those looking for a
-#   no-annual-fee card with solid rewards on grocery purchases. Its attractive
-#   signup bonus and 0% intro APR for up to 18 months make it a compelling choice
-#   for budget-conscious consumers.
+# #6 blue-cash-everyday-card (Best for Beginners)  [GPT #6, Gemini #5, Claude #6]
+#   The Blue Cash Everyday Card is ideal for newcomers to credit cards,
+#   offering a simple rewards structure without an annual fee. Its grocery
+#   rewards and signup bonus provide a great starting point for those looking
+#   to earn cash back.
 #
-# #7 us-bank-altitude-go-visa-signature  [GPT #6, Gemini #7, Claude #6]
+# #7 us-bank-altitude-go-visa-signature  [GPT #7, Gemini #7, Claude #8]
 #   The US Bank Altitude Go Visa Signature card offers a competitive rewards
-#   rate on dining, making it suitable for frequent diners. Its no annual fee
-#   and bonus points for initial spending further enhance its attractiveness.
+#   rate on dining, making it a solid choice for food lovers. Its lack of an
+#   annual fee and reasonable signup bonus enhance its appeal for casual
+#   spenders.
 #
-# #8 chase-freedom-flex  [GPT #8, Gemini #8, Claude #8]
-#   The Chase Freedom Flex card provides flexibility with its rotating
-#   categories, allowing cardholders to earn high rewards rates on groceries
-#   during specific periods. Its lack of an annual fee and attractive signup
-#   bonus make it a valuable addition to any wallet.
+# #8 chase-freedom-flex  [GPT #8, Gemini #8, Claude #7]
+#   The Chase Freedom Flex card is a flexible option for those who can take
+#   advantage of its rotating categories. While it offers solid rewards on
+#   dining, its capped earnings require careful planning to maximize benefits.
 #
-# #9 wells-fargo-autograph  [GPT #10, Gemini #9, Claude #9]
-#   The Wells Fargo Autograph card offers a diverse rewards structure across
-#   multiple categories, making it a versatile choice for everyday spending.
-#   Its no annual fee and straightforward points earning make it accessible
-#   for a wide range of consumers.
+# #9 wells-fargo-autograph  [GPT #9, Gemini #9, Claude #10]
+#   The Wells Fargo Autograph card provides a well-rounded rewards program
+#   across multiple categories, making it suitable for diverse spending
+#   habits. Its no-annual-fee structure and signup bonus add to its overall
+#   value.
 #
-# #10 chase-freedom-unlimited  [GPT #9, Gemini #10, Claude #10]
-#   The Chase Freedom Unlimited card is a straightforward option for those who
-#   want to earn rewards without worrying about categories. Its competitive
-#   rewards on dining and travel, combined with a generous signup bonus, make
-#   it a solid choice for everyday use.
+# #10 chase-freedom-unlimited  [GPT #10, Gemini #10, Claude #9]
+#   The Chase Freedom Unlimited card is a straightforward option for those
+#   looking to earn rewards on everyday purchases. Its consistent cash back on
+#   dining and lack of an annual fee make it a practical choice for many
+#   consumers.
 #
-# #11 chase-sapphire-reserve (Best for Luxury Travelers)  [GPT #11, Gemini #11, Claude #12]
-#   The Chase Sapphire Reserve card is tailored for luxury travelers, offering
-#   premium rewards on dining and travel. While it comes with a high annual
-#   fee, the extensive benefits and high earning potential justify the cost
-#   for frequent travelers.
+# #11 chase-sapphire-reserve (Best for Luxury Travel)  [GPT #11, Gemini #11, Claude #11]
+#   The Chase Sapphire Reserve is designed for frequent travelers who value
+#   premium benefits and high rewards rates. Its extensive travel perks and
+#   high earning potential on dining justify the higher annual fee for those
+#   who can fully utilize its features.
 #
-# #12 delta-skymiles-gold-american-express-card  [GPT #12, Gemini #12, Claude #11]
-#   The Delta SkyMiles Gold American Express card is a solid choice for those
-#   who frequently fly with Delta, offering rewards on dining and grocery
-#   purchases. Its reasonable annual fee and attractive signup bonus make it
-#   appealing for Delta loyalists.
+# #12 delta-skymiles-gold-american-express-card  [GPT #12, Gemini #12, Claude #12]
+#   The Delta SkyMiles Gold American Express Card is a solid choice for Delta
+#   loyalists, offering rewards on dining and grocery purchases. While it has
+#   a moderate annual fee, the potential for travel rewards makes it appealing
+#   for frequent flyers.
 #
 # ============================================================
 
@@ -80,15 +81,15 @@ slug: best-dining-grocery-cards
 title: Best Credit Cards for Dining and Groceries
 description: The top credit cards for earning rewards on restaurants and grocery store purchases, from premium to no-annual-fee options.
 date: "2026-03-01"
-updated_at: "2026-12-23"
+updated_at: "2027-01-01"
 seo_title: Best Credit Cards for Dining and Groceries of 2026
 seo_description: Compare the best dining and grocery credit cards of 2026. Earn 3-4x points or up to 6% cash back on food spending.
 intro: |
-  Where you buy food matters. Some cards pay extra only at U.S. supermarkets or on online grocery orders. Compare those rules and spending limits with what you spend at restaurants and grocery stores.
+  Choosing the right credit card for dining and groceries can significantly enhance your rewards. Some cards offer higher rates at specific merchants or categories, so it's essential to understand the details of each option to maximize your benefits.
 
 panel:
   method: borda
-  generated_at: "2026-12-16"
+  generated_at: "2027-01-01"
   models:
     - key: openai
       label: GPT
@@ -103,82 +104,79 @@ panel:
 cards:
   - slug: blue-cash-preferred-card
     badge: Best Overall
-    highlight: Earn 6% at U.S. supermarkets on up to $6,000 a year, then 1%, plus 6% on select U.S. streaming subscriptions. Earn up to $300 after spending $3,000 in the first 6 months. The annual fee is $95.
+    highlight: Earn 6% at U.S. supermarkets on up to $6,000 a year, then 1%. Enjoy a $300 cash signup bonus after spending $3,000 in the first 6 months, with a $95 annual fee.
     consensus:
-      score: 34
-      ranks: { openai: 1, gemini: 3, claude: 1 }
+      score: 35
+      ranks: { openai: 1, gemini: 2, claude: 1 }
 
   - slug: american-express-gold-card
     badge: Best Premium
-    highlight: Earn 4 points per dollar on up to $50,000 at restaurants and $25,000 at U.S. supermarkets per calendar year, then 1 point per dollar. The welcome offer is up to 100,000 points after $8,000 in the first 6 months. The annual fee is $325.
+    highlight: Earn 4 points per dollar at restaurants and U.S. supermarkets (on up to $25,000 per year), plus a 100,000-point signup bonus after spending $8,000 in the first 6 months, with a $325 annual fee.
     consensus:
-      score: 32
-      ranks: { openai: 2, gemini: 1, claude: 4 }
+      score: 34
+      ranks: { openai: 2, gemini: 1, claude: 2 }
 
   - slug: chase-sapphire-preferred
     badge: Best for Travel Rewards
-    previous_rank: 4
-    highlight: Earn 3 points per dollar on dining and 3 points on eligible online grocery purchases, with a $95 annual fee. Receive 75,000 points after spending $5,000 in the first 3 months.
-    consensus:
-      score: 28
-      ranks: { openai: 3, gemini: 6, claude: 2 }
-
-  - slug: citi-strata-premier
-    badge: Best Value
-    previous_rank: 3
-    highlight: Earn 3 points per dollar on dining and groceries, with a $95 annual fee. Get 60,000 points after spending $4,000 in the first 3 months.
-    consensus:
-      score: 28
-      ranks: { openai: 4, gemini: 4, claude: 3 }
-
-  - slug: capital-one-savorone
-    highlight: Earn 3% cash back on dining, entertainment, eligible streaming services and grocery store purchases. The annual fee is $39.
+    highlight: Earn 3 points per dollar on dining and groceries (online only), with a 75,000-point signup bonus after spending $5,000 in the first 3 months, and a $95 annual fee.
     consensus:
       score: 27
-      ranks: { openai: 5, gemini: 2, claude: 5 }
+      ranks: { openai: 3, gemini: 6, claude: 3 }
+
+  - slug: citi-strata-premier
+    badge: Best for Versatility
+    highlight: Earn 3 points per dollar on dining and groceries, with a 60,000-point signup bonus after spending $4,000 in the first 3 months, and a $95 annual fee.
+    consensus:
+      score: 27
+      ranks: { openai: 4, gemini: 4, claude: 4 }
+
+  - slug: capital-one-savorone
+    badge: Best No-Fee
+    highlight: Earn 3% on dining and groceries with no annual fee, plus a $200 cash signup bonus after spending $500 in the first 3 months.
+    consensus:
+      score: 26
+      ranks: { openai: 5, gemini: 3, claude: 5 }
 
   - slug: blue-cash-everyday-card
-    badge: Best No-Fee
-    previous_rank: 7
-    highlight: Earn 3% at U.S. supermarkets on up to $6,000 a year, then 1%, with no annual fee. Get a $200 cash bonus after spending $2,000 in the first 6 months.
+    badge: Best for Beginners
+    highlight: Earn 3% at U.S. supermarkets on up to $6,000 a year, then 1%, with a $200 cash signup bonus after spending $2,000 in the first 6 months, and no annual fee.
     consensus:
-      score: 20
-      ranks: { openai: 7, gemini: 5, claude: 7 }
+      score: 22
+      ranks: { openai: 6, gemini: 5, claude: 6 }
 
   - slug: us-bank-altitude-go-visa-signature
-    previous_rank: 6
-    highlight: Earn 4 points per dollar on dining (up to $2,000 per quarter) and 2 points on groceries, with no annual fee. Get 20,000 points after spending $1,000 in the first 3 months.
+    highlight: Earn 4 points per dollar on dining (up to $2,000 per quarter) and 2 points on groceries, with a 20,000-point signup bonus after spending $1,000 in the first 3 months, and no annual fee.
     consensus:
-      score: 20
-      ranks: { openai: 6, gemini: 7, claude: 6 }
+      score: 17
+      ranks: { openai: 7, gemini: 7, claude: 8 }
 
   - slug: chase-freedom-flex
-    highlight: Earn 3% on dining and 5% on up to $1,500 in combined quarterly bonus categories after activation. Q4 2026 includes grocery stores excluding Walmart and Target. Earn $200 after spending $500 in the first 3 months. No annual fee.
+    highlight: Earn 5% on rotating categories (including grocery stores in Q4 2026) on up to $1,500 per quarter, plus a $200 cash signup bonus after spending $500 in the first 3 months, and no annual fee.
     consensus:
-      score: 15
-      ranks: { openai: 8, gemini: 8, claude: 8 }
+      score: 16
+      ranks: { openai: 8, gemini: 8, claude: 7 }
 
   - slug: wells-fargo-autograph
-    highlight: Earn 3 points per dollar on dining, travel, gas, and streaming, with no annual fee. Get 20,000 points after spending $1,000 in the first 3 months.
+    highlight: Earn 3 points per dollar on dining and other categories, with a 20,000-point signup bonus after spending $1,000 in the first 3 months, and no annual fee.
     consensus:
       score: 11
-      ranks: { openai: 10, gemini: 9, claude: 9 }
+      ranks: { openai: 9, gemini: 9, claude: 10 }
 
   - slug: chase-freedom-unlimited
-    highlight: Earn 3% on dining and 5% on travel booked through Chase Travel, with no annual fee. Get a $200 cash bonus after spending $500 in the first 3 months.
+    highlight: Earn 3% on dining and a $200 cash signup bonus after spending $500 in the first 3 months, with no annual fee.
     consensus:
       score: 10
-      ranks: { openai: 9, gemini: 10, claude: 10 }
+      ranks: { openai: 10, gemini: 10, claude: 9 }
 
   - slug: chase-sapphire-reserve
-    badge: Best for Luxury Travelers
-    highlight: Earn 3 points per dollar on dining and 8 points on travel booked through Chase Travel, with a $795 annual fee. Get 100,000 points after spending $6,000 in the first 3 months.
+    badge: Best for Luxury Travel
+    highlight: Earn 3 points per dollar on dining and a 100,000-point signup bonus after spending $6,000 in the first 3 months, with a $795 annual fee.
     consensus:
-      score: 5
-      ranks: { openai: 11, gemini: 11, claude: 12 }
+      score: 6
+      ranks: { openai: 11, gemini: 11, claude: 11 }
 
   - slug: delta-skymiles-gold-american-express-card
-    highlight: Earn 2 miles per dollar at restaurants and U.S. supermarkets. The annual fee is $150. Earn up to 80,000 miles after spending $2,000 in the first 6 months.
+    highlight: Earn 2 miles per dollar on dining and groceries, with an 80,000-mile signup bonus after spending $2,000 in the first 6 months, and a $150 annual fee.
     consensus:
-      score: 4
-      ranks: { openai: 12, gemini: 12, claude: 11 }
+      score: 3
+      ranks: { openai: 12, gemini: 12, claude: 12 }
